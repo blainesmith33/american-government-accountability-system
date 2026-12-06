@@ -1,0 +1,397 @@
+# Project Status and Development Direction
+
+**Project:** American Government Accountability System  
+**Repository:** `blainesmith33/american-government-accountability-system`  
+**Status date:** 2026-12-06  
+**Current phase:** Project foundation and research-method design  
+**Status:** Initialized; substantive research and system design have not yet begun
+
+---
+
+## 1. Executive status
+
+The American Government Accountability System is an independent research and systems-design project intended to make the structure, authority, responsibilities, operations, and accountability of the United States government understandable and inspectable by the public.
+
+The project begins by documenting the government as it legally and institutionally exists. It will establish a source-grounded baseline before proposing institutional, procedural, or legislative improvements.
+
+The repository has been initialized with:
+
+- A project README establishing purpose, scope, foundational principles, human-authority boundaries, evidence expectations, and the intended research sequence.
+- An `extracted_chats/` archive containing three Markdown conversation records and their corresponding raw JSON exports. These preserve the discussions from which the project originated and the decisions made during its initial formation.
+
+The project is therefore **founded but not yet operationalized**. Its purpose and several non-negotiable principles are established. Its research methodology, formal charter, source registry, institutional inventory, data structures, and public-facing system remain to be developed.
+
+This document records that distinction so that plans are not mistaken for completed work.
+
+## 2. Why the project exists
+
+The initial discussions began with a practical concern about the relationship between public assistance, government spending, economic conditions, and the everyday experience of ordinary people. That discussion developed into a broader question:
+
+**Who is government accountable to, and how can the public establish what government is legally required to do, what it says it does, and what the evidence shows it actually does?**
+
+The project is not founded on the assumption that every government institution or public official is corrupt. Nor will dissatisfaction, suspicion, political rhetoric, or an unexplained discrepancy be treated as proof of wrongdoing.
+
+The project exists to make government claims testable against law and evidence, to identify where responsibility or authority is unclear, and to make unresolved discrepancies visible rather than allowing them to disappear between institutions.
+
+The originating conversations are preserved as project history and motivation. They are not, by themselves, evidence establishing claims about government conduct, public spending, or legal violations. Those questions require independent research and traceable sources.
+
+## 3. Established project decisions
+
+The following decisions are established in the project README and originating discussions.
+
+### 3.1 Document the existing system first
+
+The initial task is to document the United States government as it legally and institutionally exists, including its actual structures, authorities, responsibilities, procedures, limitations, oversight mechanisms, and documented operations.
+
+Proposed reforms must remain separate from the baseline description. The project must first establish what exists and what evidence supports that account.
+
+### 3.2 Apply the three-part accountability standard
+
+Every institutional examination must keep three records distinct:
+
+1. **Legal authority and obligation** — what the Constitution, statutes, regulations, binding judicial decisions, and other applicable legal instruments authorize or require.
+2. **Institutional representation** — what an office or institution says its responsibilities, procedures, interpretations, and performance are.
+3. **Demonstrated conduct** — what reliable evidence establishes about decisions, actions, omissions, expenditures, outcomes, and performance.
+
+The project must identify divergences among these records. An institution's explanation is evidence of its position; it is not, by itself, proof that its conduct was lawful or that it fulfilled its obligations.
+
+A discrepancy is a matter requiring classification and examination, not an automatic finding of misconduct. Its possible explanations may include unlawful conduct, administrative failure, conflicting authorities, ambiguous or outdated law, incomplete evidence, legitimate legal disagreement, or other circumstances.
+
+### 3.3 No unaccountable space between authority, representation, and conduct
+
+Where the legal requirement, institutional representation, and demonstrated conduct do not align, the discrepancy must be:
+
+- Recorded rather than silently reconciled.
+- Supported by available evidence and linked to its sources.
+- Classified according to what is known, alleged, disputed, or unresolved.
+- Connected to the offices and human decision-makers with relevant authority and responsibility, where that can be established.
+- Routed to the appropriate lawful review, oversight, or remedy process.
+- Tracked until resolved by an authorized process or explicitly retained as unresolved.
+
+An institution must not be able to close a discrepancy merely by supplying its own explanation. Its response must be preserved alongside the evidence and any independent review.
+
+### 3.4 THA: Transparency, Honesty, and Agency
+
+THA is the project's governing design orientation:
+
+- **Transparency:** Make authority, responsibilities, decisions, resources, procedures, evidence, and limitations inspectable to the fullest extent compatible with applicable law and legitimate protections.
+- **Honesty:** Distinguish verified facts, source statements, institutional claims, interpretations, allegations, uncertainty, missing evidence, and unresolved questions.
+- **Agency:** Enable people to investigate, understand, question, challenge, and participate in lawful processes of public oversight and change, without making access dependent on wealth, credentials, or social position.
+
+These principles must become testable requirements for the project's research practices, records, tools, and public interfaces.
+
+### 3.5 Human authority is the root authority
+
+AI is never a governmental authority and must never become an independent source of authorization.
+
+AI-assisted tools may support research, retrieval, organization, comparison, analysis, explanation, monitoring, and coordination. They may identify apparent inconsistencies and prepare material for human review.
+
+They may not independently authorize, approve, execute, or validate consequential governmental actions. An AI-generated assessment is not a legal judgment or an authoritative finding of misconduct.
+
+Consequential decisions must remain with identifiable human decision-makers who possess the relevant lawful authority, can inspect the material evidence, and can reject the system's recommendation. Responsibility must not be obscured or transferred to an automated system. AI must not be the final judge of its own accuracy, conduct, or accountability.
+
+### 3.6 Constitutional and institutional legitimacy
+
+The project is not intended to replace the Constitution, establish an authority above it, bypass separation of powers, or disregard federalism, due process, jurisdiction, or lawful remedies.
+
+The Constitution and applicable law remain the sources and limits of governmental authority. The project documents, analyzes, and makes that authority more inspectable; it does not grant itself governmental power.
+
+## 4. Current repository state
+
+| Area | Current state |
+|---|---|
+| GitHub repository | Created; public repository on `main` |
+| README | Present; establishes project purpose and foundational direction |
+| Project history | Three extracted conversation records committed under `extracted_chats/`, with matching raw JSON files |
+| Foundational Charter | Not yet created |
+| Research methodology | Not yet formalized |
+| Evidence classification standard | Described in the README; detailed operational rules remain to be written |
+| Legal-source registry | Not yet created |
+| Federal institution and office inventory | Not yet created |
+| Authority and responsibility records | Not yet created |
+| Spending and performance research | Not yet started as a structured research workstream |
+| Public-facing software or platform | Not implemented |
+| Independent validation process | Not yet established |
+
+The initial conversation archive preserves project formation and decisions. It is not a completed research corpus about the government.
+
+## 5. Intended scope and boundaries
+
+### Initial scope: the federal government
+
+The first research baseline will cover the United States federal government, including:
+
+- The Constitution and amendments.
+- The legislative, executive, and judicial branches.
+- Constitutional offices and statutory offices.
+- Departments, agencies, commissions, boards, government corporations, and other federal institutions.
+- Officeholders, appointment and election mechanisms, terms, duties, and qualifications.
+- Legal authority, delegated powers, jurisdiction, limitations, and interinstitutional relationships.
+- Appropriations, budgets, expenditures, contracts, personnel, and other public resources.
+- Reporting, oversight, audits, investigations, judicial review, complaints, appeals, and enforcement.
+- Documented operations, decisions, omissions, and performance.
+- Conflicts, overlaps, gaps, ambiguities, and discrepancies.
+
+State, territorial, tribal, and local governments are relevant to the larger American governmental landscape, but they must be documented within their distinct constitutional and legal frameworks. They should not be treated as interchangeable with federal institutions or assumed to share the same authority structure.
+
+### What the project will not presume
+
+The project will not presume:
+
+- That a policy outcome proves intent.
+- That a discrepancy proves corruption or illegality.
+- That an institution's own account is independently verified.
+- That an allegation, investigation, audit observation, or lawsuit is equivalent to a final finding.
+- That public support alone creates legal authority.
+- That an AI assessment can determine legal responsibility or authorize a remedy.
+
+## 6. Development direction
+
+Work should proceed in controlled stages. Each stage should produce reviewable artifacts and explicit completion criteria. Later stages should depend on the evidence and decisions established in earlier ones.
+
+### Stage 1 — Establish the project's governing framework
+
+**Objective:** Define the rules that govern all subsequent research, documentation, analysis, and system design.
+
+Planned artifacts:
+
+- Foundational Charter.
+- Research and evidence methodology.
+- Source hierarchy and citation requirements.
+- Evidence-status vocabulary and classification rules.
+- Human authority and AI-use requirements.
+- Privacy, security, and responsible disclosure principles.
+- Scope, terminology, and change-control rules.
+
+The charter should make the project's purpose and non-negotiable constraints explicit. The methodology should explain how claims are sourced, verified, challenged, updated, and withdrawn.
+
+**Exit condition:** The project has an agreed, documented standard for what counts as evidence, how uncertainty is represented, how conclusions are reviewed, and who retains decision authority.
+
+### Stage 2 — Build the constitutional and legal source foundation
+
+**Objective:** Establish the authoritative source base from which institutional authority and obligations can be traced.
+
+Initial source categories:
+
+- Constitution and amendments.
+- United States Code and relevant session laws.
+- Code of Federal Regulations and Federal Register.
+- Federal court decisions, with precedential status and jurisdiction identified.
+- Congressional records, hearings, committee materials, and enacted legislation.
+- Official agency authorities, organizational materials, directives, and reports.
+- Government manuals and official directories.
+- Inspectors general, Government Accountability Office, and other oversight records.
+- Budgets, appropriations, procurement, contract, and spending records.
+
+For each source, record its issuing authority, source location, date, jurisdiction, legal or evidentiary status, relevant version, retrieval or verification date, and relationship to the claims it supports.
+
+Secondary sources may help locate, explain, or contextualize primary material, but their status must remain clear. Conflicts between sources must be recorded and examined rather than silently resolved.
+
+**Exit condition:** A usable source registry and citation practice exist, and the project's foundational legal claims can be traced to identifiable source material.
+
+### Stage 3 — Inventory federal institutions and offices
+
+**Objective:** Establish what institutions and offices exist, how they are constituted, and how they relate to one another.
+
+The inventory must distinguish at least:
+
+- Constitutional institutions and offices.
+- Statutory institutions and offices.
+- Departments and subordinate components.
+- Independent agencies, commissions, boards, and government corporations.
+- Administrative positions and other roles that exercise delegated authority.
+
+For each entry, record its legal basis, organizational placement, jurisdiction, selection or appointment mechanism, term or tenure where applicable, responsibilities, authority boundaries, reporting relationships, and oversight mechanisms.
+
+Do not treat an organizational chart or official directory as a complete account of legal authority. Organizational descriptions are source material to be checked against governing law.
+
+**Exit condition:** The federal inventory has a defined coverage boundary, source-backed entries, explicit gaps, and a repeatable process for adding or revising records.
+
+### Stage 4 — Map authority, responsibility, and accountability
+
+**Objective:** Connect the legal source base and institutional inventory into a traceable model of public authority.
+
+For each office or institutional role, document:
+
+- Where its authority originates.
+- What it is required or permitted to do.
+- What it is prohibited from doing.
+- What authority it has delegated or received.
+- What approvals or constraints apply.
+- Which other institutions it depends on or affects.
+- Who is responsible for decisions and omissions.
+- What reporting, oversight, review, and remedy mechanisms apply.
+
+The mapping must preserve the difference between legal authority, institutional descriptions, and evidence of conduct. It must also represent uncertainty and contested interpretations rather than presenting one interpretation as settled without support.
+
+**Exit condition:** A reviewer can trace a documented responsibility to its legal basis, responsible institution, relevant decision authority, and available oversight or remedy mechanisms.
+
+### Stage 5 — Examine operations, resources, and demonstrated conduct
+
+**Objective:** Compare documented obligations and institutional representations with available evidence of actual conduct.
+
+Research workstreams will include:
+
+- Budgets, appropriations, obligations, outlays, and expenditures.
+- Procurement, contracts, grants, and significant recipients of public funds.
+- Program administration and service delivery.
+- Performance measures and outcomes.
+- Audits, inspector general reports, investigations, and oversight findings.
+- Decisions, omissions, delays, and documented institutional responses.
+- Public access to records, explanations, complaint channels, and remedies.
+
+Financial analysis must distinguish appropriated amounts, obligations, outlays, transfers, contract ceilings, actual payments, and other accounting categories. A budget allocation must not be described as money received by a particular entity unless the records establish that flow.
+
+Research into incentives, influence, lobbying, conflicts of interest, or private beneficiaries must be based on traceable records and carefully qualified conclusions. Correlation, access, or financial benefit alone does not establish improper influence or intent.
+
+**Exit condition:** Selected institutional and financial records can be evaluated against legal responsibilities and declared practices, with source provenance, limitations, and unresolved questions visible.
+
+### Stage 6 — Design the public inspection and participation architecture
+
+**Objective:** Translate the research model into a public system that makes government easier to understand and inspect.
+
+The envisioned capabilities include:
+
+1. **Government knowledge system:** Search and explore offices, laws, authorities, responsibilities, and evidence at different levels of detail.
+2. **Government structure explorer:** Examine institutional relationships, delegation, jurisdiction, and decision paths.
+3. **Accountability monitor:** Inspect responsibilities, decisions, spending, performance, audits, findings, responses, and unresolved discrepancies.
+4. **Citizen inquiry and challenge system:** Identify the relevant institution and lawful route for questions, records requests, complaints, and challenges; track responses where possible.
+5. **Public proposal system:** Develop and track proposals while identifying the lawful authority and process required to consider or adopt them.
+
+The system must not imply that submitting a question or proposal creates legal standing, compels a particular result, or changes the law. It should explain the actual process and its limits.
+
+**Exit condition:** Architecture, data requirements, workflows, accessibility expectations, security boundaries, and human decision points are documented and reviewable before implementation is treated as authorized project work.
+
+### Stage 7 — Evaluate and propose improvements
+
+**Objective:** Develop potential improvements only after the relevant baseline is sufficiently documented.
+
+Each proposal should state:
+
+- The evidenced problem or unmet need.
+- The current legal and institutional baseline.
+- The proposed change.
+- The authority required to adopt it.
+- Affected institutions and populations.
+- Implementation steps, costs, trade-offs, and risks.
+- Constitutional and statutory implications.
+- Oversight, evaluation, and revision mechanisms.
+
+Proposals must be clearly labeled as proposals. They must not be mixed into the baseline record or represented as current law.
+
+**Exit condition:** Proposals are traceable to documented problems, legally routed, evaluated for consequences, and distinguishable from established facts and current policy.
+
+### Stage 8 — Implement, validate, and maintain
+
+**Objective:** Build and operate public-facing capabilities only after their requirements and governance controls have been defined.
+
+Validation must cover legal and factual traceability, source freshness, accessibility, privacy, security, reliability, correction processes, and the human-authority boundary. The system must be testable for failure modes such as stale sources, misleading summaries, missing context, incorrect institutional relationships, and AI-generated claims without adequate support.
+
+Independent review should be incorporated wherever feasible. The project must retain a record of corrections, limitations, incidents, and unresolved defects.
+
+Expansion to state, territorial, tribal, and local government should follow explicit scope and methodology work for each jurisdiction.
+
+## 7. Required record model
+
+The eventual unit of accountability should be a traceable institutional or office record, not merely a descriptive webpage.
+
+Each record should be designed to capture:
+
+1. **Identity:** Official name, type, branch, institution, organizational relationships, and officeholder where relevant.
+2. **Legal foundation:** Governing constitutional provisions, statutes, regulations, judicial decisions, and other applicable instruments.
+3. **Purpose and responsibilities:** Public purpose, required duties, functions, deliverables, and reporting obligations.
+4. **Authority boundaries:** Granted powers, delegated powers, limits, prohibitions, jurisdiction, and required approvals.
+5. **Declared practice:** Official descriptions, policies, procedures, interpretations, and performance claims.
+6. **Demonstrated conduct:** Source-backed decisions, actions, omissions, expenditures, outcomes, and performance.
+7. **Resources:** Appropriations, obligations, outlays, contracts, personnel, assets, and other relevant resources.
+8. **Oversight and remedies:** Audits, investigations, legislative oversight, judicial review, ethics mechanisms, complaints, appeals, and enforcement.
+9. **Discrepancies and open questions:** Conflicts, missing evidence, disputed interpretations, and matters requiring review.
+10. **Accountable human authorities:** Relevant decision-makers, appointing or supervising authorities, and lawful review bodies, to the extent established by evidence.
+11. **Public access:** Routes for information, records requests, questions, complaints, challenges, appeals, and proposals.
+12. **Provenance and revision history:** Source references, dates, verification status, changes, reviewer actions, and correction history.
+
+This is a proposed record model, not an implemented database schema. It must be refined during Stage 1 and tested against real institutions and source material before being treated as final.
+
+## 8. Evidence and finding discipline
+
+The project should use explicit labels so that readers can distinguish what a record establishes from what it merely reports or suggests.
+
+A starting vocabulary for the methodology is:
+
+- **Primary-source text:** The source itself, such as enacted law, an official order, a filed record, or an original dataset.
+- **Verified fact:** A proposition supported by identified evidence that has been checked under the project's methodology.
+- **Institutional claim:** A statement made by the institution or official concerned; not independently established merely by publication.
+- **Interpretation:** An analysis of the meaning or implications of source material, with reasoning and uncertainty disclosed.
+- **Allegation:** An assertion of wrongdoing or other conduct that has not been established through an appropriate evidentiary process.
+- **Authorized finding:** A conclusion issued by a body with relevant jurisdiction or authority; its scope, status, and review history must be identified.
+- **Disputed:** Material claims or interpretations conflict and have not been resolved.
+- **Unverified:** Available material is insufficient to establish the proposition.
+- **Unknown / evidence unavailable:** The project cannot presently determine the answer or obtain the necessary records.
+- **Superseded:** A source, rule, or finding has been replaced or materially changed; historical relevance may remain.
+
+These labels must be defined precisely in the Stage 1 methodology. They should not be used interchangeably. In particular, a project's own analysis must never be mislabeled as an authorized legal finding.
+
+## 9. Immediate next actions
+
+The next work should be deliberately foundational rather than attempting to inventory the entire federal government immediately.
+
+1. **Create the Foundational Charter.** Convert the established purpose, THA principles, constitutional boundaries, human-authority requirements, and accountability rule into a governing project document.
+2. **Create the Research and Evidence Methodology.** Define source hierarchy, verification, citation, evidence status, legal interpretation, uncertainty, corrections, and review.
+3. **Define the initial repository structure.** Organize charter and governance documents, source registry, constitutional materials, institution records, research workstreams, architecture, and project history without prematurely creating empty or misleading inventories.
+4. **Build the source registry.** Start with primary constitutional and statutory sources and authoritative institutional references.
+5. **Establish the federal inventory schema.** Test the proposed record model on a small number of institutions before scaling it.
+6. **Select a pilot institution or office.** Use it to test whether the methodology can connect law, institutional claims, actual evidence, responsible human authorities, and oversight routes.
+7. **Review and revise the methodology.** Record failures and ambiguities exposed by the pilot before expanding coverage.
+
+The pilot should be selected for the quality and availability of its source material and its usefulness in testing the method—not because the project has already concluded that the institution has acted improperly.
+
+## 10. Project controls and integrity requirements
+
+The following controls apply throughout development:
+
+- **No unsupported conclusions:** Every substantive factual claim must be traceable to evidence or explicitly labeled as unverified, disputed, or interpretive.
+- **No institutional self-validation:** An institution's own account is not independent verification of its conduct.
+- **No AI authority:** AI may assist; it may not authorize consequential actions, issue binding determinations, or replace accountable human judgment.
+- **No AI self-certification:** AI-generated work must be reviewable against source material and must not certify its own correctness or compliance.
+- **Preserve disagreement:** Conflicting sources, interpretations, and official responses must remain visible.
+- **Preserve provenance:** Source versions, retrieval dates, citations, and changes must be recorded.
+- **Separate baseline from proposals:** Current law and documented practice must never be conflated with recommendations.
+- **Respect lawful protections:** Privacy, due process, protected information, security, and legitimate legal restrictions must be addressed without using them as blanket excuses for avoidable opacity.
+- **Make corrections visible:** Errors must be corrected with a record of what changed and why.
+- **Do not overstate completion:** A plan, prototype, partial inventory, or AI-generated summary must not be represented as a completed or independently validated system.
+
+## 11. What completion will mean
+
+The project should not measure progress by the number of pages, institutions listed, or features implemented alone.
+
+Meaningful progress means that a member of the public can select an institution or office and, with appropriate qualifications and source access, determine:
+
+- What it is and where it sits in the governmental structure.
+- What law creates it and what authority it possesses.
+- What it is required, permitted, and prohibited to do.
+- What it says its responsibilities and practices are.
+- What the available evidence demonstrates about its conduct and use of public resources.
+- Where the evidence is incomplete, disputed, or inconsistent with the legal or institutional account.
+- Which human officials and institutions had relevant decision authority or oversight responsibility.
+- What lawful mechanisms exist to obtain records, seek explanation, challenge action, or pursue a remedy.
+- What remains unknown and what evidence would be needed to resolve it.
+
+The project succeeds to the extent that these questions become answerable through transparent, honest, source-grounded records and lawful human accountability.
+
+---
+
+## 12. Status maintenance
+
+This document is a working status record, not a claim that the planned system exists. It should be updated when a stage begins or is completed, when scope or governing decisions change, and when a material limitation or dependency is discovered.
+
+Status changes should identify:
+
+- What artifact or capability changed.
+- What evidence supports the reported status.
+- What remains incomplete.
+- Who reviewed or approved the change, where applicable.
+- The next dependency or action.
+
+**Current position:** The project has an established purpose and initial governing principles, a README, and preserved formation history. The next deliverable is the Foundational Charter, followed by a formal research and evidence methodology. The first substantive research task should begin only after those standards are documented.
+
+**Governing objective:** Make government understandable to the people, make the exercise of public authority inspectable, and make every divergence between authority, representation, and conduct visible and answerable through lawful human accountability.
