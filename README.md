@@ -1,0 +1,198 @@
+# American Government Accountability System
+
+A constitutional and institutional examination of the United States government, documenting its legal authorities, responsibilities, operations, and accountability gaps while developing a transparent, human-governed framework for public oversight and institutional improvement.
+
+**Project status:** Foundational research and architecture  
+**Current phase:** Baseline documentation of the United States government as it legally and institutionally exists today
+
+---
+
+## Purpose
+
+This project aims to make the structure and operation of American government understandable, inspectable, and accountable to the people.
+
+It begins with a disciplined examination of the government that exists: the Constitution, laws, institutions, offices, delegated authorities, responsibilities, procedures, oversight mechanisms, and documented conduct. It will identify gaps, conflicts, ambiguities, and failures without presuming that every discrepancy is misconduct or that every institutional practice is unlawful.
+
+Only after that baseline is sufficiently documented will the project develop and evaluate proposed improvements.
+
+The objective is not to replace the United States Constitution or create an authority above it. The Constitution and other applicable law remain the sources of governmental authority. This project is a framework for documenting how that authority is established, exercised, limited, reviewed, and made accountable.
+
+## Foundational principles
+
+The project is guided by **THA: Transparency, Honesty, and Agency**.
+
+- **Transparency:** Governmental authority, responsibilities, decisions, resources, procedures, and performance should be open to public inspection to the fullest extent compatible with narrowly justified legal restrictions.
+- **Honesty:** Information must distinguish verified facts, primary-source evidence, institutional claims, interpretation, uncertainty, missing records, and unresolved questions. The project must not present an assertion as an established fact.
+- **Agency:** People must be able to investigate, understand, question, challenge, and propose changes to government. Access to information must not be artificially limited by a person's education, credentials, income, or social position.
+
+These principles operate within constitutional rights, due process, separation of powers, federalism, and the lawful limits of each institution.
+
+## Foundational accountability rule
+
+Governmental authority, governmental representations, and governmental conduct must be traceable to one another.
+
+For every office or institution examined, the project must distinguish:
+
+1. **What the law requires or authorizes** — constitutional provisions, statutes, regulations, binding judicial decisions, and other applicable legal instruments.
+2. **What the office says it is responsible for and what it says it does** — official descriptions, policies, procedures, reports, public statements, and interpretations.
+3. **What the available evidence demonstrates it actually does** — decisions, records, expenditures, actions, omissions, outcomes, audits, investigations, and other verifiable evidence.
+
+Any divergence must be made visible, supported by evidence where available, assigned to the appropriate responsible authority for review, and tracked until it is lawfully resolved or clearly identified as unresolved.
+
+An institution's explanation of its conduct is evidence of its position. It is not, by itself, proof that the conduct was lawful or that the institution fulfilled its obligations.
+
+A discrepancy is not automatically proof of wrongdoing. It may reflect misconduct, conflicting authorities, outdated law, administrative failure, incomplete evidence, a legitimate legal dispute, or an unforeseen circumstance. The project must identify which explanation is supported, what remains uncertain, and who has lawful authority to determine the consequences.
+
+## Human authority is absolute
+
+AI and other automated systems may assist with research, retrieval, analysis, comparison, monitoring, explanation, coordination, and the identification of inconsistencies.
+
+**AI is never a governmental authority.**
+
+No AI system may independently authorize, approve, execute, or validate a consequential governmental action. Automated findings are not legal judgments. Consequential actions must remain subject to authorization by an identifiable human decision-maker who possesses the relevant lawful authority, has access to the material evidence, and can reject the system's recommendation.
+
+The human decision-maker and the institution remain accountable. AI must not be permitted to grant itself authority, obscure who made a decision, or serve as the final judge of its own performance.
+
+## Public access and citizen agency
+
+The project envisions public access that supports both initial understanding and progressively deeper investigation.
+
+People should be able to:
+
+- Explore government offices, institutions, jurisdictions, responsibilities, and authority relationships.
+- Read the underlying constitutional, statutory, regulatory, judicial, and administrative sources.
+- Move from accessible explanations to detailed legal, technical, historical, and evidentiary material.
+- Inspect what an office is required to do, what it claims to do, and what the available evidence shows.
+- Identify who made or authorized a decision and the legal authority under which it was made.
+- Examine budgets, expenditures, contracts, performance, audits, findings, and responses.
+- Ask questions, seek public records, submit complaints, challenge decisions through lawful processes, and track responses.
+- Develop and submit proposals for changes to laws, institutions, procedures, and public policy.
+
+Explanations may adapt to the reader's questions and level of understanding, but the underlying source material and available depth should not be artificially restricted. Access must not depend on wealth, credentials, education, or social standing.
+
+## Scope and research sequence
+
+The initial scope is the **United States federal government**. State, territorial, tribal, and local government structures will be addressed through clearly distinguished legal and institutional frameworks rather than treated as subordinate copies of the federal model.
+
+### Phase 1 — Document the existing system
+
+Establish a source-grounded baseline of:
+
+- The U.S. Constitution and amendments.
+- The legislative, executive, and judicial branches.
+- Constitutional offices and statutory offices.
+- Departments, agencies, commissions, boards, government corporations, and other federal institutions.
+- Officeholders, appointment or election mechanisms, terms, duties, and qualifications.
+- Legal authorities, delegated powers, jurisdiction, and limitations.
+- Reporting, oversight, audit, complaint, appeal, and enforcement mechanisms.
+- Public budgets, appropriations, expenditures, and institutional resources.
+- Actual operations and documented performance, to the extent reliable evidence is available.
+- Conflicts, overlaps, gaps, ambiguities, and discrepancies between legal requirements, institutional representations, and demonstrated conduct.
+
+The baseline must distinguish constitutional offices, statutory offices, administrative positions, and other institutional roles. An inventory is not complete merely because it lists prominent elected officials or department heads.
+
+### Phase 2 — Map authority and accountability
+
+Connect each office and institution to:
+
+- Its legal basis and source of authority.
+- Its purpose and required responsibilities.
+- Its permitted and prohibited actions.
+- Its relationships with other institutions.
+- Its oversight and review mechanisms.
+- The human officials accountable for decisions and omissions.
+- The evidence needed to assess whether responsibilities are being fulfilled.
+
+### Phase 3 — Design public inspection and participation
+
+Develop the architecture for public understanding, evidence access, records discovery, inquiry, complaints, challenges, appeals, and proposals.
+
+### Phase 4 — Evaluate and propose improvements
+
+Only after the existing system has been documented sufficiently should proposed reforms be developed. Each proposal must identify the problem it addresses, its legal basis, affected institutions, implementation requirements, costs and trade-offs, risks, and the lawful process required to adopt it.
+
+Proposals must remain clearly separated from descriptions of current law and current institutional practice.
+
+## Office accountability record
+
+Each office or institutional role should ultimately have a structured record covering:
+
+1. **Identity:** Official title, institution, branch, organizational relationships, officeholder, and selection method.
+2. **Legal foundation:** Constitutional provisions, statutes, regulations, binding judicial interpretations, and other relevant legal sources.
+3. **Purpose:** The public purpose for which the office exists.
+4. **Responsibilities:** Required duties, functions, deliverables, and reporting obligations.
+5. **Authority boundaries:** Powers granted, powers withheld, prohibited conduct, jurisdiction, and required approvals.
+6. **Resources:** Appropriations, expenditures, personnel, contracts, assets, and other relevant resources.
+7. **Oversight:** Audits, legislative oversight, inspectors general, judicial review, ethics mechanisms, and other controls.
+8. **Declared practice:** The office's own descriptions of its procedures, responsibilities, and performance.
+9. **Demonstrated conduct:** Evidence of decisions, actions, omissions, outcomes, and performance.
+10. **Discrepancies and open questions:** Conflicts, missing evidence, unresolved interpretations, and matters requiring review.
+11. **Public agency:** Available routes for questions, records requests, complaints, challenges, appeals, and proposals.
+12. **Provenance and revision history:** Source references, dates, verification status, changes, and review history.
+
+## Evidence and research standards
+
+The project will prioritize primary sources and preserve traceability from claims to supporting material.
+
+Expected source categories include:
+
+- The Constitution and amendments.
+- The United States Code and applicable session laws.
+- The Code of Federal Regulations and Federal Register.
+- Supreme Court and other relevant federal court decisions.
+- Official government manuals, organizational records, directives, and reports.
+- Congressional records, hearings, committee materials, and oversight reports.
+- Inspectors general, auditors, and other independent oversight bodies.
+- Budgets, appropriations, spending records, contracts, and procurement records.
+- Public records obtained through lawful disclosure processes.
+- Credible secondary research, used with its source status clearly identified.
+
+Every substantive finding should identify its source, date, relevant jurisdiction, and verification status. Conflicting sources must be recorded rather than silently reconciled. Missing or inaccessible evidence must be disclosed.
+
+The project must distinguish among **fact, source statement, institutional claim, interpretation, allegation, finding by an authorized body, and unresolved question**. An allegation or investigation must not be represented as an established finding of misconduct.
+
+National-security restrictions and other lawful grounds for withholding information must be narrowly applied, legally justified, documented, independently reviewable where appropriate, and revisited when the basis for withholding no longer applies. The existence of a restriction should be disclosed to the extent legally permitted.
+
+## What this project is not
+
+- It is not a replacement for the U.S. Constitution.
+- It is not a political party, campaign, or endorsement platform.
+- It is not an assumption that all public officials or institutions are corrupt.
+- It is not a mechanism for bypassing constitutional checks, due process, or lawful jurisdiction.
+- It is not an AI system that governs, exercises public authority, or makes final accountability determinations.
+- It is not yet a deployed public platform or a completed inventory of government institutions.
+
+## Initial work areas
+
+The initial research and documentation structure is expected to include:
+
+- **Constitutional foundation** — constitutional text, amendments, interpretation, and governing principles.
+- **Government inventory** — branches, institutions, offices, roles, and organizational relationships.
+- **Authority and jurisdiction** — legal sources, delegated authority, boundaries, and interinstitutional relationships.
+- **Responsibilities and operations** — required duties, declared practices, and demonstrated conduct.
+- **Oversight and remedies** — audits, investigations, review, complaints, appeals, and enforcement.
+- **Public access and participation** — information discovery, explanation, inquiry, challenge, and proposals.
+- **Evidence and provenance** — source records, verification, citations, uncertainty, and revision history.
+- **Proposed improvements** — kept separate from the baseline record of the existing system.
+
+This structure is a starting point and will evolve as the research establishes what is needed.
+
+## Working standard
+
+The project should make it possible for a member of the public to ask, of any government office:
+
+- What is this office legally required and authorized to do?
+- Where does that authority come from?
+- What are its responsibilities and limits?
+- What does the office claim it does?
+- What evidence demonstrates what it actually does?
+- Where do the law, the office's representations, and its conduct diverge?
+- Who had the authority and responsibility to make the relevant decision?
+- What oversight, review, or remedy is available?
+- How can the public inspect the evidence and participate in the lawful process of change?
+
+The system should make those questions answerable through traceable evidence and clear institutional responsibility—not through institutional assurances or automated conclusions.
+
+---
+
+**The governing objective:** Make government understandable to the people, make the exercise of public authority inspectable, and make every divergence between authority, representation, and conduct visible and answerable through lawful human accountability.
