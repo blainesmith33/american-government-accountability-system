@@ -1,0 +1,487 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": null,
+  "context_truncation_continuation": {
+    "boundary_message_id": "14b15606-826a-4f01-ac61-02e8b476262a",
+    "source_conversation_gizmo_id": "g-p-6b15f0b69a4c81918e20fdafc7f2bf97",
+    "source_conversation_id": "6b15fc86-aee4-83e8-b206-285de60af486",
+    "source_conversation_owner_id": "user-5Ah3Jq5MjieLw3Vp9tHTJRDj",
+    "source_conversation_title": "Clone Project Repository (2)",
+    "visible_from_message_id": null
+  },
+  "conversation_id": "6b16008d-0558-83e8-afb0-9acf8e3270f8",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6b15f0b69a4c81918e20fdafc7f2bf97",
+  "create_time": 1796604045.762393,
+  "current_node": "d3ed82c1-9a41-4f74-b0ce-47d1e0e09492",
+  "default_model_slug": "auto",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6b15f0b69a4c81918e20fdafc7f2bf97",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "0e12a7e3-50c4-4bca-a6df-b8f815a08efc": {
+      "children": [
+        "b536baaf-dbd9-456c-b166-e2fe6208a348"
+      ],
+      "id": "0e12a7e3-50c4-4bca-a6df-b8f815a08efc",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "f136f19f-da0e-47f9-b5fd-34f98c7287b9",
+          "thoughts": [
+            {
+              "chunks": [],
+              "content": "I’m correcting the sequence: extracting files doesn’t create a commit, and pushing only sends committed changes. From the repository root, run:\n\n```bash\ngit add extracted_chats/ && git commit -m \"Archive extracted chats\" && git push origin main\n```",
+              "finished": true,
+              "summary": "Fixing the Git workflow"
+            },
+            {
+              "chunks": [],
+              "content": "",
+              "finished": true,
+              "summary": "Fixed the Git workflow"
+            }
+          ]
+        },
+        "create_time": 1796604126.992055,
+        "end_turn": false,
+        "id": "0e12a7e3-50c4-4bca-a6df-b8f815a08efc",
+        "metadata": {
+          "can_save": false,
+          "citations": [],
+          "content_references": [],
+          "conversation_followup_suggestions_eligible": false,
+          "cot_version": "v5",
+          "default_model_slug": "auto",
+          "disable_turn_actions": true,
+          "gizmo_id": "g-p-6b15f0b69a4c81918e20fdafc7f2bf97",
+          "hide_inline_actions": true,
+          "message_type": "next",
+          "model_slug": "gpt-6-mini",
+          "model_switcher_deny": [],
+          "parent_id": "f136f19f-da0e-47f9-b5fd-34f98c7287b9",
+          "reasoning_start_time": 1796604118.2128918,
+          "reasoning_status": "is_reasoning",
+          "request_id": "057193d0-c6ce-4661-9fb6-03ed24455cf6",
+          "resolved_model_slug": "gpt-6-mini",
+          "summary_type": "raw_cot",
+          "tool_icons": [],
+          "turn_exchange_id": "0c0f71a1-9c91-40b4-aa8a-a31cc6a70981",
+          "turn_id": "d019040c-eccb-46f9-b6f9-ab9677066fe4",
+          "working_turn_id": "0c0f71a1-9c91-40b4-aa8a-a31cc6a70981"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1796604128.744787,
+        "weight": 1
+      },
+      "parent": "5a675c93-0417-4261-b8b8-07870c986f92"
+    },
+    "14b15606-826a-4f01-ac61-02e8b476262a": {
+      "children": [
+        "5a675c93-0417-4261-b8b8-07870c986f92"
+      ],
+      "id": "14b15606-826a-4f01-ac61-02e8b476262a",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "You're right to question that. I may have assumed the repository state was unchanged when it wasn't.\n\nThere are two different things to distinguish:\n\n- `git push origin main` returning **Everything up-to-date** means GitHub already has every commit currently on your local `main` branch.\n- It does **not** necessarily mean newly extracted files were committed. Git only pushes commits, not uncommitted files.\n\nIf your archive was committed in `52755ee` and GitHub now contains that commit, then the synchronization is complete.\n\n**Which command returned “Everything up-to-date”:**\n\n1. `git pull --rebase origin main`\n2. `git push origin main`\n\nThat distinction will tell us what happened without making you run another round of diagnostics."
+          ]
+        },
+        "create_time": 1796604013.829392,
+        "end_turn": true,
+        "id": "14b15606-826a-4f01-ac61-02e8b476262a",
+        "metadata": {
+          "branching_from_conversation_id": "6b15fc86-aee4-83e8-b206-285de60af486",
+          "branching_from_conversation_owner": "user-5Ah3Jq5MjieLw3Vp9tHTJRDj",
+          "branching_from_conversation_title": "Clone Project Repository (2)",
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "conversation_followup_suggestions_eligible": false,
+          "cot_version": "v5",
+          "default_model_slug": "auto",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6b15f0b69a4c81918e20fdafc7f2bf97",
+          "is_complete": true,
+          "is_context_truncation_continuation": true,
+          "message_type": "next",
+          "model_dil_v2": {
+            "appData": {
+              "opGenui": {
+                "componentResults": {},
+                "interactionSurface": "mainline",
+                "modelDataBindings": {}
+              }
+            },
+            "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"]),__dil.jsx(\"text\",null,__dilConstants[\"1\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"2\"]),__dilConstants[\"3\"],__dil.jsx(\"bold\",null,__dilConstants[\"4\"]),__dilConstants[\"5\"],__dil.jsx(\"code\",null,__dilConstants[\"6\"]),__dilConstants[\"7\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"8\"],__dil.jsx(\"bold\",null,__dilConstants[\"9\"]),__dilConstants[\"10\"]))),__dil.jsx(\"text\",null,__dilConstants[\"11\"],__dil.jsx(\"code\",null,__dilConstants[\"12\"]),__dilConstants[\"13\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"14\"])),__dil.jsx(\"list\",{\"marker\":\"number\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"15\"]))),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"16\"])))),__dil.jsx(\"text\",null,__dilConstants[\"17\"]));},{\"key\":\"body:0\"}));",
+            "constants": {
+              "0": "You're right to question that. I may have assumed the repository state was unchanged when it wasn't.",
+              "1": "There are two different things to distinguish:",
+              "2": "git push origin main",
+              "3": " returning ",
+              "4": "Everything up-to-date",
+              "5": " means GitHub already has every commit currently on your local ",
+              "6": "main",
+              "7": " branch.",
+              "8": "It does ",
+              "9": "not",
+              "10": " necessarily mean newly extracted files were committed. Git only pushes commits, not uncommitted files.",
+              "11": "If your archive was committed in ",
+              "12": "52755ee",
+              "13": " and GitHub now contains that commit, then the synchronization is complete.",
+              "14": "Which command returned “Everything up-to-date”:",
+              "15": "git pull --rebase origin main",
+              "16": "git push origin main",
+              "17": "That distinction will tell us what happened without making you run another round of diagnostics."
+            },
+            "fallbackMarkdown": "You're right to question that. I may have assumed the repository state was unchanged when it wasn't.\n\nThere are two different things to distinguish\\:\n\n- `git push origin main` returning **Everything up-to-date** means GitHub already has every commit currently on your local `main` branch.\n- It does **not** necessarily mean newly extracted files were committed. Git only pushes commits, not uncommitted files.\n\nIf your archive was committed in `52755ee` and GitHub now contains that commit, then the synchronization is complete.\n\n**Which command returned “Everything up-to-date”\\:**\n\n1. `git pull --rebase origin main`\n2. `git push origin main`\n\nThat distinction will tell us what happened without making you run another round of diagnostics.",
+            "fallbackMarkdownVersion": 1
+          },
+          "model_slug": "gpt-6-mini",
+          "model_switcher_deny": [],
+          "resolved_model_slug": "gpt-6-mini",
+          "search_result_groups": [],
+          "turn_id": "84113e28-d442-46e5-8d2c-3b63e12b6a2c",
+          "view_state": {},
+          "working_turn_id": "4c067ba3-d9ca-4e13-ad22-e70a23a484f1"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1796604017.775995,
+        "weight": 1
+      },
+      "parent": "2527a7c7-6019-48a3-80ca-8913d4616560"
+    },
+    "2527a7c7-6019-48a3-80ca-8913d4616560": {
+      "children": [
+        "14b15606-826a-4f01-ac61-02e8b476262a"
+      ],
+      "id": "2527a7c7-6019-48a3-80ca-8913d4616560",
+      "message": null,
+      "parent": null
+    },
+    "5a675c93-0417-4261-b8b8-07870c986f92": {
+      "children": [
+        "0e12a7e3-50c4-4bca-a6df-b8f815a08efc"
+      ],
+      "id": "5a675c93-0417-4261-b8b8-07870c986f92",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "ok, I guess we'll spend this chat fixing your stupidity. the whole point of this is to make sure that when a chat is out of context, that I can extract it immediately, put it into the extracted_chats folder, and fucking push it so that you can read it in the next chat. if you don't give me the proper command, I can't fucking do it"
+          ]
+        },
+        "create_time": 1796604117.256,
+        "end_turn": null,
+        "id": "5a675c93-0417-4261-b8b8-07870c986f92",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "057193d0-c6ce-4661-9fb6-03ed24455cf6",
+          "turn_exchange_id": "0c0f71a1-9c91-40b4-aa8a-a31cc6a70981",
+          "turn_id": "b8e80f13-85b7-5be0-9e76-c93ba42bff4d",
+          "working_turn_id": "0c0f71a1-9c91-40b4-aa8a-a31cc6a70981"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1796604140.075829,
+        "weight": 1
+      },
+      "parent": "14b15606-826a-4f01-ac61-02e8b476262a"
+    },
+    "b536baaf-dbd9-456c-b166-e2fe6208a348": {
+      "children": [
+        "e031d27e-f207-4385-8e19-019f7ea962bd"
+      ],
+      "id": "b536baaf-dbd9-456c-b166-e2fe6208a348",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "2f602d40-b49c-4741-bd16-1c40e0db9618",
+          "thoughts": [
+            {
+              "chunks": [],
+              "content": "",
+              "finished": true,
+              "summary": ""
+            }
+          ]
+        },
+        "create_time": 1796604128.747026,
+        "end_turn": false,
+        "id": "b536baaf-dbd9-456c-b166-e2fe6208a348",
+        "metadata": {
+          "can_save": false,
+          "conversation_followup_suggestions_eligible": false,
+          "cot_version": "v5",
+          "default_model_slug": "auto",
+          "message_type": "next",
+          "model_slug": "gpt-6-mini",
+          "model_switcher_deny": [],
+          "parent_id": "0e12a7e3-50c4-4bca-a6df-b8f815a08efc",
+          "reasoning_start_time": 1796604118.2128918,
+          "reasoning_status": "is_reasoning",
+          "request_id": "057193d0-c6ce-4661-9fb6-03ed24455cf6",
+          "resolved_model_slug": "gpt-6-mini",
+          "turn_exchange_id": "0c0f71a1-9c91-40b4-aa8a-a31cc6a70981",
+          "turn_id": "d019040c-eccb-46f9-b6f9-ab9677066fe4",
+          "working_turn_id": "0c0f71a1-9c91-40b4-aa8a-a31cc6a70981"
+        },
+        "recipient": "all",
+        "status": "in_progress",
+        "update_time": 1796604128.747026,
+        "weight": 1
+      },
+      "parent": "0e12a7e3-50c4-4bca-a6df-b8f815a08efc"
+    },
+    "d3ed82c1-9a41-4f74-b0ce-47d1e0e09492": {
+      "children": [],
+      "id": "d3ed82c1-9a41-4f74-b0ce-47d1e0e09492",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "You're right. I gave you the wrong command because I treated `git push` as though it also stages and commits your extracted files. **It does not.** That's the exact step I failed to account for.\n\nYour normal hand-off needs to do three things:\n\n1. Stage the newly extracted conversation files.\n2. Commit them to your local repository.\n3. Push that commit to GitHub.\n\n**This is the command sequence you should normally use after extracting a chat**, from inside the repository directory:\n\n```bash\ngit add extracted_chats/ && git commit -m \"Archive project conversation\" && git push origin main\n```\n\nThat's the workflow we should have established from the beginning.\n\n- `git add` stages the archive files.\n- `git commit` records them in Git.\n- `git push` sends the commit to GitHub over SSH.\n\nThe `&&` ensures each step must succeed before the next runs.\n\nIf the push is rejected because the branches have diverged, stop there. We handle that separately without risking your work.\n\n**Going forward, when you say you've extracted a conversation, this is the standard command I should give you—not `git push origin main` by itself.**"
+          ]
+        },
+        "create_time": 1796604128.750794,
+        "end_turn": true,
+        "id": "d3ed82c1-9a41-4f74-b0ce-47d1e0e09492",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "code_blocks": {
+            "0": {
+              "edited": false,
+              "id": "fqlu8x",
+              "preview_language": null,
+              "previewable": false
+            }
+          },
+          "content_references": [
+            {
+              "alt": null,
+              "category": "code_block",
+              "data": {
+                "content": "git add extracted_chats/ && git commit -m \"Archive project conversation\" && git push origin main",
+                "language": "bash",
+                "widget_type": "code_block"
+              },
+              "end_idx": 597,
+              "matched_text": "```bash\ngit add extracted_chats/ && git commit -m \"Archive project conversation\" && git push origin main\n```",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 489,
+              "type": "client_defined_widget"
+            }
+          ],
+          "conversation_followup_suggestions_eligible": false,
+          "cot_version": "v5",
+          "default_model_slug": "auto",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6b15f0b69a4c81918e20fdafc7f2bf97",
+          "is_complete": true,
+          "message_type": "next",
+          "model_dil_v2": {
+            "appData": {
+              "opGenui": {
+                "componentResults": {},
+                "interactionSurface": "mainline",
+                "modelDataBindings": {}
+              }
+            },
+            "clientDefinedWidgets": {
+              "c966c961-6475-5f62-a899-4830b1c87be6": {
+                "isStreaming": false,
+                "refIndex": 0,
+                "status": "resolved"
+              }
+            },
+            "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"],__dil.jsx(\"code\",null,__dilConstants[\"1\"]),__dilConstants[\"2\"],__dil.jsx(\"bold\",null,__dilConstants[\"3\"]),__dilConstants[\"4\"]),__dil.jsx(\"text\",null,__dilConstants[\"5\"]),__dil.jsx(\"list\",{\"marker\":\"number\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"6\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"7\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"8\"]))),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"9\"]),__dilConstants[\"10\"]),(__dilConstants[\"12\"]==null?__dil.jsx(\"__chatgptClientDefinedWidget\",{\"key\":\"cdw:0\",\"invocationId\":__dilConstants[\"11\"]}):__dilConstants[\"12\"].type===\"math\"?__dil.jsx(\"math\",{\"key\":\"cdw:0\",\"value\":__dilConstants[\"12\"].value}):__dilConstants[\"12\"].type===\"text\"?__dil.jsx(\"text\",{\"key\":\"cdw:0\"},__dilConstants[\"12\"].value):null),__dil.jsx(\"text\",null,__dilConstants[\"13\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"14\"]),__dilConstants[\"15\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"16\"]),__dilConstants[\"17\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"code\",null,__dilConstants[\"18\"]),__dilConstants[\"19\"]))),__dil.jsx(\"text\",null,__dilConstants[\"20\"],__dil.jsx(\"code\",null,__dilConstants[\"21\"]),__dilConstants[\"22\"]),__dil.jsx(\"text\",null,__dilConstants[\"23\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"24\"],__dil.jsx(\"code\",null,__dilConstants[\"25\"]),__dilConstants[\"26\"])));},{\"key\":\"body:0\"}));",
+            "constants": {
+              "0": "You're right. I gave you the wrong command because I treated ",
+              "1": "git push",
+              "2": " as though it also stages and commits your extracted files. ",
+              "3": "It does not.",
+              "4": " That's the exact step I failed to account for.",
+              "5": "Your normal hand-off needs to do three things:",
+              "6": "Stage the newly extracted conversation files.",
+              "7": "Commit them to your local repository.",
+              "8": "Push that commit to GitHub.",
+              "9": "This is the command sequence you should normally use after extracting a chat",
+              "10": ", from inside the repository directory:",
+              "11": "c966c961-6475-5f62-a899-4830b1c87be6",
+              "12": null,
+              "13": "That's the workflow we should have established from the beginning.",
+              "14": "git add",
+              "15": " stages the archive files.",
+              "16": "git commit",
+              "17": " records them in Git.",
+              "18": "git push",
+              "19": " sends the commit to GitHub over SSH.",
+              "20": "The ",
+              "21": "&&",
+              "22": " ensures each step must succeed before the next runs.",
+              "23": "If the push is rejected because the branches have diverged, stop there. We handle that separately without risking your work.",
+              "24": "Going forward, when you say you've extracted a conversation, this is the standard command I should give you—not ",
+              "25": "git push origin main",
+              "26": " by itself."
+            },
+            "fallbackMarkdown": "You're right. I gave you the wrong command because I treated `git push` as though it also stages and commits your extracted files. **It does not.** That's the exact step I failed to account for.\n\nYour normal hand-off needs to do three things\\:\n\n1. Stage the newly extracted conversation files.\n2. Commit them to your local repository.\n3. Push that commit to GitHub.\n\n**This is the command sequence you should normally use after extracting a chat**, from inside the repository directory\\:\n\n```bash\ngit add extracted_chats/ && git commit -m \"Archive project conversation\" && git push origin main\n```\n\nThat's the workflow we should have established from the beginning.\n\n- `git add` stages the archive files.\n- `git commit` records them in Git.\n- `git push` sends the commit to GitHub over SSH.\n\nThe `&&` ensures each step must succeed before the next runs.\n\nIf the push is rejected because the branches have diverged, stop there. We handle that separately without risking your work.\n\n**Going forward, when you say you've extracted a conversation, this is the standard command I should give you—not `git push origin main` by itself.**",
+            "fallbackMarkdownVersion": 1
+          },
+          "model_slug": "gpt-6-mini",
+          "model_switcher_deny": [],
+          "parent_id": "e031d27e-f207-4385-8e19-019f7ea962bd",
+          "request_id": "057193d0-c6ce-4661-9fb6-03ed24455cf6",
+          "resolved_model_slug": "gpt-6-mini",
+          "search_result_groups": [],
+          "turn_exchange_id": "0c0f71a1-9c91-40b4-aa8a-a31cc6a70981",
+          "turn_id": "d019040c-eccb-46f9-b6f9-ab9677066fe4",
+          "view_state": {},
+          "working_turn_id": "0c0f71a1-9c91-40b4-aa8a-a31cc6a70981"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1796604210.737845,
+        "weight": 1
+      },
+      "parent": "e031d27e-f207-4385-8e19-019f7ea962bd"
+    },
+    "e031d27e-f207-4385-8e19-019f7ea962bd": {
+      "children": [
+        "d3ed82c1-9a41-4f74-b0ce-47d1e0e09492"
+      ],
+      "id": "e031d27e-f207-4385-8e19-019f7ea962bd",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Worked for 10s",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1796604128.748663,
+        "end_turn": false,
+        "id": "e031d27e-f207-4385-8e19-019f7ea962bd",
+        "metadata": {
+          "can_save": false,
+          "conversation_followup_suggestions_eligible": false,
+          "cot_version": "v5",
+          "default_model_slug": "auto",
+          "disable_turn_actions": true,
+          "finished_duration_sec": 10,
+          "hide_inline_actions": true,
+          "message_type": "next",
+          "model_slug": "gpt-6-mini",
+          "model_switcher_deny": [],
+          "parent_id": "b536baaf-dbd9-456c-b166-e2fe6208a348",
+          "reasoning_end_time": 1796604128.741933,
+          "reasoning_recap_type": "collapse",
+          "reasoning_start_time": 1796604118.2128918,
+          "reasoning_status": "reasoning_ended",
+          "request_id": "057193d0-c6ce-4661-9fb6-03ed24455cf6",
+          "resolved_model_slug": "gpt-6-mini",
+          "turn_exchange_id": "0c0f71a1-9c91-40b4-aa8a-a31cc6a70981",
+          "turn_id": "d019040c-eccb-46f9-b6f9-ab9677066fe4",
+          "working_turn_id": "0c0f71a1-9c91-40b4-aa8a-a31cc6a70981"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1796604128.748663,
+        "weight": 1
+      },
+      "parent": "b536baaf-dbd9-456c-b166-e2fe6208a348"
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "https://www.govinfo.gov/?utm_source=chatgpt.com",
+    "https://www.federalregister.gov/?utm_source=chatgpt.com",
+    "https://www.govinfo.gov/",
+    "https://www.uscourts.gov/?utm_source=chatgpt.com",
+    "https://github.com/blainesmith33/american-government-accountability-system/blob/main/docs/PROJECT_STATUS.md",
+    "https://constitution.congress.gov/?utm_source=chatgpt.com",
+    "https://www.uscourts.gov/",
+    "https://www.federalregister.gov/",
+    "https://github.com/blainesmith33/american-government-accountability-system/blob/main/FOUNDATIONAL_CHARTER.md?utm_source=chatgpt.com",
+    "https://www.ecfr.gov/",
+    "https://www.supremecourt.gov/?utm_source=chatgpt.com",
+    "https://constitution.congress.gov/",
+    "https://www.supremecourt.gov/",
+    "mailto:contacto@kamanau.org",
+    "https://github.com/blainesmith33/american-government-accountability-system/blob/main/docs/PROJECT_STATUS.md?utm_source=chatgpt.com",
+    "https://uscode.house.gov/?utm_source=chatgpt.com",
+    "https://www.openai.com",
+    "https://github.com/blainesmith33/american-government-accountability-system/blob/main/README.md",
+    "https://uscode.house.gov/",
+    "https://www.ecfr.gov/?utm_source=chatgpt.com",
+    "https://github.com/blainesmith33/american-government-accountability-system/blob/main/FOUNDATIONAL_CHARTER.md",
+    "https://github.com/blainesmith33/american-government-accountability-system/blob/main/README.md?utm_source=chatgpt.com"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "Clone Project Repository (3)",
+  "update_time": 1796604210.765827,
+  "voice": null
+}
