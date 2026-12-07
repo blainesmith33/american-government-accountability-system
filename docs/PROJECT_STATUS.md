@@ -102,6 +102,14 @@ The Constitution and applicable law remain the sources and limits of governmenta
 
 This decision does not establish a simplistic universal ranking for every legal instrument. Regulations, judicial decisions, executive actions, administrative interpretations, and nonbinding guidance must each be classified according to their governing legal framework and actual legal effect. The project must not treat an institutional interpretation or assertion as proof that the interpretation is legally correct.
 
+### 3.8 Preservation of historical legal sources and evaluation across legal changes
+
+**Adopted decision (approved 2026-12-06):** Preserve original legal-source texts and historically applicable versions, together with sufficient provenance to establish the source, issuing authority, jurisdiction, publication or enactment date, effective dates, retrieval or verification date, and subsequent amendments, repeal, replacement, or judicial treatment.
+
+Government conduct must be evaluated against the law applicable to that conduct at the time it occurred. A later amendment, repeal, replacement, or other legal change does not, merely by occurring, excuse, validate, or erase the legal significance of earlier conduct. Conduct continuing or occurring after a change must be evaluated against the law applicable to that later conduct. Whether a later legal change has retroactive effect is a separate legal question that must be analyzed under the governing rules and recorded with its supporting authority; retroactive effect must not be presumed either way.
+
+Historical versions must remain available for comparison. Current law must not be substituted for the historically applicable text when examining earlier conduct. The project must preserve uncertainty and disputes about effective dates, applicability, transition provisions, and retroactivity for qualified human/legal review.
+
 ## 4. Current repository state
 
 | Area | Current state |
@@ -169,7 +177,7 @@ Planned artifacts:
 - Privacy, security, and responsible disclosure principles.
 - Scope, terminology, and change-control rules.
 
-The adopted charter makes the project's purpose and non-negotiable constraints explicit. The adopted legal-foundation decision also establishes that the Constitution and enacted federal law are the primary legal foundation, with executive and administrative interpretations and actions assessed separately according to their actual legal authority. The remaining Stage 1 work is to formalize source selection, version control, verification, citation, evidence classification, legal analysis, challenge, correction, review, and withdrawal procedures.
+The adopted charter makes the project's purpose and non-negotiable constraints explicit. The adopted legal-foundation decision also establishes that the Constitution and enacted federal law are the primary legal foundation, with executive and administrative interpretations and actions assessed separately according to their actual legal authority. The remaining Stage 1 work is to formalize source selection, version control, verification, citation, evidence classification, legal analysis, challenge, correction, review, and withdrawal procedures. Historical-source preservation and evaluation of conduct under the law applicable at the time are adopted requirements; their operational procedures must be specified in the methodology.
 
 **Exit condition:** The project has an agreed, documented standard for what counts as evidence, how uncertainty is represented, how conclusions are reviewed, and who retains decision authority.
 
@@ -189,7 +197,7 @@ Initial source categories:
 - Inspectors general, Government Accountability Office, and other oversight records.
 - Budgets, appropriations, procurement, contract, and spending records.
 
-For each source, record its issuing authority, source location, date, jurisdiction, legal or evidentiary status, relevant version, retrieval or verification date, and relationship to the claims it supports. The project has not yet decided whether preservation of original source texts and historical versions will be a mandatory requirement. That question remains open; it must be resolved before the source registry's versioning and preservation rules are finalized.
+For each source, record its issuing authority, source location, date, jurisdiction, legal or evidentiary status, relevant version, effective dates, retrieval or verification date, and relationship to the claims it supports. Preserve original source texts and historically applicable versions, along with provenance and a record of subsequent changes. The source registry's versioning and preservation rules must implement the adopted requirement to evaluate conduct against the law applicable when it occurred.
 
 Secondary sources may help locate, explain, or contextualize primary material, but their status must remain clear. Conflicts between sources must be recorded and examined rather than silently resolved.
 
@@ -342,7 +350,7 @@ These labels must be defined precisely in the Stage 1 methodology. They should n
 
 The next work remains foundational. The project must complete its research and evidence methodology before beginning substantive government findings or scaling the institutional inventory.
 
-1. **Resolve remaining Stage 1 methodology decisions.** The outstanding question includes whether original legal-source texts and historical versions must be preserved. Identify any other necessary rules for source provenance, verification, evidence classification, uncertainty, correction, and human review.
+1. **Resolve remaining Stage 1 methodology decisions.** Historical legal-source preservation and contemporaneous-law evaluation are now adopted requirements. Identify any remaining necessary rules for source provenance, verification, evidence classification, uncertainty, correction, and human review.
 2. **Draft the Research and Evidence Methodology.** Convert adopted governance and methodology decisions into operational procedures, definitions, review requirements, and completion criteria.
 3. **Review and approve the methodology.** Keep unresolved questions visible; do not begin substantive government findings under an unfinished standard.
 4. **Finalize only the repository structure needed for the methodology and source registry.** Reuse existing documents and directories; do not create empty or speculative structures.
@@ -398,6 +406,6 @@ Status changes should identify:
 - Who reviewed or approved the change, where applicable.
 - The next dependency or action.
 
-**Current position (2026-12-06):** The repository contains the README, the adopted Foundational Charter, the working Project Status document, and six Markdown conversation archives with matching raw JSON exports. The primary legal-foundation decision is adopted: the Constitution and enacted federal law form the primary legal foundation, while executive and administrative interpretations and actions are recorded separately and assessed according to their actual legal authority. The project is in **Stage 1 — research and evidence methodology**. The Charter and core governance decisions are established; the methodology is not yet complete. No legal-source registry, federal institution inventory, authority map, structured government spending/performance research, public-facing platform, or independent validation process has been established. The immediate next task is to resolve the outstanding methodology questions and produce the Research and Evidence Methodology. One open question is whether original legal-source texts and historical versions must be preserved as evidence. Stage 1 must not be marked complete until its documented exit condition is satisfied.
+**Current position (2026-12-06):** The repository contains the README, the adopted Foundational Charter, the working Project Status document, and six Markdown conversation archives with matching raw JSON exports. The primary legal-foundation decision is adopted: the Constitution and enacted federal law form the primary legal foundation, while executive and administrative interpretations and actions are recorded separately and assessed according to their actual legal authority. Historical legal-source preservation is also adopted: conduct must be evaluated against the law applicable when it occurred; later legal changes do not automatically excuse or validate earlier conduct, and any claimed retroactive effect requires separate legal analysis. The project is in **Stage 1 — research and evidence methodology**. The Charter and core governance decisions are established; the methodology is not yet complete. No legal-source registry, federal institution inventory, authority map, structured government spending/performance research, public-facing platform, or independent validation process has been established. The immediate next task is to resolve the outstanding methodology questions and produce the Research and Evidence Methodology. One open question is whether original legal-source texts and historical versions must be preserved as evidence. Stage 1 must not be marked complete until its documented exit condition is satisfied.
 
 **Governing objective:** Make government understandable to the people, make the exercise of public authority inspectable, and make every divergence between authority, representation, and conduct visible and answerable through lawful human accountability.
