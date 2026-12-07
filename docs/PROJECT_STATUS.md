@@ -3,8 +3,8 @@
 **Project:** American Government Accountability System  
 **Repository:** `blainesmith33/american-government-accountability-system`  
 **Status date:** 2026-12-06  
-**Current phase:** Project foundation and research-method design  
-**Status:** Initialized; substantive research and system design have not yet begun
+**Current phase:** Foundational governance established; research-method design  
+**Status:** Foundational Charter adopted; substantive research and system design have not yet begun
 
 ---
 
@@ -19,7 +19,7 @@ The repository has been initialized with:
 - A project README establishing purpose, scope, foundational principles, human-authority boundaries, evidence expectations, and the intended research sequence.
 - An `extracted_chats/` archive containing three Markdown conversation records and their corresponding raw JSON exports. These preserve the discussions from which the project originated and the decisions made during its initial formation.
 
-The project is therefore **founded but not yet operationalized**. Its purpose and several non-negotiable principles are established. Its research methodology, formal charter, source registry, institutional inventory, data structures, and public-facing system remain to be developed.
+The project is therefore **founded, with its governing charter adopted, but not yet operationalized**. Its purpose, foundational principles, and governing constraints are established. Its research methodology, source registry, institutional inventory, data structures, and public-facing system remain to be developed.
 
 This document records that distinction so that plans are not mistaken for completed work.
 
@@ -103,7 +103,7 @@ The Constitution and applicable law remain the sources and limits of governmenta
 | GitHub repository | Created; public repository on `main` |
 | README | Present; establishes project purpose and foundational direction |
 | Project history | Three extracted conversation records committed under `extracted_chats/`, with matching raw JSON files |
-| Foundational Charter | Not yet created |
+| Foundational Charter | Adopted; `FOUNDATIONAL_CHARTER.md` at repository root |
 | Research methodology | Not yet formalized |
 | Evidence classification standard | Described in the README; detailed operational rules remain to be written |
 | Legal-source registry | Not yet created |
@@ -163,7 +163,7 @@ Planned artifacts:
 - Privacy, security, and responsible disclosure principles.
 - Scope, terminology, and change-control rules.
 
-The charter should make the project's purpose and non-negotiable constraints explicit. The methodology should explain how claims are sourced, verified, challenged, updated, and withdrawn.
+The adopted charter makes the project's purpose and non-negotiable constraints explicit. The remaining Stage 1 work is to formalize how claims are sourced, verified, challenged, updated, and withdrawn.
 
 **Exit condition:** The project has an agreed, documented standard for what counts as evidence, how uncertainty is represented, how conclusions are reviewed, and who retains decision authority.
 
@@ -392,6 +392,6 @@ Status changes should identify:
 - Who reviewed or approved the change, where applicable.
 - The next dependency or action.
 
-**Current position:** The project has an established purpose and initial governing principles, a README, and preserved formation history. The next deliverable is the Foundational Charter, followed by a formal research and evidence methodology. The first substantive research task should begin only after those standards are documented.
+**Current position:** The project has an established purpose and governing principles, a README, preserved formation history, and an adopted Foundational Charter. The next deliverable is a formal research and evidence methodology. The first substantive research task should begin only after those standards are documented.
 
 **Governing objective:** Make government understandable to the people, make the exercise of public authority inspectable, and make every divergence between authority, representation, and conduct visible and answerable through lawful human accountability.
