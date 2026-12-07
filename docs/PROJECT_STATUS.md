@@ -3,8 +3,8 @@
 **Project:** American Government Accountability System  
 **Repository:** `blainesmith33/american-government-accountability-system`  
 **Status date:** 2026-12-06  
-**Current phase:** Foundational governance established; research-method design  
-**Status:** Foundational Charter adopted; substantive research and system design have not yet begun
+**Current phase:** Stage 1 — research and evidence methodology (in progress)  
+**Status:** Foundational Charter adopted; governing principles and the primary legal-foundation approach established; operational research methodology remains incomplete
 
 ---
 
@@ -17,9 +17,9 @@ The project begins by documenting the government as it legally and institutional
 The repository has been initialized with:
 
 - A project README establishing purpose, scope, foundational principles, human-authority boundaries, evidence expectations, and the intended research sequence.
-- An `extracted_chats/` archive containing three Markdown conversation records and their corresponding raw JSON exports. These preserve the discussions from which the project originated and the decisions made during its initial formation.
+- An `extracted_chats/` archive containing six Markdown conversation records and their corresponding raw JSON exports. These preserve the project's formation, governance decisions, and subsequent development discussions.
 
-The project is therefore **founded, with its governing charter adopted, but not yet operationalized**. Its purpose, foundational principles, and governing constraints are established. Its research methodology, source registry, institutional inventory, data structures, and public-facing system remain to be developed.
+The project is **founded, with its Foundational Charter adopted, but not yet operationalized**. Its purpose, governing principles, accountability standard, human-authority boundary, and initial legal-foundation approach are established. Stage 1 remains active because the operational research and evidence methodology has not yet been completed. The legal-source registry, institutional inventory, data structures, substantive government research, and public-facing system have not yet been developed.
 
 This document records that distinction so that plans are not mistaken for completed work.
 
@@ -96,16 +96,22 @@ The project is not intended to replace the Constitution, establish an authority 
 
 The Constitution and applicable law remain the sources and limits of governmental authority. The project documents, analyzes, and makes that authority more inspectable; it does not grant itself governmental power.
 
+### 3.7 Primary legal foundation and treatment of executive and administrative action
+
+**Adopted decision:** The Constitution and enacted federal law are the project's primary legal foundation. Executive and administrative interpretations, instruments, policies, and actions must be documented separately and assessed according to their actual legal authority, scope, applicability, and effect.
+
+This decision does not establish a simplistic universal ranking for every legal instrument. Regulations, judicial decisions, executive actions, administrative interpretations, and nonbinding guidance must each be classified according to their governing legal framework and actual legal effect. The project must not treat an institutional interpretation or assertion as proof that the interpretation is legally correct.
+
 ## 4. Current repository state
 
 | Area | Current state |
 |---|---|
 | GitHub repository | Created; public repository on `main` |
 | README | Present; establishes project purpose and foundational direction |
-| Project history | Three extracted conversation records committed under `extracted_chats/`, with matching raw JSON files |
+| Project history | Six extracted conversation records committed under `extracted_chats/`, each with a matching raw JSON file |
 | Foundational Charter | Adopted; `FOUNDATIONAL_CHARTER.md` at repository root |
-| Research methodology | Not yet formalized |
-| Evidence classification standard | Described in the README; detailed operational rules remain to be written |
+| Research methodology | Not yet formalized; current Stage 1 deliverable |
+| Evidence classification standard | Initial vocabulary described in the README and this status document; formal definitions and operational rules remain to be written |
 | Legal-source registry | Not yet created |
 | Federal institution and office inventory | Not yet created |
 | Authority and responsibility records | Not yet created |
@@ -163,7 +169,7 @@ Planned artifacts:
 - Privacy, security, and responsible disclosure principles.
 - Scope, terminology, and change-control rules.
 
-The adopted charter makes the project's purpose and non-negotiable constraints explicit. The remaining Stage 1 work is to formalize how claims are sourced, verified, challenged, updated, and withdrawn.
+The adopted charter makes the project's purpose and non-negotiable constraints explicit. The adopted legal-foundation decision also establishes that the Constitution and enacted federal law are the primary legal foundation, with executive and administrative interpretations and actions assessed separately according to their actual legal authority. The remaining Stage 1 work is to formalize source selection, version control, verification, citation, evidence classification, legal analysis, challenge, correction, review, and withdrawal procedures.
 
 **Exit condition:** The project has an agreed, documented standard for what counts as evidence, how uncertainty is represented, how conclusions are reviewed, and who retains decision authority.
 
@@ -183,12 +189,13 @@ Initial source categories:
 - Inspectors general, Government Accountability Office, and other oversight records.
 - Budgets, appropriations, procurement, contract, and spending records.
 
-For each source, record its issuing authority, source location, date, jurisdiction, legal or evidentiary status, relevant version, retrieval or verification date, and relationship to the claims it supports.
+For each source, record its issuing authority, source location, date, jurisdiction, legal or evidentiary status, relevant version, retrieval or verification date, and relationship to the claims it supports. The project has not yet decided whether preservation of original source texts and historical versions will be a mandatory requirement. That question remains open; it must be resolved before the source registry's versioning and preservation rules are finalized.
 
 Secondary sources may help locate, explain, or contextualize primary material, but their status must remain clear. Conflicts between sources must be recorded and examined rather than silently resolved.
 
-**Exit condition:** A usable source registry and citation practice exist, and the project's foundational legal claims can be traced to identifiable source material.
+**Adopted legal-foundation rule:** The Constitution and enacted federal law are the primary legal foundation. Executive and administrative interpretations and actions are recorded separately and assessed according to their actual legal authority, scope, applicability, and effect. Other legal instruments must be classified according to their actual legal status and effect; no simplistic universal ranking is presumed.
 
+**Exit condition:** A usable source registry and citation practice exist, and the project's foundational legal claims can be traced to identifiable source material.
 ### Stage 3 — Inventory federal institutions and offices
 
 **Objective:** Establish what institutions and offices exist, how they are constituted, and how they relate to one another.
@@ -333,17 +340,16 @@ These labels must be defined precisely in the Stage 1 methodology. They should n
 
 ## 9. Immediate next actions
 
-The next work should be deliberately foundational rather than attempting to inventory the entire federal government immediately.
+The next work remains foundational. The project must complete its research and evidence methodology before beginning substantive government findings or scaling the institutional inventory.
 
-1. **Create the Foundational Charter.** Convert the established purpose, THA principles, constitutional boundaries, human-authority requirements, and accountability rule into a governing project document.
-2. **Create the Research and Evidence Methodology.** Define source hierarchy, verification, citation, evidence status, legal interpretation, uncertainty, corrections, and review.
-3. **Define the initial repository structure.** Organize charter and governance documents, source registry, constitutional materials, institution records, research workstreams, architecture, and project history without prematurely creating empty or misleading inventories.
-4. **Build the source registry.** Start with primary constitutional and statutory sources and authoritative institutional references.
-5. **Establish the federal inventory schema.** Test the proposed record model on a small number of institutions before scaling it.
-6. **Select a pilot institution or office.** Use it to test whether the methodology can connect law, institutional claims, actual evidence, responsible human authorities, and oversight routes.
-7. **Review and revise the methodology.** Record failures and ambiguities exposed by the pilot before expanding coverage.
+1. **Resolve remaining Stage 1 methodology decisions.** The outstanding question includes whether original legal-source texts and historical versions must be preserved. Identify any other necessary rules for source provenance, verification, evidence classification, uncertainty, correction, and human review.
+2. **Draft the Research and Evidence Methodology.** Convert adopted governance and methodology decisions into operational procedures, definitions, review requirements, and completion criteria.
+3. **Review and approve the methodology.** Keep unresolved questions visible; do not begin substantive government findings under an unfinished standard.
+4. **Finalize only the repository structure needed for the methodology and source registry.** Reuse existing documents and directories; do not create empty or speculative structures.
+5. **Begin Stage 2 after Stage 1 exit criteria are met.** Establish the legal-source registry, beginning with the Constitution, enacted federal law, and other authoritative sources classified by their actual legal status and effect.
+6. **Design and test the federal inventory schema** against a small number of institutions after the source and evidence methods are established.
+7. **Select a pilot institution or office** for source availability and methodological value, not because wrongdoing is presumed.
 
-The pilot should be selected for the quality and availability of its source material and its usefulness in testing the method—not because the project has already concluded that the institution has acted improperly.
 
 ## 10. Project controls and integrity requirements
 
@@ -392,6 +398,6 @@ Status changes should identify:
 - Who reviewed or approved the change, where applicable.
 - The next dependency or action.
 
-**Current position:** The project has an established purpose and governing principles, a README, preserved formation history, and an adopted Foundational Charter. The next deliverable is a formal research and evidence methodology. The first substantive research task should begin only after those standards are documented.
+**Current position (2026-12-06):** The repository contains the README, the adopted Foundational Charter, the working Project Status document, and six Markdown conversation archives with matching raw JSON exports. The primary legal-foundation decision is adopted: the Constitution and enacted federal law form the primary legal foundation, while executive and administrative interpretations and actions are recorded separately and assessed according to their actual legal authority. The project is in **Stage 1 — research and evidence methodology**. The Charter and core governance decisions are established; the methodology is not yet complete. No legal-source registry, federal institution inventory, authority map, structured government spending/performance research, public-facing platform, or independent validation process has been established. The immediate next task is to resolve the outstanding methodology questions and produce the Research and Evidence Methodology. One open question is whether original legal-source texts and historical versions must be preserved as evidence. Stage 1 must not be marked complete until its documented exit condition is satisfied.
 
 **Governing objective:** Make government understandable to the people, make the exercise of public authority inspectable, and make every divergence between authority, representation, and conduct visible and answerable through lawful human accountability.
