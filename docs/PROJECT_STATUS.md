@@ -120,7 +120,7 @@ Historical versions must remain available for comparison. Current law must not b
 | Project history | Six extracted conversation records committed under `extracted_chats/`, each with a matching raw JSON file |
 | Foundational Charter | Adopted; `FOUNDATIONAL_CHARTER.md` at repository root |
 | Research methodology | `docs/RESEARCH_AND_EVIDENCE_METHODOLOGY.md` adopted December 6, 2026; operational procedures and limited research validation remain in progress |
-| Evidence classification standard | Initial vocabulary described in the README and this status document; formal definitions and operational rules remain to be written |
+| Evidence classification standard | Definitions and status vocabulary adopted in the Research and Evidence Methodology; record formats and operational application remain to be specified and tested |
 | Legal-source registry | Not yet created |
 | Federal institution and office inventory | Not yet created |
 | Authority and responsibility records | Not yet created |
@@ -183,9 +183,9 @@ Planned artifacts:
 - Privacy, security, and responsible disclosure principles.
 - Scope, terminology, and change-control rules.
 
-The adopted charter makes the project's purpose and non-negotiable constraints explicit. The adopted legal-foundation decision also establishes that the Constitution and enacted federal law are the primary legal foundation, with executive and administrative interpretations and actions assessed separately according to their actual legal authority. The remaining Stage 1 work is to formalize source selection, version control, verification, citation, evidence classification, legal analysis, challenge, correction, review, and withdrawal procedures. Historical-source preservation and evaluation of conduct under the law applicable at the time are adopted requirements; their operational procedures must be specified in the methodology.
+The adopted Charter makes the project's purpose and non-negotiable constraints explicit. The adopted Research and Evidence Methodology formalizes source selection, historical version control, evidence-status definitions, claim documentation, citation, legal analysis, conflicting evidence, review, challenges, corrections, privacy/security, AI-use boundaries, and change control. The remaining Stage 1 work is operational: define usable source and claim record formats, select and document preservation/integrity mechanisms, specify practical verification and review procedures, establish operational challenge/correction workflows, and test the methodology against a limited research exercise. Historical-source preservation and evaluation of conduct under the law applicable at the time are adopted requirements.
 
-**Exit condition:** The project has an agreed, documented standard for what counts as evidence, how uncertainty is represented, how conclusions are reviewed, and who retains decision authority.
+**Exit condition:** The adopted methodology's procedures are sufficiently specified to apply consistently, and a limited research exercise has tested those procedures. The project principal reviews the test results and any required revisions before Stage 1 is marked complete.
 
 ### Stage 2 — Build the constitutional and legal source foundation
 
