@@ -2,9 +2,10 @@
 
 **Project:** American Government Accountability System  
 **Repository:** `blainesmith33/american-government-accountability-system`  
-**Status date:** 2026-12-06  
-**Current phase:** Stage 1 — research and evidence methodology (in progress)  
-**Status:** Foundational Charter adopted; governing principles and the primary legal-foundation approach established; operational research methodology remains incomplete
+**Status date:** 2026-12-07  
+**Current phase:** Stage 1 — methodology adopted; implementation and operational validation in progress  
+**Organizational development:** Nonprofit formation and funding-readiness planning in progress  
+**Status:** Foundational Charter and Research and Evidence Methodology adopted; operational procedures, limited research testing, independent validation, and nonprofit formation remain outstanding
 
 ---
 
@@ -19,7 +20,7 @@ The repository has been initialized with:
 - A project README establishing purpose, scope, foundational principles, human-authority boundaries, evidence expectations, and the intended research sequence.
 - An `extracted_chats/` archive containing six Markdown conversation records and their corresponding raw JSON exports. These preserve the project's formation, governance decisions, and subsequent development discussions.
 
-The project is **founded, with its Foundational Charter adopted, but not yet operationalized**. Its purpose, governing principles, accountability standard, human-authority boundary, and initial legal-foundation approach are established. Stage 1 remains active because the operational research and evidence methodology has not yet been completed. The legal-source registry, institutional inventory, data structures, substantive government research, and public-facing system have not yet been developed.
+The project is **founded, with its Foundational Charter and Research and Evidence Methodology adopted, but not yet operationalized**. Its purpose, governing principles, accountability standard, human-authority boundary, legal-foundation approach, and research/evidence standards are established. Stage 1 remains active because the methodology's operational procedures require further specification and testing against a limited research exercise. The legal-source registry, institutional inventory, operational data structures, substantive government research, and public-facing system have not yet been developed. A separate organizational-development workstream is now examining nonprofit formation, governance, compensation, staffing, and funding readiness; these planning documents do not establish a legal entity or change the project's research sequence.
 
 This document records that distinction so that plans are not mistaken for completed work.
 
@@ -118,14 +119,19 @@ Historical versions must remain available for comparison. Current law must not b
 | README | Present; establishes project purpose and foundational direction |
 | Project history | Six extracted conversation records committed under `extracted_chats/`, each with a matching raw JSON file |
 | Foundational Charter | Adopted; `FOUNDATIONAL_CHARTER.md` at repository root |
-| Research methodology | Not yet formalized; current Stage 1 deliverable |
+| Research methodology | `docs/RESEARCH_AND_EVIDENCE_METHODOLOGY.md` adopted December 6, 2026; operational procedures and limited research validation remain in progress |
 | Evidence classification standard | Initial vocabulary described in the README and this status document; formal definitions and operational rules remain to be written |
 | Legal-source registry | Not yet created |
 | Federal institution and office inventory | Not yet created |
 | Authority and responsibility records | Not yet created |
 | Spending and performance research | Not yet started as a structured research workstream |
 | Public-facing software or platform | Not implemented |
-| Independent validation process | Not yet established |
+| Independent validation process | Not yet established; limited methodology testing and independent validation remain outstanding |
+| Nonprofit organizational direction | Nonprofit direction accepted in planning; legal structure and tax treatment require qualified review |
+| Nonprofit formation and governance blueprint | Working draft developed in conversation; not yet committed as an approved repository artifact |
+| Founding Board | No candidates recruited or directors appointed |
+| Legal formation | No corporation formed; no EIN or IRS exemption application submitted |
+| Funding and operations | No grants secured; no organizational operations or employment established |
 
 The initial conversation archive preserves project formation and decisions. It is not a completed research corpus about the government.
 
@@ -348,15 +354,22 @@ These labels must be defined precisely in the Stage 1 methodology. They should n
 
 ## 9. Immediate next actions
 
-The next work remains foundational. The project must complete its research and evidence methodology before beginning substantive government findings or scaling the institutional inventory.
+The next work must preserve two distinct but coordinated tracks. Nonprofit formation planning does not replace or reorder the adopted research-development sequence.
 
-1. **Resolve remaining Stage 1 methodology decisions.** Historical legal-source preservation and contemporaneous-law evaluation are now adopted requirements. Identify any remaining necessary rules for source provenance, verification, evidence classification, uncertainty, correction, and human review.
-2. **Draft the Research and Evidence Methodology.** Convert adopted governance and methodology decisions into operational procedures, definitions, review requirements, and completion criteria.
-3. **Review and approve the methodology.** Keep unresolved questions visible; do not begin substantive government findings under an unfinished standard.
-4. **Finalize only the repository structure needed for the methodology and source registry.** Reuse existing documents and directories; do not create empty or speculative structures.
-5. **Begin Stage 2 after Stage 1 exit criteria are met.** Establish the legal-source registry, beginning with the Constitution, enacted federal law, and other authoritative sources classified by their actual legal status and effect.
-6. **Design and test the federal inventory schema** against a small number of institutions after the source and evidence methods are established.
-7. **Select a pilot institution or office** for source availability and methodological value, not because wrongdoing is presumed.
+### Research and methodology track
+
+1. **Specify operational procedures.** Define source-record and claim-record formats, preservation and integrity mechanisms, practical verification procedures, review roles and thresholds, challenge/correction workflows, and privacy/security handling.
+2. **Conduct a limited research exercise.** Apply the adopted methodology to a carefully scoped legal/institutional question; document failures, ambiguities, reviewer findings, and required revisions.
+3. **Complete human review and validation.** The project principal must review the test results and any proposed methodology changes. Do not mark Stage 1 complete until its exit criteria are satisfied.
+4. **Proceed to Stage 2 only after Stage 1 exit criteria are met.** Establish the legal-source registry using authoritative sources classified by actual legal status and effect.
+5. **Design and test the federal inventory schema** against a small number of institutions after source and evidence methods are operationally usable.
+
+### Nonprofit formation and funding-readiness track
+
+6. **Resolve outstanding organizational design questions.** Confirm the proposed Arizona nonprofit structure, statutory membership approach, Board composition and terms, founder/Board relationship, public-access policy, and legally workable protection of the adopted AGAS Charter with qualified counsel.
+7. **Prepare the counsel packet.** Consolidate the adopted Charter and methodology, organizational purpose, formation/governance blueprint, Board competency profile, staffing and compensation assumptions, preliminary budget, and legal questions.
+8. **Obtain qualified legal and financial review before filing or public fundraising representations.** No incorporation, tax-exemption claim, hiring, or grant acceptance is authorized by planning documents alone.
+9. **Recruit founding directors only after the governance requirements are sufficiently reviewed** so candidates understand the actual fiduciary responsibilities and independence expectations.
 
 
 ## 10. Project controls and integrity requirements
@@ -394,7 +407,39 @@ The project succeeds to the extent that these questions become answerable throug
 
 ---
 
-## 12. Status maintenance
+
+## 12. Nonprofit formation and organizational development
+
+The project principal has accepted nonprofit development as the organizational direction for supporting AGAS. This is a planning direction, not a completed legal determination or authorization to operate. The organization and AGAS remain distinct: the nonprofit would be the legal entity, employer, grant recipient, and accountable operator; AGAS would be its principal research initiative and public-facing framework.
+
+### Current planning assumptions
+
+- Investigate an Arizona nonprofit corporation and federal recognition under Internal Revenue Code Section 501(c)(3), subject to qualified legal and tax review. Neither incorporation nor tax-exempt eligibility has been established.
+- Preserve free public access to the public-facing research and educational work as the current direction. Exact eligibility rules for interactive participation and sensitive systems remain unresolved.
+- A five-person independent founding Board is a working recommendation, not an adopted composition or legal requirement.
+- Founder / Executive Director is the proposed initial executive role. Corporate authority, Board composition, statutory membership, Charter-protection mechanisms, and founder participation in Board governance require legal review and founder decisions.
+- The $260,000 annual founder compensation figure is an accepted planning assumption for evaluation, not approved compensation or an entitlement. Any compensation must be independently reviewed and approved by disinterested directors using appropriate comparability information and documented procedures.
+- Preliminary staffing and budget figures remain estimates requiring validation. Hiring must depend on actual workload, lawful authorization, and available funding.
+- Donor and grant conditions must be evaluated for mission compatibility and must not control research conclusions.
+
+### Proposed formation sequence
+
+1. Resolve organizational design and tax-structure questions with qualified counsel.
+2. Identify and screen independent founding Board candidates against documented competency and conflict criteria.
+3. Prepare and review Articles, bylaws, conflict procedures, financial controls, and initial resolutions.
+4. Incorporate only after the governing documents and statutory requirements are reviewed.
+5. Establish the Board, officers, financial controls, banking, records, and compliance calendar.
+6. Obtain an EIN after legal formation and prepare the appropriate IRS exemption application.
+7. Complete applicable state, federal, employment, charitable solicitation, insurance, and grant-registration requirements.
+8. Begin operations only when legally authorized, adequately funded, and governed by approved policies.
+
+### Status limitations
+
+No nonprofit corporation has been formed. No directors have been appointed. No counsel or accountant has been formally engaged. No EIN, IRS exemption application, grant registration, bank account, grant award, employment relationship, or operational public platform has been established through this planning work. A fiscal sponsor has not been selected. The organizational formation and funding-readiness blueprint and Board recruitment package remain conversation-level working drafts until reviewed and explicitly approved for repository inclusion.
+
+This organizational-development track does not alter the adopted Foundational Charter, Research and Evidence Methodology, or the research-development sequence. The nonprofit must implement the project's adopted principles; it must not silently redefine them.
+
+## 13. Status maintenance
 
 This document is a working status record, not a claim that the planned system exists. It should be updated when a stage begins or is completed, when scope or governing decisions change, and when a material limitation or dependency is discovered.
 
@@ -406,6 +451,6 @@ Status changes should identify:
 - Who reviewed or approved the change, where applicable.
 - The next dependency or action.
 
-**Current position (2026-12-06):** The repository contains the README, the adopted Foundational Charter, the working Project Status document, and six Markdown conversation archives with matching raw JSON exports. The primary legal-foundation decision is adopted: the Constitution and enacted federal law form the primary legal foundation, while executive and administrative interpretations and actions are recorded separately and assessed according to their actual legal authority. Historical legal-source preservation is also adopted: conduct must be evaluated against the law applicable when it occurred; later legal changes do not automatically excuse or validate earlier conduct, and any claimed retroactive effect requires separate legal analysis. The project is in **Stage 1 — research and evidence methodology**. The Charter and core governance decisions are established; the methodology is not yet complete. No legal-source registry, federal institution inventory, authority map, structured government spending/performance research, public-facing platform, or independent validation process has been established. The immediate next task is to resolve the remaining methodology questions and produce the Research and Evidence Methodology. Historical-source preservation is adopted; its operational procedures remain to be specified. Stage 1 must not be marked complete until its documented exit condition is satisfied.
+**Current position (2026-12-07):** The repository contains the README, adopted Foundational Charter, adopted Research and Evidence Methodology, Project Status record, and six Markdown conversation archives with matching raw JSON exports. The primary legal-foundation decision is adopted: the Constitution and enacted federal law form the primary legal foundation, while executive and administrative interpretations and actions are recorded separately and assessed according to their actual legal authority. Historical legal-source preservation is adopted: conduct must be evaluated against the law applicable when it occurred; later legal changes do not automatically excuse or validate earlier conduct, and any claimed retroactive effect requires separate legal analysis. Stage 1 methodology standards are adopted, but operational procedures, a limited research exercise, and validation remain outstanding; Stage 1 is therefore not complete. No legal-source registry, federal institution inventory, authority map, structured government spending/performance research, public-facing platform, or independent validation process has been established. A parallel nonprofit-development workstream has begun at the planning level: nonprofit direction has been accepted, and preliminary formation, Board, staffing, compensation, and funding frameworks have been discussed. These remain proposals and planning assumptions. No Board candidates have been recruited or appointed; no legal entity has been formed; no EIN or IRS exemption application has been submitted; no funding has been secured; and no organizational operations or employment have begun. The next actions are to operationalize and test the methodology while resolving nonprofit formation questions and obtaining qualified legal and financial review. Stage 1 must not be marked complete until its documented exit condition is satisfied.
 
 **Governing objective:** Make government understandable to the people, make the exercise of public authority inspectable, and make every divergence between authority, representation, and conduct visible and answerable through lawful human accountability.
