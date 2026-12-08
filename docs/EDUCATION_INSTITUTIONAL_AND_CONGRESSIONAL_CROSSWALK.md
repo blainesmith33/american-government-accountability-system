@@ -89,7 +89,7 @@ The FY2026 AFR organizational chart shows the Secretary and Chief of Staff at th
 - Office of Postsecondary Education (OPE)
 - Federal Student Aid (FSA)
 
-The Department's public office directory identifies 17 principal offices. The AFR chart and public directory are dated institutional representations. They should be reconciled against the DEOA, other component-establishing statutes, current delegations, internal organization orders, and position schedules. The chart does not itself establish whether each office has an independent statutory existence or which functions are legally vested in a particular officer.
+The Department's public office directory identifies 17 principal offices. The FY2026 AFR chart also separately shows the Office of Inspector General (OIG); the inventory below therefore records the 17 directory offices plus OIG as a separate oversight component (18 functional entries), rather than silently forcing the two source populations into one count. The AFR chart and public directory are dated institutional representations. They should be reconciled against the DEOA, other component-establishing statutes, current delegations, internal organization orders, and position schedules. The chart does not itself establish whether each office has an independent statutory existence or which functions are legally vested in a particular officer.
 
 ### 3.2 Principal office/function discovery register
 
