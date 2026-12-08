@@ -69,6 +69,7 @@ The Charter and Methodology remain adopted governing documents. The original-con
 3. docs/HISTORICAL_RESEARCH_AND_SOURCE_ACQUISITION_FRAMEWORK.md
 4. docs/AGAS_STRUCTURED_KNOWLEDGE_AND_RAG_ARCHITECTURE.md
 5. docs/CONGRESSIONAL_INSTITUTIONAL_REGISTER.md
+6. docs/FEDERAL_AGENCY_TO_CONGRESSIONAL_COMMITTEE_CROSSWALK.md
 6. docs/ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md
 
 This audit records the coverage and status of the documentation pass.
