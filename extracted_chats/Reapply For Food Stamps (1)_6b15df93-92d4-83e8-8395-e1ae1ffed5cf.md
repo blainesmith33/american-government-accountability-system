@@ -1,7 +1,7 @@
 # Reapply For Food Stamps (1)
 
 - Conversation ID: `6b15df93-92d4-83e8-8395-e1ae1ffed5cf`
-- Exported: 2026-12-06T23:43:46.500Z
+- Exported: 2026-12-08T01:04:35.364Z
 - Scope: human-visible user/assistant messages on the active conversation branch
 - Raw source: matching .raw.json archive containing the complete ChatGPT conversation endpoint response
 

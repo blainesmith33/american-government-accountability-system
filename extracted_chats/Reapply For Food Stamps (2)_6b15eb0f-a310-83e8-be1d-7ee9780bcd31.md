@@ -1,7 +1,7 @@
 # Reapply For Food Stamps (2)
 
 - Conversation ID: `6b15eb0f-a310-83e8-be1d-7ee9780bcd31`
-- Exported: 2026-12-06T23:43:57.135Z
+- Exported: 2026-12-08T01:05:16.428Z
 - Scope: human-visible user/assistant messages on the active conversation branch
 - Raw source: matching .raw.json archive containing the complete ChatGPT conversation endpoint response
 
@@ -157,3 +157,84 @@ It is also consistent with the README. I would keep the About text exactly as yo
 One distinction worth preserving as the project develops: **transparent, honest, human-governed** should become enforceable design requirements, not merely descriptive language.
 
 That means every proposed feature, process, and institutional record will eventually need to demonstrate how it satisfies those principles.
+
+## User
+
+how do I resolve my repo in git from my local repo when you push something for me to github
+
+## Assistant
+
+When I make a commit and push it directly to GitHub, your local repository becomes behind the remote repository. You need to **pull my changes into your local repository** before continuing your work.
+
+For this project, use SSH and `git pull --rebase`.
+
+### 1. Open your local repository
+
+```bash
+cd /path/to/american-government-accountability-system
+```
+
+### 2. Check your local working state
+
+```bash
+git status
+```
+
+If your working tree is clean, continue.
+
+### 3. Retrieve and integrate my changes
+
+```bash
+git fetch origin
+git pull --rebase origin main
+```
+
+This retrieves the GitHub changes and replays any of your local commits on top of them.
+
+### 4. Verify synchronization
+
+```bash
+git status
+```
+
+You should see:
+
+```text
+Your branch is up to date with 'origin/main'.
+nothing to commit, working tree clean
+```
+
+### If you have uncommitted local changes
+
+Don't run the pull blindly. Commit your work first, or preserve it with a stash:
+
+```bash
+git stash push -u -m "Local work before syncing with GitHub"
+git pull --rebase origin main
+git stash pop
+```
+
+If conflicts occur, resolve them before continuing.
+
+### The normal workflow going forward
+
+| Situation | Command |
+|---|---|
+| I push changes to GitHub | `git pull --rebase origin main` |
+| You want to upload your local commits | `git push origin main` |
+| You want to inspect remote changes first | `git fetch origin` |
+| You want to check synchronization | `git status` |
+
+**Important:** This assumes your `origin` remote is already configured for SSH. You can verify it with:
+
+```bash
+git remote -v
+```
+
+It should point to:
+
+```text
+git@github.com:blainesmith33/american-government-accountability-system.git
+```
+
+This gives us a straightforward division of responsibility: I can update GitHub directly, and you synchronize those changes locally with `git pull --rebase origin main`. Neither of us needs to overwrite the other's work.
