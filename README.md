@@ -244,3 +244,5 @@ Organizational planning and rights records:
 [Project Status](docs/PROJECT_STATUS.md) records current phase, limitations, and next actions. [Project Documentation Completeness Audit](docs/PROJECT_DOCUMENTATION_AUDIT.md) maps recent conversation work to standalone records.
 
 **Status distinction:** the Charter and Research and Evidence Methodology are adopted governing documents. The additional research specifications, registers, and organizational plan are working documents. They do not establish that inventories, databases, RAG systems, public services, nonprofit operations, or independent validation have been implemented.
+
+- [VA Institutional, Program, Funding, and Congressional Relationship Map](docs/VA_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md)
