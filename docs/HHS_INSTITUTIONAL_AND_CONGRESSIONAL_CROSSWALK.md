@@ -93,7 +93,7 @@ For every function, establish:
 
 Primary sources:
 - U.S. Code, Title 42: https://uscode.house.gov/
-- Reorganization Plan No. 1 of 1953: https://uscode.house.gov/uscode-cgi/fastweb.exe?getdoc+uscview+t41t42+0+1++%2842%20U.S.C.%203501%29
+- Reorganization Plan No. 1 of 1953: https://uscode.house.gov/uscode/text/42/3501
 - HHS Laws and Regulations: https://www.hhs.gov/regulations/index.html
 
 ## 3. Institutional structure and component inventory
