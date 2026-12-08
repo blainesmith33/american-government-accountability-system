@@ -559,7 +559,7 @@ The current public organization data gap, GAO's workforce and award-data finding
 
 30. CRS R48624, FY2026 State/Foreign Operations appropriations: https://www.congress.gov/crs-product/R48624
 31. CRS R48956, FY2027 NSRP budget and appropriations: https://www.congress.gov/crs-product/R48956
-32. Department of State FY2027 Congressional Budget Justification: https://www.state.gov/wp-content/uploads/2026/04/FY2027-Department-of-State-Congressional-Budget-Justification-Final.pdf
+32. Department of State FY2027 Congressional Budget Justification: https://static1.squarespace.com/static/67dc1334991b6340d6ee59f2/t/69d547352b2c446a72bdb4b9/1775585077411/FY2027-Department-of-State-Congressional-Budget-Justification-Final-4.3.2026.pdf
 33. P.L. 119-75, FY2026 Consolidated Appropriations Act, Division F: https://www.govinfo.gov/content/pkg/PLAW-119publ75/pdf/PLAW-119publ75.pdf
 34. P.L. 119-103, FY2027 continuing resolution: https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf
 35. Senate Appropriations Committee, FY2027 SFOPS bill and explanatory statement release (November 16, 2026): https://www.appropriations.senate.gov/news/majority/senate-appropriations-committee-releases-final-five-fy-2027-funding-bills
