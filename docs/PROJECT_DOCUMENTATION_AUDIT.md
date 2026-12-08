@@ -72,6 +72,7 @@ The Charter and Methodology remain adopted governing documents. The original-con
 6. docs/FEDERAL_AGENCY_TO_CONGRESSIONAL_COMMITTEE_CROSSWALK.md
 7. docs/ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md
 8. docs/USDA_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md
+9. docs/COMMERCE_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md
 
 This audit records the coverage and status of the documentation pass.
 
@@ -96,13 +97,13 @@ The user also clarified that research independence and publication authority are
 
 ## 6. Work still not completed
 
-The new documents record specifications and preliminary registers; they do not mean the systems or research have been implemented. The Congressional register contains directory-level committee and subcommittee enumeration for both chambers in the 119th Congress. The new jurisdiction map provides a preliminary Rule X/Rule XXV subject-matter crosswalk and records select/special committee authority sources, appropriations distinctions, and the separate oversight evidence model. The federal agency crosswalk provides a first-pass Cabinet-department discovery map. The USDA pilot advances one department to component, program, appropriations, subcommittee, and demonstrated-oversight mapping, while explicitly preserving 2025–2026 organizational changes and legal uncertainty. These records remain preliminary and are not independent legal verification.
+The new documents record specifications and preliminary registers; they do not mean the systems or research have been implemented. The Congressional register contains directory-level committee and subcommittee enumeration for both chambers in the 119th Congress. The new jurisdiction map provides a preliminary Rule X/Rule XXV subject-matter crosswalk and records select/special committee authority sources, appropriations distinctions, and the separate oversight evidence model. The federal agency crosswalk provides a first-pass Cabinet-department discovery map. The USDA pilot advances one department to component, program, appropriations, subcommittee, and demonstrated-oversight mapping, while explicitly preserving 2025–2026 organizational changes and legal uncertainty. These records remain preliminary and are not independent legal verification. The Commerce pilot adds a second department-level example, with a dated component baseline, statutory/function research leads, candidate congressional relationships, CJS appropriations distinctions, selected funding chains, and recent OIG activity. It also distinguishes FY2027 budget proposals from enacted or implemented changes.
 
 Outstanding:
 - Operational testing of the research methodology.
 - Provision-by-provision legal verification of the preliminary House and Senate jurisdiction crosswalk.
 - Complete committee-specific, subcommittee, and select/special committee authority histories.
-- Complete committee-to-agency, program, function, and appropriations-account mapping. A preliminary Cabinet-level crosswalk exists, and USDA has an institution-level pilot; the remaining departments and all component/program/account-level links require further research.
+- Complete committee-to-agency, program, function, and appropriations-account mapping. A preliminary Cabinet-level crosswalk exists, and USDA and Commerce have institution-level pilots; the remaining departments and all component/program/account-level links require further research.
 - Recursive enumeration of federal institutions and subordinate units.
 - Position-level inventory.
 - Contractor and financial-assistance recipient inventory.
