@@ -217,6 +217,11 @@ Current working research and architecture documents:
 Organizational planning and rights records:
 
 - [Organizational Development and Funding Plan](docs/ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md)
+- [Staffing and Compensation Framework](docs/AGAS_STAFFING_AND_COMPENSATION_FRAMEWORK.md)
+- [Multi-Year Financial Plan](docs/AGAS_MULTI_YEAR_FINANCIAL_PLAN.md)
+- [Nonprofit Formation and Funding Readiness Plan](docs/AGAS_NONPROFIT_FORMATION_AND_FUNDING_READINESS_PLAN.md)
+- [Founding Board and Governance Planning Package](docs/AGAS_FOUNDING_BOARD_AND_GOVERNANCE_PACKAGE.md)
+- [Organizational Decision-Rights Working Draft](docs/AGAS_ORGANIZATIONAL_DECISION_RIGHTS_WORKING_DRAFT.md)
 - [Intellectual Property and Rights Inventory](docs/INTELLECTUAL_PROPERTY_AND_RIGHTS_INVENTORY.md)
 
 [Project Status](docs/PROJECT_STATUS.md) records current phase, limitations, and next actions. [Project Documentation Completeness Audit](docs/PROJECT_DOCUMENTATION_AUDIT.md) maps recent conversation work to standalone records.
