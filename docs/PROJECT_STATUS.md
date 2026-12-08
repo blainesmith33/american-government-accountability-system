@@ -18,9 +18,9 @@ The project begins by documenting the government as it legally and institutional
 The repository has been initialized with:
 
 - A project README establishing purpose, scope, foundational principles, human-authority boundaries, evidence expectations, and the intended research sequence.
-- An `extracted_chats/` archive containing six Markdown conversation records and their corresponding raw JSON exports. These preserve the project's formation, governance decisions, and subsequent development discussions.
+- An `extracted_chats/` archive containing 16 Markdown conversation records and 16 corresponding raw JSON exports. These preserve project formation, governance decisions, research architecture, nonprofit planning, and subsequent development discussions.
 
-The project is **founded, with its Foundational Charter and Research and Evidence Methodology adopted, but not yet operationalized**. Its purpose, governing principles, accountability standard, human-authority boundary, legal-foundation approach, and research/evidence standards are established. Stage 1 remains active because the methodology's operational procedures require further specification and testing against a limited research exercise. The legal-source registry, institutional inventory, operational data structures, substantive government research, and public-facing system have not yet been developed. A separate organizational-development workstream is now examining nonprofit formation, governance, compensation, staffing, and funding readiness; these planning documents do not establish a legal entity or change the project's research sequence.
+The project is **founded, with its Foundational Charter and Research and Evidence Methodology adopted, but not yet operationalized**. Its purpose, governing principles, accountability standard, human-authority boundary, legal-foundation approach, and research/evidence standards are established. Stage 1 remains active because operational procedures still require specification and testing against a limited research exercise. Recent conversations have produced working specifications for the federal institutional inventory and taxonomy, financial traceability, historical source acquisition, structured knowledge/RAG architecture, and an initial Congressional/House committee register. These are now standalone repository documents, but they are not yet implemented systems or completed government research. The legal-source registry, complete federal institutional/position inventory, operational data structures, substantive funding-stream research, and public-facing system remain outstanding. A separate organizational-development workstream is documented as preliminary planning; it does not establish a legal entity or change the research sequence.
 
 This document records that distinction so that plans are not mistaken for completed work.
 
@@ -117,23 +117,23 @@ Historical versions must remain available for comparison. Current law must not b
 |---|---|
 | GitHub repository | Created; public repository on `main` |
 | README | Present; establishes project purpose and foundational direction |
-| Project history | Six extracted conversation records committed under `extracted_chats/`, each with a matching raw JSON file |
+| Project history | 16 Markdown conversation archives and 16 matching raw JSON exports under `extracted_chats/` |
 | Foundational Charter | Adopted; `FOUNDATIONAL_CHARTER.md` at repository root |
 | Research methodology | `docs/RESEARCH_AND_EVIDENCE_METHODOLOGY.md` adopted December 6, 2026; operational procedures and limited research validation remain in progress |
 | Evidence classification standard | Definitions and status vocabulary adopted in the Research and Evidence Methodology; record formats and operational application remain to be specified and tested |
-| Legal-source registry | Not yet created |
-| Federal institution and office inventory | Not yet created |
-| Authority and responsibility records | Not yet created |
-| Spending and performance research | Not yet started as a structured research workstream |
+| Legal-source registry | Not yet created; source architecture and requirements documented, but registry itself remains outstanding |
+| Federal institution and office inventory | Scope, taxonomy, completeness standard, and initial three-branch baseline documented; complete entity/position inventory not yet established |
+| Authority and responsibility records | Required-government/actual-government model and financial responsibility mapping specified; populated authority/position records not yet established |
+| Spending and performance research | Financial traceability framework documented; no complete funding stream has yet been researched and traced |
 | Public-facing software or platform | Not implemented |
 | Independent validation process | Not yet established; limited methodology testing and independent validation remain outstanding |
 | Nonprofit organizational direction | Nonprofit direction accepted in planning; legal structure and tax treatment require qualified review |
-| Nonprofit formation and governance blueprint | Working draft developed in conversation; not yet committed as an approved repository artifact |
+| Nonprofit formation and governance blueprint | Preliminary organizational development and funding plan committed as a working document; proposals remain unapproved and require professional review |
 | Founding Board | No candidates recruited or directors appointed |
 | Legal formation | No corporation formed; no EIN or IRS exemption application submitted |
 | Funding and operations | No grants secured; no organizational operations or employment established |
 
-The initial conversation archive preserves project formation and decisions. It is not a completed research corpus about the government.
+The conversation archive preserves project formation and decisions. It is not a completed research corpus about the government. Seven AGAS Funding Strategy conversations provide the principal source history for the recent research-architecture and nonprofit-planning documents.
 
 ## 5. Intended scope and boundaries
 
@@ -227,6 +227,20 @@ For each entry, record its legal basis, organizational placement, jurisdiction, 
 Do not treat an organizational chart or official directory as a complete account of legal authority. Organizational descriptions are source material to be checked against governing law.
 
 **Exit condition:** The federal inventory has a defined coverage boundary, source-backed entries, explicit gaps, and a repeatable process for adding or revising records.
+
+
+
+### Stage 3 working specifications now documented
+
+The following preliminary documents now exist beneath the adopted Charter and Methodology:
+
+- `docs/FEDERAL_INSTITUTIONAL_INVENTORY_FRAMEWORK.md` — federal scope, dual required/actual government models, taxonomy v0.1, every-position requirement, coverage and completeness rules, and initial institutional baseline.
+- `docs/CONGRESSIONAL_INSTITUTIONAL_REGISTER.md` — preliminary Congressional structure and 119th Congress House committee/subcommittee directory enumeration; Senate enumeration remains pending.
+- `docs/FEDERAL_FINANCIAL_TRACEABILITY_FRAMEWORK.md` — three core financial questions, end-to-end traceability, reconciliation, and position-linked financial responsibility.
+- `docs/HISTORICAL_RESEARCH_AND_SOURCE_ACQUISITION_FRAMEWORK.md` — prospective collection, retrospective reconstruction, temporal dates, source collections, acquisition, and historical coverage.
+- `docs/AGAS_STRUCTURED_KNOWLEDGE_AND_RAG_ARCHITECTURE.md` — preserved evidence, structured records, derived retrieval corpus, and public inspection layers.
+
+These documents establish working specifications, not completed inventories, a legal-source registry, an implemented database, or an operational RAG system. The current research sequence and Stage 1 exit criteria remain unchanged. The methodology must still be operationalized and tested before Stage 1 can be closed.
 
 ### Stage 4 — Map authority, responsibility, and accountability
 
@@ -433,6 +447,14 @@ The project principal has accepted nonprofit development as the organizational d
 7. Complete applicable state, federal, employment, charitable solicitation, insurance, and grant-registration requirements.
 8. Begin operations only when legally authorized, adequately funded, and governed by approved policies.
 
+
+
+### Organizational planning document
+
+`docs/ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md` consolidates the nonprofit direction, proposed programs, legal-formation questions, Board planning, founder role and compensation assumptions, staffing scenarios, financial projections, funding channels, grant readiness, and stewardship/IP questions. It is a planning package only. It does not approve a legal structure, Board composition, salary, budget, grant request, hiring, incorporation, or rights transfer. The existing `docs/INTELLECTUAL_PROPERTY_AND_RIGHTS_INVENTORY.md` remains the dedicated preliminary IP record.
+
+`docs/PROJECT_DOCUMENTATION_AUDIT.md` maps the conversation-level work products to their standalone documents and identifies remaining work.
+
 ### Status limitations
 
 No nonprofit corporation has been formed. No directors have been appointed. No counsel or accountant has been formally engaged. No EIN, IRS exemption application, grant registration, bank account, grant award, employment relationship, or operational public platform has been established through this planning work. A fiscal sponsor has not been selected. The organizational formation and funding-readiness blueprint and Board recruitment package remain conversation-level working drafts until reviewed and explicitly approved for repository inclusion.
@@ -451,6 +473,6 @@ Status changes should identify:
 - Who reviewed or approved the change, where applicable.
 - The next dependency or action.
 
-**Current position (2026-12-07):** The repository contains the README, adopted Foundational Charter, adopted Research and Evidence Methodology, Project Status record, and six Markdown conversation archives with matching raw JSON exports. The primary legal-foundation decision is adopted: the Constitution and enacted federal law form the primary legal foundation, while executive and administrative interpretations and actions are recorded separately and assessed according to their actual legal authority. Historical legal-source preservation is adopted: conduct must be evaluated against the law applicable when it occurred; later legal changes do not automatically excuse or validate earlier conduct, and any claimed retroactive effect requires separate legal analysis. Stage 1 methodology standards are adopted, but operational procedures, a limited research exercise, and validation remain outstanding; Stage 1 is therefore not complete. No legal-source registry, federal institution inventory, authority map, structured government spending/performance research, public-facing platform, or independent validation process has been established. A parallel nonprofit-development workstream has begun at the planning level: nonprofit direction has been accepted, and preliminary formation, Board, staffing, compensation, and funding frameworks have been discussed. These remain proposals and planning assumptions. No Board candidates have been recruited or appointed; no legal entity has been formed; no EIN or IRS exemption application has been submitted; no funding has been secured; and no organizational operations or employment have begun. The next actions are to operationalize and test the methodology while resolving nonprofit formation questions and obtaining qualified legal and financial review. Stage 1 must not be marked complete until its documented exit condition is satisfied.
+**Current position (2026-12-07):** The repository contains the README, adopted Foundational Charter, adopted Research and Evidence Methodology, Project Status record, preliminary research-architecture and organizational-planning documents, and 16 Markdown conversation archives with matching raw JSON exports. The primary legal-foundation decision is adopted: the Constitution and enacted federal law form the primary legal foundation, while executive and administrative interpretations and actions are recorded separately and assessed according to their actual legal authority. Historical legal-source preservation is adopted: conduct must be evaluated against the law applicable when it occurred; later legal changes do not automatically excuse or validate earlier conduct, and any claimed retroactive effect requires separate legal analysis. Stage 1 methodology standards are adopted, but operational procedures, a limited research exercise, and validation remain outstanding; Stage 1 is therefore not complete. No legal-source registry, complete federal institution/position inventory, populated authority map, complete funding-stream trace, structured government spending/performance findings, public-facing platform, or independent validation process has been established. Working specifications and an initial House committee directory register have now been documented but are not complete or operational. A parallel nonprofit-development workstream has begun at the planning level: nonprofit direction has been accepted, and preliminary formation, Board, staffing, compensation, and funding frameworks have been documented in `docs/ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md`. These remain proposals and planning assumptions. No Board candidates have been recruited or appointed; no legal entity has been formed; no EIN or IRS exemption application has been submitted; no funding has been secured; and no organizational operations or employment have begun. The next actions are to operationalize and test the methodology while resolving nonprofit formation questions and obtaining qualified legal and financial review. Stage 1 must not be marked complete until its documented exit condition is satisfied.
 
 **Governing objective:** Make government understandable to the people, make the exercise of public authority inspectable, and make every divergence between authority, representation, and conduct visible and answerable through lawful human accountability.
