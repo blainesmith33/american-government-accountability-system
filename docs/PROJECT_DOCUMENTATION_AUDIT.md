@@ -40,7 +40,7 @@ The Charter and Methodology remain adopted governing documents. The original-con
 | Federal taxonomy v0.1 | Funding Strategy (5) | FEDERAL_INSTITUTIONAL_INVENTORY_FRAMEWORK.md |
 | Inventory status, coverage, reconciliation, completion | Funding Strategy (5) | FEDERAL_INSTITUTIONAL_INVENTORY_FRAMEWORK.md |
 | Initial three-branch baseline | Funding Strategy (5)–(6) | FEDERAL_INSTITUTIONAL_INVENTORY_FRAMEWORK.md |
-| House/Senate structure and House committee enumeration | Funding Strategy (6) | CONGRESSIONAL_INSTITUTIONAL_REGISTER.md |
+| House/Senate structure, House committee enumeration, and Senate committee/subcommittee enumeration | Funding Strategy (6) and Senate register continuation (December 7, 2026) | CONGRESSIONAL_INSTITUTIONAL_REGISTER.md |
 | Three core financial questions | Funding Strategy (5) | FEDERAL_FINANCIAL_TRACEABILITY_FRAMEWORK.md |
 | End-to-end funds tracing and trace-stop rules | Funding Strategy (5) | FEDERAL_FINANCIAL_TRACEABILITY_FRAMEWORK.md |
 | Financial reconciliation and position-linked responsibility map | Funding Strategy (5) | FEDERAL_FINANCIAL_TRACEABILITY_FRAMEWORK.md |
@@ -93,12 +93,11 @@ The user also clarified that research independence and publication authority are
 
 ## 6. Work still not completed
 
-The new documents record specifications and preliminary registers; they do not mean the systems or research have been implemented.
+The new documents record specifications and preliminary registers; they do not mean the systems or research have been implemented. The Congressional register now contains directory-level committee and subcommittee enumeration for both chambers in the 119th Congress. Formal jurisdiction and operational evidence remain outstanding.
 
 Outstanding:
 - Operational testing of the research methodology.
-- Complete Senate committee enumeration.
-- Formal committee jurisdiction mapping.
+- Formal House and Senate committee jurisdiction mapping.
 - Recursive enumeration of federal institutions and subordinate units.
 - Position-level inventory.
 - Contractor and financial-assistance recipient inventory.
