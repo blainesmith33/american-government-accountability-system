@@ -1,14 +1,14 @@
 # Congressional Institutional Register
 
 **Version:** 0.1  
-**Status:** Preliminary institutional register; partial enumeration  
+**Status:** Preliminary institutional register; House and Senate committee structures enumerated at directory level  
 **Coverage date:** 119th Congress, Second Session, as of December 7, 2026
 
 ## 1. Purpose and limitations
 
 This document turns the Congressional Institutional Register and House Committee Register developed in the December 7, 2026 conversation into a standalone working record.
 
-The House committee names are based on the House Clerk's 119th Congress, Second Session directory and House Rule X. The Senate committee register has not yet been enumerated.
+The House committee names are based on the House Clerk's 119th Congress, Second Session directory and House Rule X. The Senate committee and subcommittee names, directory-listed leadership, and membership totals have now been enumerated from the official Senate 119th Congress directory. Legal classification is kept separate from the Senate directory's combined presentation of permanent committees.
 
 This is not a complete inventory of congressional institutions, offices, positions, staff, budgets, jurisdiction, or operations. House enumeration is currently at directory and subcommittee-name level. Formal jurisdiction, membership, staffing, expenditures, actual oversight, and historical coverage remain unfinished.
 
@@ -250,13 +250,206 @@ The Permanent Select Committee on Intelligence is separately classified under Ho
 
 Each joint committee receives one institutional record linked to both chambers, its members, staff, functions, and governing authorities.
 
-## 8. Senate register — pending
+## 8. Senate institutional and committee register — 119th Congress
 
-The Senate must be inventoried independently. Do not assume its committees, subcommittees, jurisdiction, staffing, or rules mirror the House.
+### 8.1 Classification and counting
 
-Enumerate standing committees, select and special committees, subcommittees, leadership, membership, staff and positions, budgets and expenditures, legislative jurisdiction, appropriations jurisdiction, oversight responsibility, demonstrated oversight activity, and historical changes.
+The Senate's official directory presents its 119th Congress committees together and states that the Senate has 20 permanent committees and four joint committees. For AGAS classification, preserve the distinction established by Senate Rule XXV and Congressional Research Service analysis:
 
-Joint committees above must be linked to the Senate rather than duplicated as Senate-only entities.
+- **16 standing committees** established under Senate Rule XXV.
+- **Four select or special committees** established by separate Senate resolutions or other specific authority.
+- **Four joint committees** shared by the House and Senate; these are already separately registered in Section 7 and must not be duplicated as Senate-only committees.
+
+The Senate directory's use of a single committee list does not make all listed bodies the same legal or procedural type. The Committee on Indian Affairs is included among the four non-standing/select-or-special bodies in the CRS classification, even though its official directory title does not include the word "Select." The Special Committee on Aging is treated as a standing committee for certain specified Senate-rule purposes under its establishing authority, but it is classified as a special committee in the general committee taxonomy. Preserve both facts rather than forcing a single label.
+
+The official Senate directory currently lists 70 subcommittee entries across the 16 standing committees. The count is a directory-level count for the 119th Congress, not a count of staff, positions, or separate authorities. It should be refreshed against the directory and individual committee rules whenever the Congress or committee structure changes.
+
+### 8.2 Senate standing committees — Rule XXV
+
+The following 16 standing committees are listed under Senate Rule XXV. Subject descriptions are functional summaries only; formal jurisdiction must be taken from the applicable text of Rule XXV and other controlling authorities.
+
+| AGAS ID | Standing committee | Directory chair | Directory ranking member | Directory-listed members |
+|---|---|---|---|---:|
+| S-COM-01 | Agriculture, Nutrition, and Forestry | John Boozman | Amy Klobuchar | 23 |
+| S-COM-02 | Appropriations | Susan M. Collins | Patty Murray | 29 |
+| S-COM-03 | Armed Services | Roger F. Wicker | Jack Reed | 27 |
+| S-COM-04 | Banking, Housing, and Urban Affairs | Tim Scott | Elizabeth Warren | 24 |
+| S-COM-05 | Budget | Ron Johnson | Jeff Merkley | 21 |
+| S-COM-06 | Commerce, Science, and Transportation | Ted Cruz | Maria Cantwell | 28 |
+| S-COM-07 | Energy and Natural Resources | Mike Lee | Martin Heinrich | 20 |
+| S-COM-08 | Environment and Public Works | Shelley Moore Capito | Sheldon Whitehouse | 19 |
+| S-COM-09 | Finance | Mike Crapo | Ron Wyden | 27 |
+| S-COM-10 | Foreign Relations | James E. Risch | Jeanne Shaheen | 22 |
+| S-COM-11 | Homeland Security and Governmental Affairs | Rand Paul | Gary C. Peters | 15 |
+| S-COM-12 | Health, Education, Labor, and Pensions | Bill Cassidy | Bernard Sanders | 23 |
+| S-COM-13 | Judiciary | Chuck Grassley | Richard J. Durbin | 22 |
+| S-COM-14 | Rules and Administration | Mitch McConnell | Alex Padilla | 17 |
+| S-COM-15 | Small Business and Entrepreneurship | Joni Ernst | Edward J. Markey | 19 |
+| S-COM-16 | Veterans' Affairs | Jerry Moran | Richard Blumenthal | 19 |
+
+Directory leadership and membership totals are a time-specific snapshot of the Senate's public 119th Congress committee directory. They are not a substitute for the Senate resolutions appointing members, official committee rosters, or historical membership records. The directory may change during a Congress.
+
+### 8.3 Standing committee subcommittees
+
+Names below follow the Senate's official 119th Congress committee directory. A committee not shown with subcommittees below had none listed in that directory at the time reviewed; this does not mean it can never establish a subcommittee.
+
+#### S-COM-01 — Agriculture, Nutrition, and Forestry
+1. Subcommittee on Commodities, Derivatives, Risk Management, and Trade
+2. Subcommittee on Conservation, Forestry, Natural Resources, and Biotechnology
+3. Subcommittee on Food and Nutrition, Specialty Crops, Organics, and Research
+4. Subcommittee on Livestock, Dairy, Poultry, and Food Safety
+5. Subcommittee on Rural Development, Energy, and Credit
+
+#### S-COM-02 — Appropriations
+1. Subcommittee on Agriculture, Rural Development, Food and Drug Administration, and Related Agencies
+2. Subcommittee on Commerce, Justice, Science, and Related Agencies
+3. Subcommittee on Department of Defense
+4. Subcommittee on Department of Homeland Security
+5. Subcommittee on Department of Interior, Environment, and Related Agencies
+6. Subcommittee on Departments of Labor, Health and Human Services, and Education, and Related Agencies
+7. Subcommittee on Energy and Water Development
+8. Subcommittee on Financial Services and General Government
+9. Subcommittee on Legislative Branch
+10. Subcommittee on Military Construction, Veterans Affairs, and Related Agencies
+11. Subcommittee on State, Foreign Operations, and Related Programs
+12. Subcommittee on Transportation, Housing and Urban Development, and Related Agencies
+
+#### S-COM-03 — Armed Services
+1. Subcommittee on Airland
+2. Subcommittee on Cybersecurity
+3. Subcommittee on Emerging Threats and Capabilities
+4. Subcommittee on Personnel
+5. Subcommittee on Readiness and Management Support
+6. Subcommittee on Seapower
+7. Subcommittee on Strategic Forces
+
+#### S-COM-04 — Banking, Housing, and Urban Affairs
+1. Subcommittee on Digital Assets
+2. Subcommittee on Economic Policy
+3. Subcommittee on Financial Institutions and Consumer Protection
+4. Subcommittee on Housing, Transportation, and Community Development
+5. Subcommittee on National Security and International Trade and Finance
+6. Subcommittee on Securities, Insurance, and Investment
+
+#### S-COM-06 — Commerce, Science, and Transportation
+1. Subcommittee on Aviation, Space, and Innovation
+2. Subcommittee on Coast Guard, Maritime, and Fisheries
+3. Subcommittee on Consumer Protection, Technology, and Data Privacy
+4. Subcommittee on Science, Manufacturing, and Competitiveness
+5. Subcommittee on Surface Transportation, Freight, Pipelines, and Safety
+6. Subcommittee on Telecommunications and Media
+
+#### S-COM-07 — Energy and Natural Resources
+1. Subcommittee on Energy
+2. Subcommittee on National Parks
+3. Subcommittee on Public Lands, Forests, and Mining
+4. Subcommittee on Water and Power
+
+#### S-COM-08 — Environment and Public Works
+1. Subcommittee on Chemical Safety, Waste Management, Environmental Justice, and Regulatory Oversight
+2. Subcommittee on Clean Air, Climate, and Nuclear Innovation and Safety
+3. Subcommittee on Fisheries, Water, and Wildlife
+4. Subcommittee on Transportation and Infrastructure
+
+#### S-COM-09 — Finance
+1. Subcommittee on Energy, Natural Resources, and Infrastructure
+2. Subcommittee on Fiscal Responsibility and Economic Growth
+3. Subcommittee on Health Care
+4. Subcommittee on International Trade, Customs, and Global Competitiveness
+5. Subcommittee on Social Security, Pensions, and Family Policy
+6. Subcommittee on Taxation and IRS Oversight
+
+#### S-COM-10 — Foreign Relations
+1. Subcommittee on Africa and Global Health Policy
+2. Subcommittee on East Asia, the Pacific, and International Cybersecurity Policy
+3. Subcommittee on Europe and Regional Security Cooperation
+4. Subcommittee on Multilateral International Development, Multilateral Institutions, and International Economic, Energy, and Environmental Policy
+5. Subcommittee on Near East, South Asia, Central Asia, and Counterterrorism
+6. Subcommittee on State Department and USAID Management, International Operations, and Bilateral International Development
+7. Subcommittee on Western Hemisphere, Transnational Crime, Civilian Security, Democracy, Human Rights, and Global Women's Issues
+
+#### S-COM-11 — Homeland Security and Governmental Affairs
+1. Permanent Subcommittee on Investigations
+2. Subcommittee on Border Management, Federal Workforce, and Regulatory Affairs
+3. Subcommittee on Disaster Management, District of Columbia, and Census
+
+The Permanent Subcommittee on Investigations is recorded as a permanent subcommittee of the full committee, not as a separate Senate standing committee.
+
+#### S-COM-12 — Health, Education, Labor, and Pensions
+1. Subcommittee on Education and the American Family
+2. Subcommittee on Employment and Workplace Safety
+3. Subcommittee on Primary Health and Retirement Security
+
+#### S-COM-13 — Judiciary
+1. Subcommittee on Antitrust, Competition Policy, and Consumer Rights
+2. Subcommittee on Border Security and Immigration
+3. Subcommittee on Crime and Counterterrorism
+4. Subcommittee on Federal Courts, Oversight, Agency Action, and Federal Rights
+5. Subcommittee on Intellectual Property
+6. Subcommittee on Privacy, Technology, and the Law
+7. Subcommittee on the Constitution
+
+The directory lists no subcommittees for Budget; Rules and Administration; Small Business and Entrepreneurship; or Veterans' Affairs. It also lists none for the four select or special committees below. These are directory observations, not claims that no internal working groups or other subunits exist outside the directory's subcommittee field.
+
+The 12 standing committees with listed subcommittees account for 70 directory entries.
+
+### 8.4 Senate select and special committees
+
+| AGAS ID | Official directory name | Classification | Directory chair | Directory ranking member | Directory-listed members |
+|---|---|---|---|---|---:|
+| S-SEL-01 | Special Committee on Aging | Special committee | Rick Scott | Kirsten E. Gillibrand | 13 |
+| S-SEL-02 | Indian Affairs | Non-standing committee; classified among select/special committees for committee-system analysis | Lisa Murkowski | Brian Schatz | 11 |
+| S-SEL-03 | Select Committee on Ethics | Select committee | James Lankford | Christopher A. Coons | 6 |
+| S-SEL-04 | Select Committee on Intelligence | Select committee | Tom Cotton | Mark R. Warner | 21 |
+
+These bodies must be inventoried individually under their establishing resolutions and applicable law. Their names, mandates, duration, legislative powers, oversight authority, staffing, funding, and reporting requirements are not interchangeable.
+
+The Special Committee on Aging has a continuing study mandate and no general legislative referral jurisdiction under its establishing authority; its resolution treats it as a standing committee for specified Senate-rule purposes. The Intelligence, Ethics, and Indian Affairs committees have their own establishing authorities and must not be assigned generic standing-committee jurisdiction by analogy.
+
+No subcommittees were listed for these four bodies in the Senate directory reviewed.
+
+### 8.5 Joint committees — Senate participation
+
+The four joint committees in Section 7 are shared House-Senate institutions. The Senate directory's committee list also displays them with Senate membership and leadership information. Preserve one joint institutional record for each, with separate House and Senate membership/appointment relationships and any joint staff or administrative arrangements.
+
+The Senate directory snapshot listed:
+- Joint Economic Committee: 10 members.
+- Joint Committee on the Library: 5 members.
+- Joint Committee on Printing: 5 members.
+- Joint Committee on Taxation: 5 members.
+
+These are directory-listed totals at the time of review. Verify each joint committee's governing statute/resolution, appointment method, membership, leadership rotation, staff, and funding independently.
+
+### 8.6 Other Senate bodies not to be misclassified as committees
+
+The Senate officially recognizes the United States Senate Caucus on International Narcotics Control, established by law in 1985. It is a distinct Senate body and should receive its own institutional record; it is not one of the 16 standing committees, four select/special committees, or four joint committees.
+
+Informal party caucuses, conference organizations, member organizations, task forces, and ad hoc groups must be assessed individually. Do not automatically classify them as Senate institutions or committees merely because Senators participate. Where an entity is established by law, resolution, Senate rule, or official administrative action, inventory its actual legal status and functions.
+
+### 8.7 Senate committee appointment and operating framework
+
+- Senate Rule XXIV governs appointment of committees and committee chairs.
+- Senate Rule XXV establishes standing committees, their membership arrangements, and legislative jurisdictions; it also contains provisions relevant to select, special, and joint committees.
+- Senate Rule XXVI governs committee procedure, including meetings, hearings, records, reporting, and committee procedure requirements.
+- Senate Rule XXVII addresses committee expenses and funding.
+- Individual committee rules and the resolutions establishing or authorizing select and special committees provide additional authority and procedural detail.
+- Senate membership and leadership listings are time-sensitive. The official Senate committee assignments page lists current Senators and their committee and subcommittee assignments; it should be preserved as a separate dated membership source.
+
+Party conference practices also influence nominations for committee assignments and leadership. The Senate's formal appointment action, party-conference recommendation, committee election of chair/ranking member, and actual service must be represented as distinct events and relationships where records permit.
+
+### 8.8 Senate register limitations
+
+This enumeration establishes the current directory-level committee structure, names, subcommittee listings, and a dated snapshot of committee leadership and membership totals. It does not yet establish:
+- Complete formal jurisdiction for each committee and subcommittee.
+- All establishing statutes, Senate resolutions, standing orders, and amendments.
+- Individual member appointment records and full membership histories.
+- Staff positions, incumbents, vacancies, delegations, and reporting lines.
+- Committee and subcommittee budgets, payroll, expenditures, and administrative support.
+- Hearings, investigations, legislative activity, oversight actions, reports, and follow-up.
+- Historical committee/subcommittee changes across earlier Congresses.
+- Full treatment of classified or nonpublic committee operations and legally restricted records.
+
+Those are subsequent research tasks, not grounds to treat this directory-level enumeration as a complete institutional inventory.
 
 ## 9. Jurisdiction versus actual oversight
 
