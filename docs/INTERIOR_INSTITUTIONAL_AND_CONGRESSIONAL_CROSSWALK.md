@@ -676,53 +676,52 @@ This pilot does not yet establish:
 8. Outer Continental Shelf Lands Act, 43 U.S.C. chapter 29: https://uscode.house.gov/view.xhtml?path=/prelim@title43/chapter29&edition=prelim
 9. Indian Self-Determination and Education Assistance Act, 25 U.S.C. §5301 and chapter 46: https://uscode.house.gov/us/usc/t25/s5301/
 10. Payment in Lieu of Taxes Act, 31 U.S.C. §6902: https://uscode.house.gov/us/usc/t31/s6902/
-11. 24? [Not applicable; DOI regulations are primarily in 30, 36, 43, 50 C.F.R. and other titles; identify program-specific parts rather than use a single title-wide shortcut.]
-12. Code of Federal Regulations: https://www.ecfr.gov/current/title-30 ; https://www.ecfr.gov/current/title-36 ; https://www.ecfr.gov/current/title-43 ; https://www.ecfr.gov/current/title-50
+11. Code of Federal Regulations: https://www.ecfr.gov/current/title-30 ; https://www.ecfr.gov/current/title-36 ; https://www.ecfr.gov/current/title-43 ; https://www.ecfr.gov/current/title-50
 
 ### Organizational structure and budget
-13. DOI Bureaus and Offices: https://www.doi.gov/bureaus
-14. DOI Departmental Offices: https://www.doi.gov/bureaus/offices
-15. DOI FY2027 budget and justifications: https://www.doi.gov/budget/appropriations/2027
-16. DOI FY2027 Office of the Secretary/Departmentwide budget justification and organization chart: https://www.doi.gov/sites/default/files/documents/2026-04/fy2027greenbookos-dwp.pdf
-17. DOI FY2026 budget and justifications: https://www.doi.gov/budget/appropriations/2026
-18. Secretary's Order 3443 / USWFS history: https://www.doi.gov/wildlandfireservice/history
-19. DOI USWFS January 12, 2026 announcement: https://www.doi.gov/pressreleases/interior-launch-us-wildland-fire-service
-20. Secretary's Order 3451 transition reference in Federal Register (Nov. 24, 2026): https://www.govinfo.gov/content/pkg/FR-2026-11-24/html/2026-23859.htm
+12. DOI Bureaus and Offices: https://www.doi.gov/bureaus
+13. DOI Departmental Offices: https://www.doi.gov/bureaus/offices
+14. DOI FY2027 budget and justifications: https://www.doi.gov/budget/appropriations/2027
+15. DOI FY2027 Office of the Secretary/Departmentwide budget justification and organization chart: https://www.doi.gov/sites/default/files/documents/2026-04/fy2027greenbookos-dwp.pdf
+16. DOI FY2026 budget and justifications: https://www.doi.gov/budget/appropriations/2026
+17. Secretary's Order 3443 / USWFS history: https://www.doi.gov/wildlandfireservice/history
+18. DOI USWFS January 12, 2026 announcement: https://www.doi.gov/pressreleases/interior-launch-us-wildland-fire-service
+19. Secretary's Order 3451 transition reference in Federal Register (Nov. 24, 2026): https://www.govinfo.gov/content/pkg/FR-2026-11-24/html/2026-23859.htm
 
 ### Financial reporting, revenue, and oversight
-21. DOI FY2026 Agency Financial Report: https://www.doi.gov/pfm/afr/2026
-22. DOI OIG FY2026 management and performance challenges (Nov. 20, 2026): https://www.doioig.gov/reports
-23. DOI OIG Semiannual Report to Congress, period ending Sept. 30, 2026 (Nov. 24, 2026): https://www.doioig.gov/reports?report_type=7Semi-annual
-24. DOI OIG independent audit of consolidated financial statements, Report 2026-FIN-015: https://www.doioig.gov/reports
-25. DOI OIG separate Tribal/Other Trust Funds and IIM audit, Report 2026-FIN-020: https://www.doioig.gov/reports
-26. ONRR revenue data portal: https://onrr-frontend.app.cloud.gov/revenue-data
-27. ONRR fiscal-year disbursements dataset: https://onrr-frontend.app.cloud.gov/revenue-data/fiscal-year-disbursements
-28. DOI FY2026 revenue-disbursement announcement (Oct. 28, 2026): https://www.doi.gov/pressreleases/interior-delivers-second-largest-energy-revenue-disbursement
-29. CRS R46260, Payments in Lieu of Taxes: https://www.congress.gov/crs-product/R46260
+20. DOI FY2026 Agency Financial Report: https://www.doi.gov/pfm/afr/2026
+21. DOI OIG FY2026 management and performance challenges (Nov. 20, 2026): https://www.doioig.gov/reports
+22. DOI OIG Semiannual Report to Congress, period ending Sept. 30, 2026 (Nov. 24, 2026): https://www.doioig.gov/reports?report_type=7Semi-annual
+23. DOI OIG independent audit of consolidated financial statements, Report 2026-FIN-015: https://www.doioig.gov/reports
+24. DOI OIG separate Tribal/Other Trust Funds and IIM audit, Report 2026-FIN-020: https://www.doioig.gov/reports
+25. ONRR revenue data portal: https://onrr-frontend.app.cloud.gov/revenue-data
+26. ONRR fiscal-year disbursements dataset: https://onrr-frontend.app.cloud.gov/revenue-data/fiscal-year-disbursements
+27. DOI FY2026 revenue-disbursement announcement (Oct. 28, 2026): https://www.doi.gov/pressreleases/interior-delivers-second-largest-energy-revenue-disbursement
+28. CRS R46260, Payments in Lieu of Taxes: https://www.congress.gov/crs-product/R46260
 
 ### Congressional jurisdiction and appropriations
-30. House Rules, 119th Congress, including Rule X: https://rules.house.gov/resources
-31. House Committee on Natural Resources: https://naturalresources.house.gov/about/
-32. Senate Committee on Energy and Natural Resources jurisdiction: https://www.energy.senate.gov/about/jurisdiction/
-33. Senate Committee on Indian Affairs: https://www.indian.senate.gov/
-34. House Appropriations Interior, Environment and Related Agencies Subcommittee: https://appropriations.house.gov/subcommittees/interior-environment-and-related-agencies
-35. Senate Appropriations Interior, Environment and Related Agencies Subcommittee: https://www.appropriations.senate.gov/subcommittees/interior-environment-and-related-agencies
-36. CRS R49292, Interior, Environment, and Related Agencies: Overview of FY2027 Appropriations (updated Oct. 21, 2026): https://www.congress.gov/crs-product/R49292
-37. CRS R49353, Overview of Continuing Appropriations for FY2027: https://www.congress.gov/crs-product/R49353
-38. H.R. 9171, FY2027 Interior, Environment, and Related Agencies appropriations: https://www.congress.gov/bill/119th-congress/house-bill/9171
-39. P.L. 119-74, FY2026 Interior, Environment, and Related Agencies appropriations, Division C: https://www.govinfo.gov/content/pkg/PLAW-119publ74/pdf/PLAW-119publ74.pdf
-40. P.L. 119-103, Continuing Appropriations and Extensions Act, 2027: https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf
+29. House Rules, 119th Congress, including Rule X: https://rules.house.gov/resources
+30. House Committee on Natural Resources: https://naturalresources.house.gov/about/
+31. Senate Committee on Energy and Natural Resources jurisdiction: https://www.energy.senate.gov/about/jurisdiction/
+32. Senate Committee on Indian Affairs: https://www.indian.senate.gov/
+33. House Appropriations Interior, Environment and Related Agencies Subcommittee: https://appropriations.house.gov/subcommittees/interior-environment-and-related-agencies
+34. Senate Appropriations Interior, Environment and Related Agencies Subcommittee: https://www.appropriations.senate.gov/subcommittees/interior-environment-and-related-agencies
+35. CRS R49292, Interior, Environment, and Related Agencies: Overview of FY2027 Appropriations (updated Oct. 21, 2026): https://www.congress.gov/crs-product/R49292
+36. CRS R49353, Overview of Continuing Appropriations for FY2027: https://www.congress.gov/crs-product/R49353
+37. H.R. 9171, FY2027 Interior, Environment, and Related Agencies appropriations: https://www.congress.gov/bill/119th-congress/house-bill/9171
+38. P.L. 119-74, FY2026 Interior, Environment, and Related Agencies appropriations, Division C: https://www.govinfo.gov/content/pkg/PLAW-119publ74/pdf/PLAW-119publ74.pdf
+39. P.L. 119-103, Continuing Appropriations and Extensions Act, 2027: https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf
 
 ### Related agencies and external institutions
-41. USDA Forest Service: https://www.fs.usda.gov/
-42. Environmental Protection Agency: https://www.epa.gov/
-43. Indian Health Service: https://www.ihs.gov/
-44. NOAA Fisheries: https://www.fisheries.noaa.gov/
-45. U.S. Army Corps of Engineers: https://www.usace.army.mil/
-46. Department of Energy: https://www.energy.gov/
-47. Federal Energy Regulatory Commission: https://www.ferc.gov/
-48. National Indian Gaming Commission: https://www.nigc.gov/
-49. Office of Navajo and Hopi Indian Relocation: https://onhir.gov/
-50. Smithsonian Institution: https://www.si.edu/
+40. USDA Forest Service: https://www.fs.usda.gov/
+41. Environmental Protection Agency: https://www.epa.gov/
+42. Indian Health Service: https://www.ihs.gov/
+43. NOAA Fisheries: https://www.fisheries.noaa.gov/
+44. U.S. Army Corps of Engineers: https://www.usace.army.mil/
+45. Department of Energy: https://www.energy.gov/
+46. Federal Energy Regulatory Commission: https://www.ferc.gov/
+47. National Indian Gaming Commission: https://www.nigc.gov/
+48. Office of Navajo and Hopi Indian Relocation: https://onhir.gov/
+49. Smithsonian Institution: https://www.si.edu/
 
 **Document status:** Preliminary institution-level research pilot. This document is not an adopted amendment to the Foundational Charter or Research and Evidence Methodology, not a definitive legal jurisdiction determination, not a complete institutional, position, financial or historical inventory, not independent validation, and not a finding that DOI or any other entity has complied with or violated the law.
