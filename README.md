@@ -225,6 +225,7 @@ Current working research and architecture documents:
 - [Department of Energy Institutional, Program, Funding, and Congressional Relationship Map](docs/DOE_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md)
 - [Department of Transportation Institutional, Program, Funding, and Congressional Relationship Map](docs/DOT_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md)
 - [VA Institutional, Program, Funding, and Congressional Relationship Map](docs/VA_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md)
+- [DHS Institutional, Program, Funding, and Congressional Relationship Map](docs/DHS_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md)
 - [Federal Financial Accountability and Traceability Framework](docs/FEDERAL_FINANCIAL_TRACEABILITY_FRAMEWORK.md)
 - [Historical Research and Source Acquisition Framework](docs/HISTORICAL_RESEARCH_AND_SOURCE_ACQUISITION_FRAMEWORK.md)
 - [Structured Knowledge and RAG Architecture](docs/AGAS_STRUCTURED_KNOWLEDGE_AND_RAG_ARCHITECTURE.md)
