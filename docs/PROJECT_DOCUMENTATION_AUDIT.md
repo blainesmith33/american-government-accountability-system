@@ -41,6 +41,7 @@ The Charter and Methodology remain adopted governing documents. The original-con
 | Inventory status, coverage, reconciliation, completion | Funding Strategy (5) | FEDERAL_INSTITUTIONAL_INVENTORY_FRAMEWORK.md |
 | Initial three-branch baseline | Funding Strategy (5)–(6) | FEDERAL_INSTITUTIONAL_INVENTORY_FRAMEWORK.md |
 | House/Senate structure, House committee enumeration, and Senate committee/subcommittee enumeration | Funding Strategy (6) and Senate register continuation (December 7, 2026) | CONGRESSIONAL_INSTITUTIONAL_REGISTER.md |
+| Preliminary House and Senate Rule X/Rule XXV jurisdiction crosswalk, appropriations distinction, oversight authority, and demonstrated-activity model | Jurisdiction mapping continuation (December 7, 2026) | CONGRESSIONAL_JURISDICTION_AND_OVERSIGHT_MAP.md |
 | Three core financial questions | Funding Strategy (5) | FEDERAL_FINANCIAL_TRACEABILITY_FRAMEWORK.md |
 | End-to-end funds tracing and trace-stop rules | Funding Strategy (5) | FEDERAL_FINANCIAL_TRACEABILITY_FRAMEWORK.md |
 | Financial reconciliation and position-linked responsibility map | Funding Strategy (5) | FEDERAL_FINANCIAL_TRACEABILITY_FRAMEWORK.md |
@@ -93,11 +94,13 @@ The user also clarified that research independence and publication authority are
 
 ## 6. Work still not completed
 
-The new documents record specifications and preliminary registers; they do not mean the systems or research have been implemented. The Congressional register now contains directory-level committee and subcommittee enumeration for both chambers in the 119th Congress. Formal jurisdiction and operational evidence remain outstanding.
+The new documents record specifications and preliminary registers; they do not mean the systems or research have been implemented. The Congressional register contains directory-level committee and subcommittee enumeration for both chambers in the 119th Congress. The new jurisdiction map provides a preliminary Rule X/Rule XXV subject-matter crosswalk and records select/special committee authority sources, appropriations distinctions, and the separate oversight evidence model. Provision-by-provision legal verification, full subcommittee/resolution authority, agency/program links, and operational evidence remain outstanding.
 
 Outstanding:
 - Operational testing of the research methodology.
-- Formal House and Senate committee jurisdiction mapping.
+- Provision-by-provision legal verification of the preliminary House and Senate jurisdiction crosswalk.
+- Complete committee-specific, subcommittee, and select/special committee authority histories.
+- Committee-to-agency, program, function, and appropriations-account mapping.
 - Recursive enumeration of federal institutions and subordinate units.
 - Position-level inventory.
 - Contractor and financial-assistance recipient inventory.
