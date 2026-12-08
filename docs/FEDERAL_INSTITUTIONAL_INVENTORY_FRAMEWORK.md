@@ -264,9 +264,13 @@ Examples requiring separate classification and relationship records include GAO,
 ### 9.2 Executive Branch
 - President.
 - Vice President.
-- Executive Office of the President and components.
+- Executive Office of the President and components, including the White House Office, Office of the Vice President, Office of Management and Budget, National Security Council, Council of Economic Advisers, Council on Environmental Quality, Domestic Policy Council, National Economic Council, Office of Science and Technology Policy, Office of the U.S. Trade Representative, Office of National Drug Control Policy, and other separately established EOP components. Each component's legal and organizational status requires individual verification.
 - The 15 executive departments identified in 5 U.S.C. §101: State; Treasury; Defense; Justice; Interior; Agriculture; Commerce; Labor; Health and Human Services; Housing and Urban Development; Transportation; Energy; Education; Veterans Affairs; and Homeland Security.
 - Independent agencies, establishments, commissions, boards, government corporations, interagency and temporary entities.
+
+Initial directory-derived discovery examples include the Central Intelligence Agency, Environmental Protection Agency, Federal Communications Commission, Federal Trade Commission, Federal Reserve System, National Aeronautics and Space Administration, National Archives and Records Administration, National Science Foundation, Securities and Exchange Commission, Social Security Administration, Small Business Administration, U.S. Postal Service, Nuclear Regulatory Commission, Federal Deposit Insurance Corporation, General Services Administration, Office of Personnel Management, Office of the Director of National Intelligence, National Transportation Safety Board, Railroad Retirement Board, Tennessee Valley Authority, U.S. Agency for Global Media, and U.S. Agency for International Development.
+
+This is a discovery list, not a declaration that the listed entities share one legal form or degree of independence. The Federal Reserve System, government-sponsored enterprises, quasi-official entities, and federally aided organizations require individual legal-status and relationship analysis.
 
 Each department and independent entity requires recursive enumeration of its subordinate agencies, bureaus, administrations, services, offices, field structures, positions, and functions.
 
@@ -284,7 +288,7 @@ Each department and independent entity requires recursive enumeration of its sub
 - Territorial courts.
 - Article I courts and tribunals, separately classified.
 
-Article I examples include the U.S. Tax Court, U.S. Court of Appeals for Veterans Claims, U.S. Court of Appeals for the Armed Forces, and U.S. Court of Federal Claims. Executive administrative adjudicatory bodies also require records without automatically being treated as constitutional courts.
+Article I examples include the U.S. Tax Court, U.S. Court of Appeals for Veterans Claims, U.S. Court of Appeals for the Armed Forces, and U.S. Court of Federal Claims. Executive administrative adjudicatory bodies also require records without automatically being treated as constitutional courts. The federal judiciary's public overview consulted during the initial baseline reported 13 courts of appeals, 94 district courts, and 90 bankruptcy courts. These are structural counts from that source and date, not counts of judicial positions or all personnel; they must be refreshed and source-dated in the live register.
 
 ### 9.4 External relationships
 
