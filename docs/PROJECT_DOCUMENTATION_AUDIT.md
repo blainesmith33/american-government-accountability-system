@@ -51,7 +51,12 @@ The Charter and Methodology remain adopted governing documents. The original-con
 | Roles, competencies, founder role, compensation | Funding Strategy (original)–(3) | ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md |
 | Staffing, first-year scenarios, reserves, three-year planning | Funding Strategy (2)–(3) | ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md |
 | Funding channels, grant readiness, crowdfunding, capitalization objective | Funding Strategy (original)–(3) | ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md |
-| Board, corporate governance, stewardship, and legal questions | Funding Strategy (2)–(4) | ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md and existing IP inventory |
+| Board recruitment, director competencies, counsel questions, and first meeting preparation | Funding Strategy (3) | AGAS_FOUNDING_BOARD_AND_GOVERNANCE_PACKAGE.md |
+| Proposed organizational decision-rights framework | Funding Strategy (2) | AGAS_ORGANIZATIONAL_DECISION_RIGHTS_WORKING_DRAFT.md |
+| Staffing roles, competencies, hiring triggers, and compensation methodology | Funding Strategy (original)–(3) | AGAS_STAFFING_AND_COMPENSATION_FRAMEWORK.md |
+| First-year scenarios, founder compensation correction, three-year model, reserves, and funding mix | Funding Strategy (2)–(3) | AGAS_MULTI_YEAR_FINANCIAL_PLAN.md |
+| Nonprofit legal formation, tax-exempt application, state/federal registrations, and grant readiness | Funding Strategy (3) | AGAS_NONPROFIT_FORMATION_AND_FUNDING_READINESS_PLAN.md |
+| Board, corporate governance, stewardship, and legal questions | Funding Strategy (2)–(4) | ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md, AGAS_FOUNDING_BOARD_AND_GOVERNANCE_PACKAGE.md, and existing IP inventory |
 
 ## 4. Documents created in this pass
 
@@ -81,7 +86,7 @@ Examples:
 
 The user agreed to pursue a nonprofit direction and adequate compensation for actual work, but did not thereby approve every detailed legal or financial proposal.
 
-The user also clarified that research independence and publication authority are already grounded in the adopted THA architecture. Organizational procedures should implement and resource the existing Charter and Methodology, not redefine those principles as new architecture.
+The user also clarified that research independence and publication authority are already grounded in the adopted THA architecture. Organizational procedures should implement and resource the existing Charter and Methodology, not redefine those principles as new architecture. The organizational decision-rights matrix is preserved only as a conversation-derived working draft, not adopted governance.
 
 ## 6. Work still not completed
 
