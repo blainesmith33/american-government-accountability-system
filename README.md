@@ -196,3 +196,29 @@ The system should make those questions answerable through traceable evidence and
 ---
 
 **The governing objective:** Make government understandable to the people, make the exercise of public authority inspectable, and make every divergence between authority, representation, and conduct visible and answerable through lawful human accountability.
+
+
+## Project documents and current research specifications
+
+The adopted governing documents are:
+
+- [Foundational Charter](FOUNDATIONAL_CHARTER.md)
+- [Research and Evidence Methodology](docs/RESEARCH_AND_EVIDENCE_METHODOLOGY.md)
+
+Current working research and architecture documents:
+
+- [Federal Institutional Inventory and Taxonomy Framework](docs/FEDERAL_INSTITUTIONAL_INVENTORY_FRAMEWORK.md)
+- [Congressional Institutional Register](docs/CONGRESSIONAL_INSTITUTIONAL_REGISTER.md)
+- [Federal Financial Accountability and Traceability Framework](docs/FEDERAL_FINANCIAL_TRACEABILITY_FRAMEWORK.md)
+- [Historical Research and Source Acquisition Framework](docs/HISTORICAL_RESEARCH_AND_SOURCE_ACQUISITION_FRAMEWORK.md)
+- [Structured Knowledge and RAG Architecture](docs/AGAS_STRUCTURED_KNOWLEDGE_AND_RAG_ARCHITECTURE.md)
+- [Original Conception to Adopted Requirements: Traceability](docs/ORIGINAL_CONCEPTION_TRACEABILITY.md)
+
+Organizational planning and rights records:
+
+- [Organizational Development and Funding Plan](docs/ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md)
+- [Intellectual Property and Rights Inventory](docs/INTELLECTUAL_PROPERTY_AND_RIGHTS_INVENTORY.md)
+
+[Project Status](docs/PROJECT_STATUS.md) records current phase, limitations, and next actions. [Project Documentation Completeness Audit](docs/PROJECT_DOCUMENTATION_AUDIT.md) maps recent conversation work to standalone records.
+
+**Status distinction:** the Charter and Research and Evidence Methodology are adopted governing documents. The additional research specifications, registers, and organizational plan are working documents. They do not establish that inventories, databases, RAG systems, public services, nonprofit operations, or independent validation have been implemented.
