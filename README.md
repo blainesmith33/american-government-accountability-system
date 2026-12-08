@@ -222,6 +222,7 @@ Organizational planning and rights records:
 - [Nonprofit Formation and Funding Readiness Plan](docs/AGAS_NONPROFIT_FORMATION_AND_FUNDING_READINESS_PLAN.md)
 - [Founding Board and Governance Planning Package](docs/AGAS_FOUNDING_BOARD_AND_GOVERNANCE_PACKAGE.md)
 - [Organizational Decision-Rights Working Draft](docs/AGAS_ORGANIZATIONAL_DECISION_RIGHTS_WORKING_DRAFT.md)
+- [Project Continuity and Repository Protocol](docs/PROJECT_CONTINUITY_AND_REPOSITORY_PROTOCOL.md)
 - [Intellectual Property and Rights Inventory](docs/INTELLECTUAL_PROPERTY_AND_RIGHTS_INVENTORY.md)
 
 [Project Status](docs/PROJECT_STATUS.md) records current phase, limitations, and next actions. [Project Documentation Completeness Audit](docs/PROJECT_DOCUMENTATION_AUDIT.md) maps recent conversation work to standalone records.
