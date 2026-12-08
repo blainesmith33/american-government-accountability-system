@@ -82,6 +82,7 @@ The Charter and Methodology remain adopted governing documents. The original-con
 16. docs/DOD_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md
 17. docs/DOJ_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md
 18. docs/DOL_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md
+19. docs/DOE_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md
 
 This audit records the coverage and status of the documentation pass.
 
@@ -140,3 +141,5 @@ The earlier conceptual American Government Accountability Framework and initial 
 The archive preserves conversation history; the standalone documents make substantive work products independently inspectable and usable without reconstructing them from chat transcripts.
 
 Update archive counts whenever new conversation records are added.
+
+The DOE pilot adds a twelfth department-level example, documenting DOE's establishment and Title 42 authority; the Secretary, Deputy Secretary, Under Secretaries, mission offices, NNSA, FERC, PMAs, EIA, ARPA-E, field organizations, laboratories, and major site-management contracts; legal distinctions among DOE, NNSA, FERC, NRC, and external entities; candidate House Energy and Commerce, Senate Energy and Natural Resources, House Science, and Armed Services relationships; FY2026 Energy and Water Development appropriations and FY2027 CR status; selected NNSA, Office of Science, Environmental Management, and EERE funding; DOE OIG management challenges and semiannual oversight; and GAO findings on capital-project management and contractor-assurance systems. It distinguishes DOE's $49.124 billion FY2026 appropriation from the total Energy and Water measure, total resources, IIJA balances, and NNSA reconciliation funding. The latest DOE AFR located in the official index was FY2025; FY2026 department-wide financial totals and audit opinion were not asserted. Complete legal/component verification, field-office and position inventories, contractor/subcontractor and final-recipient tracing, account reconciliation, committee oversight histories, historical reconstruction, and independent validation remain incomplete.
