@@ -476,10 +476,25 @@ Each committee and subcommittee should have a stable identifier and time-specifi
 
 The Clerk directory is a point-in-time source. Rule X is necessary to establish formal jurisdiction and classification; committee titles are not substitutes for rule text.
 
+### Senate
+- U.S. Senate, Committees, 119th Congress directory: https://www.senate.gov/committees/
+- U.S. Senate, Committee Assignments of the 119th Congress: https://www.senate.gov/general/committee_assignments/assignments.htm
+- U.S. Senate, Committees and Senate Rules: https://www.senate.gov/about/origins-foundations/committee-system/committee-rules.htm
+- U.S. Senate, Rules of the Senate: https://www.rules.senate.gov/rules-of-the-senate
+- Congressional Research Service, *Committee Types and Roles*, R. 98-241, updated November 25, 2025: https://www.congress.gov/crs-product/98-241
+- Congressional Research Service, *Rules Governing Senate Committee and Subcommittee Assignment Procedures*, R. 46806, updated August 14, 2025: https://www.congress.gov/crs-product/R46806
+- U.S. Government Publishing Office, *Authority and Rules of Senate Committees, 2023–2024*, S. Doc. 118-4: https://www.govinfo.gov/content/pkg/CDOC-118sdoc4/pdf/CDOC-118sdoc4.pdf
+
+**Source-date note:** The Senate committee directory and assignment pages are live 119th Congress sources and were reviewed December 7, 2026. CRS reports are secondary explanatory sources and retain their stated publication/update dates. The 118th Congress Senate committee-rules compilation is a historical primary-source compilation; it is useful for source discovery but must not be treated as proof that every committee rule or resolution remained unchanged in the 119th Congress. Verify current operative authority from current Senate rules, resolutions, committee rules, and official records.
+
 ## 12. Current status and next work
 
-Preliminary directory enumeration completed for the House: 20 standing committees, 2 separate select committees, 4 joint committees, 94 standing-committee subcommittee entries, and 6 intelligence subcommittee entries.
+Preliminary directory enumeration completed for both chambers for the 119th Congress:
+- House: 20 standing committees, 2 separate select committees, 4 joint committees, 94 standing-committee subcommittee directory entries (including the select subcommittee within Judiciary), and 6 Permanent Select Committee on Intelligence subcommittees.
+- Senate: 16 standing committees, 4 select/special committees, 4 joint committees, and 70 standing-committee subcommittee directory entries.
 
-Not completed: Senate enumeration; formal jurisdiction; current/historical membership and leadership; staff and positions; budgets and expenditures; actual oversight activity; historical structures; independent validation.
+The House and Senate counts are directory-level counts and are not a claim that all committees have identical legal status, authority, or operational structure. Joint committees remain single shared institutions linked to both chambers.
 
-Next: build the Senate committee register, then a cross-chamber jurisdiction and oversight map.
+Not completed: formal jurisdiction and authority mapping; current and historical membership/leadership records; staff and position inventories; budgets and expenditures; demonstrated oversight activity; historical committee structures; and independent validation.
+
+Next: extract and verify formal House and Senate jurisdiction from their respective rules, statutes, resolutions, and committee rules, then build a cross-chamber jurisdiction and oversight map.
