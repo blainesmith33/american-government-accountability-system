@@ -41,30 +41,30 @@ Member offices must be independently identifiable and linked to the Member's pos
 
 The House Clerk and House Rule X identify 20 standing committees:
 
-| ID | Standing committee |
-|---|---|
-| H-COM-01 | Agriculture |
-| H-COM-02 | Appropriations |
-| H-COM-03 | Armed Services |
-| H-COM-04 | Budget |
-| H-COM-05 | Education and Workforce |
-| H-COM-06 | Energy and Commerce |
-| H-COM-07 | Ethics |
-| H-COM-08 | Financial Services |
-| H-COM-09 | Foreign Affairs |
-| H-COM-10 | Homeland Security |
-| H-COM-11 | House Administration |
-| H-COM-12 | Judiciary |
-| H-COM-13 | Natural Resources |
-| H-COM-14 | Oversight and Government Reform |
-| H-COM-15 | Rules |
-| H-COM-16 | Science, Space, and Technology |
-| H-COM-17 | Small Business |
-| H-COM-18 | Transportation and Infrastructure |
-| H-COM-19 | Veterans' Affairs |
-| H-COM-20 | Ways and Means |
+| ID | Standing committee | Principal subject areas (functional summary only) |
+|---|---|---|
+| H-COM-01 | Agriculture | Agriculture, food systems, rural development, agricultural markets |
+| H-COM-02 | Appropriations | Annual discretionary appropriations and agency funding |
+| H-COM-03 | Armed Services | National defense, military organization, defense programs |
+| H-COM-04 | Budget | Federal budget process, budgetary policy, fiscal aggregates |
+| H-COM-05 | Education and Workforce | Education, employment, labor, workforce protections |
+| H-COM-06 | Energy and Commerce | Energy, commerce, communications, public health, consumer protection |
+| H-COM-07 | Ethics | Member and employee conduct, House ethics rules |
+| H-COM-08 | Financial Services | Banking, financial markets, housing finance, insurance |
+| H-COM-09 | Foreign Affairs | Foreign policy, diplomacy, international relations |
+| H-COM-10 | Homeland Security | Homeland security, border security, emergency preparedness |
+| H-COM-11 | House Administration | House operations, elections, campaign finance, administration |
+| H-COM-12 | Judiciary | Federal courts, constitutional law, immigration, criminal justice |
+| H-COM-13 | Natural Resources | Public lands, natural resources, energy and mineral resources |
+| H-COM-14 | Oversight and Government Reform | Federal operations, management, oversight, government accountability |
+| H-COM-15 | Rules | House rules, legislative process, floor consideration |
+| H-COM-16 | Science, Space, and Technology | Federal science programs, research, space, technology |
+| H-COM-17 | Small Business | Small-business policy, capital access, contracting |
+| H-COM-18 | Transportation and Infrastructure | Transportation systems, public buildings, water infrastructure |
+| H-COM-19 | Veterans' Affairs | Veterans' benefits, health care, services, memorial affairs |
+| H-COM-20 | Ways and Means | Taxation, revenue, Social Security, trade, major entitlement revenue provisions |
 
-Committee titles are not substitutes for formal jurisdiction. Transcribe and verify jurisdiction from House Rule X and other applicable authorities.
+These subject areas are concise functional summaries, not formal jurisdiction statements. Committee titles and summaries are not substitutes for formal jurisdiction. Transcribe and verify jurisdiction from House Rule X and other applicable authorities.
 
 ## 5. House standing committee subcommittees
 
