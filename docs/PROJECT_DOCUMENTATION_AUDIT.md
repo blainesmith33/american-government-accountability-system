@@ -6,7 +6,7 @@
 
 ## 1. Audit scope and method
 
-The review examined the repository file tree, adopted governing documents, existing project-status and planning documents, and the seven AGAS Funding Strategy conversation archives (original plus parts 1–6).
+The review examined the repository file tree, adopted governing documents, existing project-status and planning documents, all 16 Markdown conversation archives and their paired raw JSON files. The seven AGAS Funding Strategy conversations (original plus parts 1–6) contain the main recent planning and research-architecture work. The earlier repository-setup, original-conception, and methodology conversations were also checked for distinct work products.
 
 The review distinguished:
 - Adopted governing documents.
@@ -32,6 +32,8 @@ The Charter and Methodology remain adopted governing documents. The original-con
 
 | Work product | Prior archive | Standalone document |
 |---|---|---|
+| Original American Government Accountability Framework and initial federal-office concept | Reapply For Food Stamps (1) and related early archives | Core principles and office accountability record are represented in README.md and FOUNDATIONAL_CHARTER.md; expanded inventory requirements are in FEDERAL_INSTITUTIONAL_INVENTORY_FRAMEWORK.md |
+| Initial office accountability record fields | Reapply For Food Stamps (1) and README development | README.md retains the initial public-facing record standard; FEDERAL_INSTITUTIONAL_INVENTORY_FRAMEWORK.md expands position and coverage requirements |
 | Dual model of required government and demonstrated actual government | Funding Strategy (4)–(5) | FEDERAL_INSTITUTIONAL_INVENTORY_FRAMEWORK.md |
 | Federal inventory boundary, contractors, financial assistance | Funding Strategy (5) | FEDERAL_INSTITUTIONAL_INVENTORY_FRAMEWORK.md |
 | Every established federal position requirement | Funding Strategy (4)–(5) | FEDERAL_INSTITUTIONAL_INVENTORY_FRAMEWORK.md |
@@ -47,6 +49,7 @@ The Charter and Methodology remain adopted governing documents. The original-con
 | Four-date temporal model | Funding Strategy (5) | HISTORICAL_RESEARCH_AND_SOURCE_ACQUISITION_FRAMEWORK.md |
 | Four-layer evidence/structured knowledge/RAG/public research architecture | Funding Strategy (5) | AGAS_STRUCTURED_KNOWLEDGE_AND_RAG_ARCHITECTURE.md |
 | Common IDs, temporal relationships, provenance, epistemic separation | Funding Strategy (5) | AGAS_STRUCTURED_KNOWLEDGE_AND_RAG_ARCHITECTURE.md |
+| Project Instructions, SSH-only Git requirements, and conversation hand-off procedure | Clone Project Repository (1)–(2) | ChatGPT Project Instructions contain standing assistant rules; PROJECT_CONTINUITY_AND_REPOSITORY_PROTOCOL.md preserves the repository procedure |
 | Nonprofit direction, program model, legal-formation planning | Funding Strategy (original)–(3) | ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md |
 | Roles, competencies, founder role, compensation | Funding Strategy (original)–(3) | ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md |
 | Staffing, first-year scenarios, reserves, three-year planning | Funding Strategy (2)–(3) | ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md |
@@ -116,6 +119,8 @@ The new documents are working specifications, registers, and planning records. T
 
 The repository tree reviewed for this audit contained 16 Markdown conversation archives under extracted_chats/, each paired with a matching raw JSON export. The seven AGAS Funding Strategy conversations are the primary development-history sources for this documentation pass.
 
-The archive preserves conversation history; the new documents make substantive work products independently inspectable and usable without reconstructing them from chat transcripts.
+The earlier conceptual American Government Accountability Framework and initial office-accountability record were not duplicated as separate documents because their foundational requirements are already represented in the README, adopted Charter, original-conception traceability, and expanded inventory framework. The adopted Research and Evidence Methodology and Project Status documents already preserve the methodology and status work from the earlier setup archives. The Project Instructions remain in ChatGPT project settings; the repository hand-off and SSH workflow is now also preserved in PROJECT_CONTINUITY_AND_REPOSITORY_PROTOCOL.md.
+
+The archive preserves conversation history; the standalone documents make substantive work products independently inspectable and usable without reconstructing them from chat transcripts.
 
 Update archive counts whenever new conversation records are added.
