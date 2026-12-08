@@ -458,6 +458,7 @@ The project principal has accepted nonprofit development as the organizational d
 - `docs/AGAS_MULTI_YEAR_FINANCIAL_PLAN.md`
 - `docs/AGAS_FOUNDING_BOARD_AND_GOVERNANCE_PACKAGE.md`
 - `docs/AGAS_NONPROFIT_FORMATION_AND_FUNDING_READINESS_PLAN.md`
+- `docs/PROJECT_CONTINUITY_AND_REPOSITORY_PROTOCOL.md` — durable SSH-only repository and conversation hand-off procedure.
 - `docs/AGAS_ORGANIZATIONAL_DECISION_RIGHTS_WORKING_DRAFT.md`
 
 These are planning records only. The decision-rights matrix and detailed governance mechanisms remain unadopted proposals. It is a planning package only. It does not approve a legal structure, Board composition, salary, budget, grant request, hiring, incorporation, or rights transfer. The existing `docs/INTELLECTUAL_PROPERTY_AND_RIGHTS_INVENTORY.md` remains the dedicated preliminary IP record.
