@@ -219,6 +219,7 @@ Current working research and architecture documents:
 - [Interior Institutional, Program, Funding, and Congressional Relationship Map](docs/INTERIOR_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md)
 - [State Institutional, Program, Funding, and Congressional Relationship Map](docs/STATE_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md)
 - [Treasury Institutional, Program, Funding, and Congressional Relationship Map](docs/TREASURY_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md)
+- [DoD Institutional, Program, Funding, and Congressional Relationship Map](docs/DOD_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md)
 - [Federal Financial Accountability and Traceability Framework](docs/FEDERAL_FINANCIAL_TRACEABILITY_FRAMEWORK.md)
 - [Historical Research and Source Acquisition Framework](docs/HISTORICAL_RESEARCH_AND_SOURCE_ACQUISITION_FRAMEWORK.md)
 - [Structured Knowledge and RAG Architecture](docs/AGAS_STRUCTURED_KNOWLEDGE_AND_RAG_ARCHITECTURE.md)
