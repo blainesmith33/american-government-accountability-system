@@ -1,6 +1,6 @@
 # American Government Accountability System
 
-A constitutional and institutional examination of the United States government, documenting its legal authorities, responsibilities, operations, and accountability gaps while developing a transparent, human-governed framework for public oversight and institutional improvement.
+A public-facing civic information and accountability system designed to help people understand how the United States government works, monitor its activities, ask questions, inspect evidence, challenge discrepancies, and propose corrections. Its research and evidence infrastructure makes government authority, responsibilities, operations, resources, and oversight traceable and open to public examination.
 
 **Project status:** Foundational research and architecture  
 **Current phase:** Baseline documentation of the United States government as it legally and institutionally exists today
@@ -9,13 +9,15 @@ A constitutional and institutional examination of the United States government, 
 
 ## Purpose
 
-This project aims to make the structure and operation of American government understandable, inspectable, and accountable to the people.
+AGAS is being developed as a system **for the people**: a public means to learn how government works, follow and monitor its activities, ask questions, inspect the evidence behind public actions, identify and challenge discrepancies, and suggest corrections or improvements. It is intended to make the workings of government—not merely summaries about government—accessible for public examination.
 
-It begins with a disciplined examination of the government that exists: the Constitution, laws, institutions, offices, delegated authorities, responsibilities, procedures, oversight mechanisms, and documented conduct. It will identify gaps, conflicts, ambiguities, and failures without presuming that every discrepancy is misconduct or that every institutional practice is unlawful.
+To make that possible, AGAS is building a detailed, source-grounded model of the government that exists: the Constitution and laws; branches, institutions, and offices; legal authorities and responsibilities; jurisdiction and relationships; procedures and oversight; public resources and expenditures; and documented decisions, operations, and outcomes. These records connect legal requirements, institutional representations, and demonstrated conduct to their underlying evidence. The research is the foundation of the public system, not the final product.
 
-Only after that baseline is sufficiently documented will the project develop and evaluate proposed improvements.
+The system is intended to support different levels of engagement. Anyone should be able to start by learning what an institution does and how it fits into government, then follow links into the applicable law, records, financial information, oversight material, and evidence. People should be able to ask questions in plain language, investigate the sources themselves, flag errors or missing information, challenge interpretations, and submit proposed corrections. Corrections to the system's records must be reviewed, evidenced, and traceable; public participation does not mean unverified claims automatically become findings.
 
-The objective is not to replace the United States Constitution or create an authority above it. The Constitution and other applicable law remain the sources of governmental authority. This project is a framework for documenting how that authority is established, exercised, limited, reviewed, and made accountable.
+AGAS will make discrepancies and unanswered questions visible without presuming misconduct or treating every institutional practice as unlawful. It will distinguish what the law requires or authorizes, what an institution says it does, and what the available evidence demonstrates. It will also identify uncertainty, missing evidence, and the proper human authorities responsible for decisions and review.
+
+The objective is not to replace the United States Constitution or create an authority above it. The Constitution and other applicable law remain the sources of governmental authority. AGAS is intended to help the public understand, inspect, question, and participate in accountability under that existing legal framework.
 
 ## Foundational principles
 
@@ -55,7 +57,7 @@ The human decision-maker and the institution remain accountable. AI must not be 
 
 ## Public access and citizen agency
 
-The project envisions public access that supports both initial understanding and progressively deeper investigation.
+Public access is the central purpose of AGAS. The system is intended to function as an accessible, continuously inspectable resource through which people can learn how government works, monitor what it does, ask questions, examine underlying evidence, and participate in identifying and correcting errors or gaps.
 
 People should be able to:
 
@@ -65,10 +67,13 @@ People should be able to:
 - Inspect what an office is required to do, what it claims to do, and what the available evidence shows.
 - Identify who made or authorized a decision and the legal authority under which it was made.
 - Examine budgets, expenditures, contracts, performance, audits, findings, and responses.
-- Ask questions, seek public records, submit complaints, challenge decisions through lawful processes, and track responses.
+- Ask questions about government institutions, authorities, decisions, spending, and performance, including through accessible plain-language interfaces.
+- Follow government activity and changes over time, with links to the records and sources supporting what is shown.
+- Flag errors, missing information, conflicting accounts, or unsupported conclusions; submit evidence and proposed corrections for transparent review.
+- Seek public records, submit complaints, challenge decisions through lawful processes, and track available responses.
 - Develop and submit proposals for changes to laws, institutions, procedures, and public policy.
 
-Explanations may adapt to the reader's questions and level of understanding, but the underlying source material and available depth should not be artificially restricted. Access must not depend on wealth, credentials, education, or social standing.
+Explanations may adapt to the reader's questions and level of understanding, but the underlying source material, evidence, methodology, and available depth should remain inspectable. Public submissions must be distinguished from verified findings, and corrections must preserve review history and provenance. Access must not depend on wealth, credentials, education, or social standing.
 
 ## Scope and research sequence
 
@@ -103,9 +108,9 @@ Connect each office and institution to:
 - The human officials accountable for decisions and omissions.
 - The evidence needed to assess whether responsibilities are being fulfilled.
 
-### Phase 3 — Design public inspection and participation
+### Phase 3 — Build public inspection and participation capabilities
 
-Develop the architecture for public understanding, evidence access, records discovery, inquiry, complaints, challenges, appeals, and proposals.
+Develop and validate the public-facing means to explore government, monitor documented activity, ask questions, discover and inspect sources, submit evidence or correction proposals, and participate in lawful accountability processes. These capabilities are central to the system's purpose and should be developed alongside the research foundation as the necessary records and safeguards become available.
 
 ### Phase 4 — Evaluate and propose improvements
 
