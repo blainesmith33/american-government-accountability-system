@@ -210,6 +210,7 @@ Current working research and architecture documents:
 - [Federal Institutional Inventory and Taxonomy Framework](docs/FEDERAL_INSTITUTIONAL_INVENTORY_FRAMEWORK.md)
 - [Congressional Institutional Register](docs/CONGRESSIONAL_INSTITUTIONAL_REGISTER.md)
 - [Congressional Jurisdiction and Oversight Map](docs/CONGRESSIONAL_JURISDICTION_AND_OVERSIGHT_MAP.md)
+- [Federal Agency-to-Congressional Committee Crosswalk](docs/FEDERAL_AGENCY_TO_CONGRESSIONAL_COMMITTEE_CROSSWALK.md)
 - [Federal Financial Accountability and Traceability Framework](docs/FEDERAL_FINANCIAL_TRACEABILITY_FRAMEWORK.md)
 - [Historical Research and Source Acquisition Framework](docs/HISTORICAL_RESEARCH_AND_SOURCE_ACQUISITION_FRAMEWORK.md)
 - [Structured Knowledge and RAG Architecture](docs/AGAS_STRUCTURED_KNOWLEDGE_AND_RAG_ARCHITECTURE.md)
