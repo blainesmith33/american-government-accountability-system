@@ -497,4 +497,4 @@ The House and Senate counts are directory-level counts and are not a claim that 
 
 Not completed: formal jurisdiction and authority mapping; current and historical membership/leadership records; staff and position inventories; budgets and expenditures; demonstrated oversight activity; historical committee structures; and independent validation.
 
-Next: extract and verify formal House and Senate jurisdiction from their respective rules, statutes, resolutions, and committee rules, then build a cross-chamber jurisdiction and oversight map.
+Next: use `docs/CONGRESSIONAL_JURISDICTION_AND_OVERSIGHT_MAP.md` as the preliminary House/Senate subject-matter crosswalk. Verify each provision and committee-specific authority; complete subcommittee and resolution histories; then map committees to federal agencies, components, programs, functions, and appropriations accounts. Populate demonstrated oversight activity only from evidence.
