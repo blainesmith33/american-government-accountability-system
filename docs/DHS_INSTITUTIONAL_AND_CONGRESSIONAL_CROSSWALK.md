@@ -28,7 +28,7 @@ Principal statutory framework:
 - **6 U.S.C. § 111:** Establishment of the Department and its mission.
 - **6 U.S.C. § 112:** Secretary of Homeland Security; leadership and responsibilities.
 - **6 U.S.C. § 113:** Other officers and officials.
-- **6 U.S.C. § 121:** Homeland Security Operations Center and related information functions (check current statutory text and subsequent amendments before assigning present operational responsibility).
+- **6 U.S.C. § 121:** Office of Intelligence and Analysis and the Secretary's statutory intelligence-analysis responsibilities, including information access, integration, assessment, and dissemination.
 - **6 U.S.C. § 202:** Secretary's authority and responsibilities.
 - **6 U.S.C. §§ 211, 251, 271:** Establishment and principal functions of U.S. Customs and Border Protection (CBP), U.S. Immigration and Customs Enforcement (ICE), and U.S. Citizenship and Immigration Services (USCIS).
 - **6 U.S.C. § 313:** Federal Emergency Management Agency (FEMA).
