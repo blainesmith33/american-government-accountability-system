@@ -77,9 +77,22 @@ House Rule X, clause 2(b), establishes general oversight responsibilities for st
 - Small Business: problems of small business.
 - Permanent Select Committee on Intelligence: intelligence community laws, programs, and activities, with exclusive review of specified sources and methods under Rule X clause 11.
 
-House Rule X clause 4(c) gives the Committee on Oversight and Government Reform additional investigative authority, subject to the rule's terms. The Permanent Select Committee on Intelligence is separately established and governed under Rule X clause 11. Select committees created by House resolution must be mapped to their own resolution and any applicable House rules; they must not be assigned the standing committees' jurisdiction by analogy.
+House Rule X clause 4(c) gives the Committee on Oversight and Government Reform additional investigative authority, subject to the rule's terms.
 
-### 3.4 House appropriations versus authorizing jurisdiction
+### 3.4 House select committees and resolution-based authority
+
+| Committee | 119th Congress authority | Mandate and jurisdiction treatment |
+|---|---|---|
+| Permanent Select Committee on Intelligence | House Rule X cl. 11; Rule X cl. 3(m); applicable House resolutions and committee rules | Continuing review of laws, programs, and activities of the intelligence community, with exclusive review of sources and methods of specified intelligence entities under Rule X cl. 11. Classified and sensitive operations require treatment under applicable legal restrictions and committee rules. |
+| Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party | H. Res. 5, 119th Congress, §4(a), continuing H. Res. 11 and H. Res. 78 of the 118th Congress | Investigate and submit policy recommendations countering the CCP's economic, technological, security, and ideological threats to the United States and its allies and partners. H. Res. 5 grants authorities and responsibilities of a standing committee subject to the same limitations and restrictions, as specified in the resolution. The resolution sets December 31, 2026 as the deadline for reports and policy recommendations. This is a time-limited resolution-based mandate, not a standing Rule X subject jurisdiction. |
+
+The Select Committee on the Strategic Competition's adopted 119th Congress rules incorporate H. Res. 5 and state that the committee has the authorities and responsibilities of, and is subject to the same limitations and restrictions as, a House standing committee under the resolution. Preserve the resolution, committee rules, appointments, reports, and deadline as separate dated records.
+
+Other temporary or ad hoc House committees, panels, commissions, and investigative bodies created by later House resolutions must be inventoried individually if established. The Clerk's standing/select directory is a useful current index but is not, by itself, proof that no other resolution-created body exists.
+
+
+
+### 3.5 House appropriations versus authorizing jurisdiction
 
 The House Committee on Appropriations has the central House role in considering appropriations measures. Other standing committees have legislative jurisdiction over authorization subjects and may have statutory or rule-based responsibilities concerning authorizations, budget requests, or oversight of programs within their subject areas.
 
@@ -133,7 +146,7 @@ The Senate's four select/special bodies must be mapped to their own establishing
 | Committee | Primary authority to retrieve and preserve | Initial mandate category |
 |---|---|---|
 | Special Committee on Aging | S. Res. 4, 95th Congress, §104, as amended, and later resolutions/rules | Study and report on conditions, problems, and policies affecting older Americans; distinguish study mandate from legislative referral jurisdiction. |
-| Indian Affairs | S. Res. 4, 95th Congress, §105, as amended, and later resolutions/rules | Indian and tribal affairs, including matters assigned by the Senate's establishing and amending resolutions. |
+| Indian Affairs | S. Res. 4, 95th Congress, §105, as amended; S. Res. 71, 103rd Congress, §25, and later resolutions/rules | Proposed legislation and other matters relating to Indian affairs; continuing study of Indian affairs including land management and trust responsibilities, education, health, special services, loan programs, and claims against the United States. The 103rd Congress redesignated the body from Select Committee on Indian Affairs to Committee on Indian Affairs. |
 | Select Committee on Ethics | S. Res. 338, 88th Congress, as amended; Senate Code of Official Conduct and applicable Senate rules | Receive and examine complaints and information; investigate alleged violations of law, Senate rules, or the Code of Official Conduct; recommend discipline or rules as authorized. |
 | Select Committee on Intelligence | S. Res. 400, 94th Congress, as amended; S. Res. 445, 108th Congress, and subsequent authorities | Oversight of intelligence activities and the intelligence community under its resolution-based authority, including classified matters and reporting subject to applicable legal restrictions. |
 
@@ -241,6 +254,8 @@ These are known limitations, not grounds to treat the current map as complete.
 
 - U.S. House of Representatives, *Constitution, Jefferson's Manual, and the Rules of the House of Representatives, 119th Congress*, H. Doc. 118-187, especially Rule X (committee jurisdictions, oversight, additional functions, and select committee provisions) and Rule XII (referrals): https://www.govinfo.gov/content/pkg/HMAN-119/html/HMAN-119-pg463.htm
 - U.S. House Committee on Rules, *Rules of the House of Representatives, 119th Congress*: https://rules.house.gov/sites/evo-subsites/rules.house.gov/files/documents/c-rules-119th_xml_0.pdf
+- H. Res. 5, 119th Congress, including §4(a) continuing the Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party: https://www.govinfo.gov/content/pkg/CREC-2025-01-03-v171/html/CREC-2025-01-03-pt1-PgH8-6.htm
+- Rules of the Select Committee on the Strategic Competition, adopted February 7, 2025: https://docs.house.gov/meetings/ZS/ZS00/20250207/117885/HMTG-119-ZS00-20250207-SD001.pdf
 - U.S. House Committee on Rules, *Rules Adopted by the Committees of the House of Representatives, 119th Congress*: https://rules.house.gov/resources/rules-committees-house-representatives
 - Congressional Research Service, *Committee Jurisdiction and Referral in the House*, R. 46251: https://www.congress.gov/crs-product/R46251
 
@@ -249,7 +264,7 @@ These are known limitations, not grounds to treat the current map as complete.
 - U.S. Senate, *Rules of the Senate*, including Rule XXV (standing committees), Rule XXVI (committee procedure), and Rule XVII (referrals): https://www.rules.senate.gov/rules-of-the-senate
 - U.S. Senate, *About the Committee System — Committees and Senate Rules*: https://www.senate.gov/about/origins-foundations/committee-system/committee-rules.htm
 - U.S. Senate, *About the Committee System*: https://www.senate.gov/general/common/generic/about_committees.htm
-- U.S. Senate, *Authority and Rules of Senate Committees, 2023–2024*, S. Doc. 118-4. This is an official historical compilation for the 118th Congress; it is a source-discovery and comparison document, not by itself proof of every committee rule's 119th Congress status: https://www.govinfo.gov/content/pkg/CDOC-118sdoc4/pdf/CDOC-118sdoc4.pdf
+- U.S. Senate, *Authority and Rules of Senate Committees, 2023–2024*, S. Doc. 118-4. This is an official historical compilation for the 118th Congress; it is a source-discovery and comparison document, not by itself proof of every committee rule's 119th Congress status. It reproduces the establishing texts for the Special Committee on Aging (S. Res. 4 §104), Indian Affairs (S. Res. 4 §105, as amended), and Select Committee on Intelligence (S. Res. 400, as amended): https://www.govinfo.gov/content/pkg/CDOC-118sdoc4/pdf/CDOC-118sdoc4.pdf
 - U.S. Senate Committee on Agriculture, Nutrition, and Forestry, *Jurisdiction* (Rule XXV excerpt): https://www.agriculture.senate.gov/about/jurisdiction
 - U.S. Senate Committee on Appropriations, *Committee Jurisdiction*: https://www.appropriations.senate.gov/about/jurisdiction
 - U.S. Senate Committee on Armed Services, *Committee Jurisdiction*: https://www.armed-services.senate.gov/about/history
