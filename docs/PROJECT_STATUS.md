@@ -239,6 +239,7 @@ The following preliminary documents now exist beneath the adopted Charter and Me
 - `docs/FEDERAL_FINANCIAL_TRACEABILITY_FRAMEWORK.md` — three core financial questions, end-to-end traceability, reconciliation, and position-linked financial responsibility.
 - `docs/HISTORICAL_RESEARCH_AND_SOURCE_ACQUISITION_FRAMEWORK.md` — prospective collection, retrospective reconstruction, temporal dates, source collections, acquisition, and historical coverage.
 - `docs/AGAS_STRUCTURED_KNOWLEDGE_AND_RAG_ARCHITECTURE.md` — preserved evidence, structured records, derived retrieval corpus, and public inspection layers.
+- `docs/CONGRESSIONAL_INSTITUTIONAL_REGISTER.md` — preliminary House register; Senate enumeration pending.
 
 These documents establish working specifications, not completed inventories, a legal-source registry, an implemented database, or an operational RAG system. The current research sequence and Stage 1 exit criteria remain unchanged. The methodology must still be operationalized and tested before Stage 1 can be closed.
 
@@ -451,7 +452,15 @@ The project principal has accepted nonprofit development as the organizational d
 
 ### Organizational planning document
 
-`docs/ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md` consolidates the nonprofit direction, proposed programs, legal-formation questions, Board planning, founder role and compensation assumptions, staffing scenarios, financial projections, funding channels, grant readiness, and stewardship/IP questions. It is a planning package only. It does not approve a legal structure, Board composition, salary, budget, grant request, hiring, incorporation, or rights transfer. The existing `docs/INTELLECTUAL_PROPERTY_AND_RIGHTS_INVENTORY.md` remains the dedicated preliminary IP record.
+`docs/ORGANIZATIONAL_DEVELOPMENT_AND_FUNDING_PLAN.md` consolidates the nonprofit direction and planning assumptions. Supporting working documents now separately preserve staffing/compensation, the multi-year financial model, Board recruitment and counsel preparation, nonprofit formation/funding readiness, and the proposed decision-rights matrix:
+
+- `docs/AGAS_STAFFING_AND_COMPENSATION_FRAMEWORK.md`
+- `docs/AGAS_MULTI_YEAR_FINANCIAL_PLAN.md`
+- `docs/AGAS_FOUNDING_BOARD_AND_GOVERNANCE_PACKAGE.md`
+- `docs/AGAS_NONPROFIT_FORMATION_AND_FUNDING_READINESS_PLAN.md`
+- `docs/AGAS_ORGANIZATIONAL_DECISION_RIGHTS_WORKING_DRAFT.md`
+
+These are planning records only. The decision-rights matrix and detailed governance mechanisms remain unadopted proposals. It is a planning package only. It does not approve a legal structure, Board composition, salary, budget, grant request, hiring, incorporation, or rights transfer. The existing `docs/INTELLECTUAL_PROPERTY_AND_RIGHTS_INVENTORY.md` remains the dedicated preliminary IP record.
 
 `docs/PROJECT_DOCUMENTATION_AUDIT.md` maps the conversation-level work products to their standalone documents and identifies remaining work.
 
