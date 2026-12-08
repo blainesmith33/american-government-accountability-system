@@ -223,6 +223,7 @@ Organizational planning and rights records:
 - [Founding Board and Governance Planning Package](docs/AGAS_FOUNDING_BOARD_AND_GOVERNANCE_PACKAGE.md)
 - [Organizational Decision-Rights Working Draft](docs/AGAS_ORGANIZATIONAL_DECISION_RIGHTS_WORKING_DRAFT.md)
 - [Project Continuity and Repository Protocol](docs/PROJECT_CONTINUITY_AND_REPOSITORY_PROTOCOL.md)
+- [ChatGPT Project Instructions Reference](docs/CHATGPT_PROJECT_INSTRUCTIONS_REFERENCE.md)
 - [Intellectual Property and Rights Inventory](docs/INTELLECTUAL_PROPERTY_AND_RIGHTS_INVENTORY.md)
 
 [Project Status](docs/PROJECT_STATUS.md) records current phase, limitations, and next actions. [Project Documentation Completeness Audit](docs/PROJECT_DOCUMENTATION_AUDIT.md) maps recent conversation work to standalone records.
