@@ -214,6 +214,7 @@ Current working research and architecture documents:
 - [USDA Institutional, Program, Funding, and Congressional Relationship Map](docs/USDA_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md)
 - [Commerce Institutional, Program, Funding, and Congressional Relationship Map](docs/COMMERCE_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md)
 - [Education Institutional, Program, Funding, and Congressional Relationship Map](docs/EDUCATION_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md)
+- [HHS Institutional, Program, Funding, and Congressional Relationship Map](docs/HHS_INSTITUTIONAL_AND_CONGRESSIONAL_CROSSWALK.md)
 - [Federal Financial Accountability and Traceability Framework](docs/FEDERAL_FINANCIAL_TRACEABILITY_FRAMEWORK.md)
 - [Historical Research and Source Acquisition Framework](docs/HISTORICAL_RESEARCH_AND_SOURCE_ACQUISITION_FRAMEWORK.md)
 - [Structured Knowledge and RAG Architecture](docs/AGAS_STRUCTURED_KNOWLEDGE_AND_RAG_ARCHITECTURE.md)
