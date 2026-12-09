@@ -160,3 +160,30 @@ The DHS pilot adds a fifteenth department-level example. It documents DHS's esta
 The latest DHS AFR located in the official report index was FY2025. The independent auditor issued an unmodified opinion on DHS financial statements but an adverse opinion on internal control over financial reporting, with five material weaknesses, one significant deficiency in grant recipient monitoring, and FMFIA/FFMIA noncompliance. The FY2025 U.S. Government Statement of Net Cost reports DHS gross cost of $141.7 billion, earned revenue of $18.1 billion, and net cost of $124.1 billion; these are accrual measures, not budget authority or cash outlays.
 
 The DHS pilot incorporates selected OIG findings on detention procurement and monitoring, FEMA grants/disaster response, TSA/CBP access controls, CBP device searches, Coast Guard cutter deficiencies, USCIS security-position requirements, CISA cloud-security authority, and Secret Service protective operations, as well as GAO findings on financial-system modernization and priority open recommendations. The crosswalk remains preliminary; complete component/position inventories, reconciliation and final-use tracing, detention/grant/contract chains, operational outcome evidence, FY2026 AFR/audit and OIG semiannual records, historical reconstruction, and independent validation remain incomplete.
+
+
+---
+
+## December 9, 2026 — Artifact reconciliation
+
+Initial artifact screening covered all 25 archived Markdown
+conversations at commit
+`cd4ae16dc8a61d980f0358bb70f044e5be0f4757`.
+
+| ID | Artifact | Disposition |
+|---|---|---|
+| AGAS-M001 | Published AGAS introduction | Recovered as standalone Markdown |
+| AGAS-M002 | Original promotional image | Binary recovery outstanding |
+| AGAS-M003 | Nonprofit Legal Formation and Governance Blueprint | Recovered as historical working draft |
+| AGAS-U001 | ChatGPT Project Instructions reference | Synchronized with archived revision |
+| AGAS-P001 | Operational Research Framework v1.0 | Unfinished proposed deliverable; substantive direction distributed across existing frameworks |
+
+### Limitations
+
+- Initial screening covered all 25 Markdown archives but was
+  not an exhaustive review of every message or raw JSON branch.
+- Historical legal citation identifiers remain unresolved.
+- The active ChatGPT Project Instructions were not independently
+  inspected.
+- Recovery does not constitute adoption of historical drafts.
+- The original promotional image remains outstanding.
