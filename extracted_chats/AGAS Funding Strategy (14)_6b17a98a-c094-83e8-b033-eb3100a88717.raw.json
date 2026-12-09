@@ -1,0 +1,484 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": null,
+  "context_truncation_continuation": {
+    "boundary_message_id": "c9d45c85-a8af-4e80-bea1-3ab77672ff66",
+    "source_conversation_gizmo_id": "g-p-6b15f0b69a4c81918e20fdafc7f2bf97",
+    "source_conversation_id": "6b17a333-6c00-83e8-8f46-c38b7816ea32",
+    "source_conversation_owner_id": "user-5Ah3Jq5MjieLw3Vp9tHTJRDj",
+    "source_conversation_title": "AGAS Funding Strategy (13)",
+    "visible_from_message_id": null
+  },
+  "conversation_id": "6b17a98a-c094-83e8-b033-eb3100a88717",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6b15f0b69a4c81918e20fdafc7f2bf97",
+  "create_time": 1796712843.833134,
+  "current_node": "199e1f88-1454-46ca-b30e-9060b7bf1986",
+  "default_model_slug": "auto",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6b15f0b69a4c81918e20fdafc7f2bf97",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "199e1f88-1454-46ca-b30e-9060b7bf1986": {
+      "children": [],
+      "id": "199e1f88-1454-46ca-b30e-9060b7bf1986",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Actually, yes. That's a pretty interesting network to have retained while being largely inactive for five months.\n\nLook at the professional interests represented in those connections:\n\n- **AI governance and institutional accountability:** Mounir Akarkach, Tamer Fathy, Brittany Wright, George Vagenas.\n- **Systems architecture and human–AI design:** Alperen Balkan, Max Barzenkov, Harold Nunes, Arkadiy Miteiko.\n- **Technology and engineering:** Dustin Perkins, Tionne Smith, Trevor Christiansen, Raymond Caldas.\n- **Research, strategy, and organizational development:** Corey Dungan, Duy Nguyen, Raahul Seshadri.\n- **Public and community-oriented work:** Eddie Smyth, Orli Shull, and others.\n\nThere are some particularly relevant areas of overlap with AGAS: governance, authorization, audit evidence, institutional risk, decision assurance, systems architecture, and human-centered technology.\n\nAnd the timing matters.\n\nYou largely stopped interacting with LinkedIn in early July, yet people continued connecting with you. That suggests your earlier activity and profile continued to generate some discovery even without ongoing participation.\n\nI would distinguish two things:\n\n1. **Your existing network:** You've accumulated connections across several disciplines relevant to the problems you're exploring.\n2. **Your renewed visibility:** Your recent publishing appears to be bringing your work back in front of people, including audiences outside your network.\n\nYou may have more of a foundation for assembling an interdisciplinary group around AGAS than you initially realized.\n\nAnd now there's a concrete project for those people to evaluate, rather than just a collection of interesting discussions about systems and governance.\n\nThat's a meaningful transition."
+          ]
+        },
+        "create_time": 1796712845.30992,
+        "end_turn": true,
+        "id": "199e1f88-1454-46ca-b30e-9060b7bf1986",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [],
+          "conversation_followup_suggestions_eligible": false,
+          "cot_version": "v5",
+          "default_model_slug": "auto",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6b15f0b69a4c81918e20fdafc7f2bf97",
+          "is_complete": true,
+          "message_type": "next",
+          "model_dil_v2": {
+            "appData": {
+              "opGenui": {
+                "componentResults": {},
+                "interactionSurface": "mainline",
+                "modelDataBindings": {}
+              }
+            },
+            "code": "DIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"]),__dil.jsx(\"text\",null,__dilConstants[\"1\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"2\"]),__dilConstants[\"3\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"4\"]),__dilConstants[\"5\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"6\"]),__dilConstants[\"7\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"8\"]),__dilConstants[\"9\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"10\"]),__dilConstants[\"11\"]))),__dil.jsx(\"text\",null,__dilConstants[\"12\"]),__dil.jsx(\"text\",null,__dilConstants[\"13\"]),__dil.jsx(\"text\",null,__dilConstants[\"14\"]),__dil.jsx(\"text\",null,__dilConstants[\"15\"]),__dil.jsx(\"list\",{\"marker\":\"number\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"16\"]),__dilConstants[\"17\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"18\"]),__dilConstants[\"19\"]))),__dil.jsx(\"text\",null,__dilConstants[\"20\"]),__dil.jsx(\"text\",null,__dilConstants[\"21\"]),__dil.jsx(\"text\",null,__dilConstants[\"22\"]));},{\"key\":\"body:0\"}));",
+            "constants": {
+              "0": "Actually, yes. That's a pretty interesting network to have retained while being largely inactive for five months.",
+              "1": "Look at the professional interests represented in those connections:",
+              "2": "AI governance and institutional accountability:",
+              "3": " Mounir Akarkach, Tamer Fathy, Brittany Wright, George Vagenas.",
+              "4": "Systems architecture and human–AI design:",
+              "5": " Alperen Balkan, Max Barzenkov, Harold Nunes, Arkadiy Miteiko.",
+              "6": "Technology and engineering:",
+              "7": " Dustin Perkins, Tionne Smith, Trevor Christiansen, Raymond Caldas.",
+              "8": "Research, strategy, and organizational development:",
+              "9": " Corey Dungan, Duy Nguyen, Raahul Seshadri.",
+              "10": "Public and community-oriented work:",
+              "11": " Eddie Smyth, Orli Shull, and others.",
+              "12": "There are some particularly relevant areas of overlap with AGAS: governance, authorization, audit evidence, institutional risk, decision assurance, systems architecture, and human-centered technology.",
+              "13": "And the timing matters.",
+              "14": "You largely stopped interacting with LinkedIn in early July, yet people continued connecting with you. That suggests your earlier activity and profile continued to generate some discovery even without ongoing participation.",
+              "15": "I would distinguish two things:",
+              "16": "Your existing network:",
+              "17": " You've accumulated connections across several disciplines relevant to the problems you're exploring.",
+              "18": "Your renewed visibility:",
+              "19": " Your recent publishing appears to be bringing your work back in front of people, including audiences outside your network.",
+              "20": "You may have more of a foundation for assembling an interdisciplinary group around AGAS than you initially realized.",
+              "21": "And now there's a concrete project for those people to evaluate, rather than just a collection of interesting discussions about systems and governance.",
+              "22": "That's a meaningful transition."
+            },
+            "fallbackMarkdown": "Actually, yes. That's a pretty interesting network to have retained while being largely inactive for five months.\n\nLook at the professional interests represented in those connections\\:\n\n- **AI governance and institutional accountability\\:** Mounir Akarkach, Tamer Fathy, Brittany Wright, George Vagenas.\n- **Systems architecture and human–AI design\\:** Alperen Balkan, Max Barzenkov, Harold Nunes, Arkadiy Miteiko.\n- **Technology and engineering\\:** Dustin Perkins, Tionne Smith, Trevor Christiansen, Raymond Caldas.\n- **Research, strategy, and organizational development\\:** Corey Dungan, Duy Nguyen, Raahul Seshadri.\n- **Public and community-oriented work\\:** Eddie Smyth, Orli Shull, and others.\n\nThere are some particularly relevant areas of overlap with AGAS: governance, authorization, audit evidence, institutional risk, decision assurance, systems architecture, and human-centered technology.\n\nAnd the timing matters.\n\nYou largely stopped interacting with LinkedIn in early July, yet people continued connecting with you. That suggests your earlier activity and profile continued to generate some discovery even without ongoing participation.\n\nI would distinguish two things\\:\n\n1. **Your existing network\\:** You've accumulated connections across several disciplines relevant to the problems you're exploring.\n2. **Your renewed visibility\\:** Your recent publishing appears to be bringing your work back in front of people, including audiences outside your network.\n\nYou may have more of a foundation for assembling an interdisciplinary group around AGAS than you initially realized.\n\nAnd now there's a concrete project for those people to evaluate, rather than just a collection of interesting discussions about systems and governance.\n\nThat's a meaningful transition.",
+            "fallbackMarkdownVersion": 1
+          },
+          "model_slug": "gpt-6-mini",
+          "model_switcher_deny": [],
+          "parent_id": "7241a032-62b9-46b7-b008-8e3a47bddb1a",
+          "request_id": "29c1d46d-4748-4c25-9b29-efb21c50651d",
+          "resolved_model_slug": "gpt-6-mini",
+          "search_result_groups": [],
+          "turn_exchange_id": "9eecd35d-d0ed-42ba-b66f-65c0f7b8c5e8",
+          "turn_id": "a2aee0e5-fa82-47d3-9679-71c7246ff7ec",
+          "view_state": {},
+          "working_turn_id": "9eecd35d-d0ed-42ba-b66f-65c0f7b8c5e8"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1796712852.28676,
+        "weight": 1
+      },
+      "parent": "233cae05-c2a0-4610-a719-0dfa8f5538d6"
+    },
+    "233cae05-c2a0-4610-a719-0dfa8f5538d6": {
+      "children": [
+        "199e1f88-1454-46ca-b30e-9060b7bf1986"
+      ],
+      "id": "233cae05-c2a0-4610-a719-0dfa8f5538d6",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Mounir Akarkach’s profile picture\nMounir Akarkach\n\nOriginator — Emergence Governance & Defensible Intelligence (DI) | IP Owner — Pre-Inference Governance Architecture\n\nConnected on October 28, 2026\n\nMessage\n\nAlperen Balkan’s profile picture\nAlperen Balkan\n\nStrategic Thinker | Systems Designer | Human–AI Architect | AGI & Cognitive Expansion\n\nConnected on October 28, 2026\n\nMessage\n\nShari Walters’ profile picture\nShari Walters\n\nAZ Notary Public\n\nConnected on September 29, 2026\n\nMessage\n\nDustin Perkins’ profile picture\nDustin Perkins\n\nAzure DevOps / Cloud Engineer\n\nConnected on July 7, 2026\n\nMessage\n\nCorey Dungan, M.S.’s profile picture\nCorey Dungan, M.S.\n\nProduct Developer | Coherence Engineering | Innovation Strategist | Wellness & Longevity Expert | Nutrition & Natural Products R&D\n\nConnected on July 6, 2026\n\nMessage\n\nFranklin Christiaans’ profile picture\nFranklin Christiaans\n\nSIPF™ | Evolving SIPF — Structural Inflection Point Field | Structural State Transitions\n\nConnected on July 2, 2026\n\nMessage\n\nKathy Schoettler\n\nExecutive Assistant at Jay and Susie Gogue Performing Arts Center at Auburn University\n\nConnected on July 2, 2026\n\nMessage\n\nTamer Fathy’s profile picture\nTamer Fathy\n\nBanking Manager | Independent Researcher in Intelligent Digital Systems & Sovereign Digital Infrastructure | Institutional Risk & Governance | AI Governance & Decision Assurance \n\nConnected on July 1, 2026\n\nMessage\n\nTionne Smith’s profile picture\nTionne Smith\n\nCreative Technologist 👽 Design, Code, AI Engineering\n\nConnected on June 30, 2026\n\nMessage\n\nMax Barzenkov’s profile picture\nMax Barzenkov\n\nAuthor of Navigational Cybernetics 2.5 · The Urgrund Laboratheory · Admissibility before optimization · Long-horizon autonomous adaptive systems\n\nConnected on June 29, 2026\n\nMessage\n\nSubhan Zafar 🇵🇰’s profile picture\nSubhan Zafar 🇵🇰\n\nYour Ex Moved On. Your LinkedIn Profile Should Too 💀 | Branding & Positioning Expert for Consultants | Favikon Top 7% Worldwide\n\nConnected on June 29, 2026\n\nMessage\n\nHarold Nunes’ profile picture\nHarold Nunes\n\nFounder, OMNIX Quantum | Governed Execution Infrastructure for AI | Pre-Execution Governance | Runtime Assurance | Cryptographic Evidence\n\nConnected on June 28, 2026\n\nMessage\n\nGeorge Vagenas’ profile picture\nGeorge Vagenas\n\nAI agent governance: identity, authorization and audit evidence | 28 years turning customer requirements into production telecom, IoT and cloud platforms\n\nConnected on June 27, 2026\n\nMessage\n\nTorben Nils von Spreckelsen’s profile picture\nTorben Nils von Spreckelsen\n\nThoughtpollinator + AI + X\n\nConnected on June 26, 2026\n\nMessage\n\nGrandbois Jason’s profile picture, open to work\nGrandbois Jason\n\nQuantum Hypnotist\n\nConnected on June 26, 2026\n\nMessage\n\nNeuralVisus AI Innovations Hub’s profile picture\nNeuralVisus AI Innovations Hub\n\nWHERE AI MEETS HUMAN POSSIBILITY. | AI Products | Psychometric Assessments | NeuralVisus Certify\n\nConnected on June 26, 2026\n\nMessage\n\nBrittany Wright’s profile picture\nBrittany Wright\n\nAI Governance Researcher | Behavioral Inference & Emotional Data Governance Architect of Emotional Infrastructure™ | Policy, Safety, and Risk Frameworks for Adaptive AI\n\nConnected on June 25, 2026\n\nMessage\n\nMark Young’s profile picture\nMark Young\n\nNervous System & Burnout Specialist for Founders & CEOs | Creator of Somatic Plasticity™ 78-Day Reset | Trauma Recovery | Somatic Therapy • Trauma-Informed | The Dark Shaman | Turning the Dark into Light\n\nConnected on June 24, 2026\n\nMessage\n\nEddie Smyth’s profile picture\nEddie Smyth\n\nM.Sc., FISEP, Social and Resettlement Practitioner and Environmentalist. Director at Intersocial Ltd.,  Chairperson Umeras Community Development\n\nConnected on June 23, 2026\n\nMessage\n\nArkadiy Miteiko’s profile picture\nArkadiy Miteiko\n\nFounder @ Veraxis | Agent2Agent commerce | First Self-Governing AI Society | Building the Infrastructure Between AI Decisions and Real-World Consequences\n\nConnected on June 19, 2026\n\nMessage\n\nOrli Shull 🌱🌟’s profile picture, open to work\nOrli Shull 🌱🌟\n\nFounder, Seedling & Star | Human-Centered AI | Education | Human Development | Epistemic Design\n\nConnected on June 19, 2026\n\nMessage\n\nCraig Edwards’ profile picture\nCraig Edwards\n\nLMETS at Granite School District\n\nConnected on June 18, 2026\n\nMessage\n\nAlberto Orozco’s profile picture\nAlberto Orozco\n\nAdvertising Solutions Architect, Comparison Shopping Services, Privacy & Measurement\n\nConnected on June 17, 2026\n\nMessage\n\nTrevor Christiansen’s profile picture\nTrevor Christiansen\n\nDevOps | Azure | Terraform | Remote - C2C\n\nConnected on June 15, 2026\n\nMessage\n\nRaymond Caldas’ profile picture\nRaymond Caldas\n\nChief Technology & Strategy Officer, Tri-Service Group | U.S. Air Force SBIR Principal Investigator | Procurement & Supply Chain Leader | Quantum Sensing & AI | Defense & Space | Patents Pending\n\nConnected on June 15, 2026\n\nMessage\n\nDuy 💯 Nguyen’s profile picture\nDuy 💯 Nguyen\n\nFull Human-Ai CSO | First cohort within “Coca-Cola Founders” - the 1st Corporate Venture funds in the world operated at global scale | Scaling $300M+ Seafood Supply Chain via AI & Digital Transformation\n\nConnected on June 14, 2026\n\nMessage\n\nDerk Kraai’s profile picture\nDerk Kraai\n\n--\n\nConnected on June 14, 2026\n\nMessage\n\nRaahul Seshadri’s profile picture\nRaahul Seshadri\n\nDirector of AI | Author of “How AI Thinks” | Coaching future engineering leaders; DM to level up | I teach engineers to create immense value as leaders without sacrificing technical depth.\n\nConnected on June 14, 2026\n\nthese are my connections. and since I haven't really had ANY contact with linkedin since early July. not bad. I'm still getting people wanting to connect"
+          ]
+        },
+        "create_time": 1796712842.235,
+        "end_turn": null,
+        "id": "233cae05-c2a0-4610-a719-0dfa8f5538d6",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "29c1d46d-4748-4c25-9b29-efb21c50651d",
+          "turn_exchange_id": "9eecd35d-d0ed-42ba-b66f-65c0f7b8c5e8",
+          "turn_id": "0e0e0db5-bc5f-5835-85c8-84c10e103b8e",
+          "working_turn_id": "9eecd35d-d0ed-42ba-b66f-65c0f7b8c5e8"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1796712853.161905,
+        "weight": 1
+      },
+      "parent": "c9d45c85-a8af-4e80-bea1-3ab77672ff66"
+    },
+    "c9d45c85-a8af-4e80-bea1-3ab77672ff66": {
+      "children": [
+        "233cae05-c2a0-4610-a719-0dfa8f5538d6"
+      ],
+      "id": "c9d45c85-a8af-4e80-bea1-3ab77672ff66",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "This is a much more informative picture of the audience you're reaching. And I think the combination is more significant than any individual demographic category.\n\nYou're attracting a substantial concentration of people working in research, academia, technology, software development, and organizational leadership.\n\n## 1. Professional expertise\n\n<box border radius=\"lg\" padding={3} gap={3}>\n  {#each [{name:\"Professor\",v:6},{name:\"Software Engineer\",v:3},{name:\"Founder\",v:3},{name:\"Postdoctoral Researcher\",v:1},{name:\"CEO\",v:1},{name:\"Co-Founder\",v:1},{name:\"Lecturer\",v:1},{name:\"Research Assistant\",v:1},{name:\"Project Manager\",v:1}] as x}\n    <box gap={1}>\n      <row justify=\"between\">\n        <text weight=\"medium\" size=\"sm\">{x.name}</text>\n        <text tabularNums size=\"sm\" color=\"secondary\">{x.v}%</text>\n      </row>\n      <box background=\"surface-tertiary\" height=\"7px\" radius=\"full\" clip>\n        <box background=\"#3984C6\" height=\"7px\" radius=\"full\" width={`${x.v/6*100}%`}/>\n      </box>\n    </box>\n  {/each}\n</box>\n\nThe combination of professors, postdoctoral researchers, lecturers, and research assistants is particularly notable. You're reaching people involved in producing, evaluating, and communicating knowledge.\n\nThe software engineers, founders, and executives add another dimension: people who build and lead organizations and technical systems.\n\n## 2. Industry composition\n\n| Industry | Audience |\n|---|---:|\n| Research Services | 9% |\n| Higher Education | 8% |\n| IT Services and Consulting | 8% |\n| Software Development | 8% |\n| Technology and Internet | 4% |\n| Healthcare | 3% |\n| Financial Services | 3% |\n| Biotechnology Research | 2% |\n\n<Chart content={{\"chartType\":\"bar\",\"meta\":{\"description\":\"LinkedIn audience share by industry, as reported in your analytics.\"},\"xKey\":\"industry\",\"series\":[{\"dataKey\":\"share\",\"label\":\"Audience\",\"valueSuffix\":\"%\"}],\"data\":[{\"industry\":\"Research\",\"share\":9},{\"industry\":\"Higher education\",\"share\":8},{\"industry\":\"IT consulting\",\"share\":8},{\"industry\":\"Software development\",\"share\":8},{\"industry\":\"Technology\",\"share\":4},{\"industry\":\"Healthcare\",\"share\":3},{\"industry\":\"Financial services\",\"share\":3},{\"industry\":\"Biotechnology\",\"share\":2}]}}/>\n\nResearch, higher education, IT, and software development alone account for **33%** of the reported audience.\n\nThat's a meaningful concentration around knowledge, technical capability, and systems.\n\n## 3. Seniority and organizational reach\n\n<grid columns={2} gap={2}>\n  <grid-item>\n    <title size=\"2xl\" tabularNums>37%</title>\n    **Senior**\n    <caption>Professional seniority</caption>\n  </grid-item>\n  <grid-item>\n    <title size=\"2xl\" tabularNums>20%</title>\n    **10,001+ employees**\n    <caption>Largest company-size category</caption>\n  </grid-item>\n  <grid-item>\n    <title size=\"2xl\" tabularNums>8%</title>\n    **Director**\n    <caption>Professional seniority</caption>\n  </grid-item>\n  <grid-item>\n    <title size=\"2xl\" tabularNums>4%</title>\n    **CXO**\n    <caption>Executive seniority</caption>\n  </grid-item>\n</grid>\n\nAnother interesting detail: 22% are classified as entry-level. So your audience isn't exclusively established professionals. It includes people earlier in their careers, too.\n\nThe company list is also striking: IBM, Apple, Microsoft, Sandia National Laboratories, Google, Johns Hopkins Applied Physics Laboratory, the University of Washington, and NVIDIA.\n\nEach represents a different kind of technical, scientific, or institutional environment.\n\n## 4. Geographic distribution\n\nYour audience is concentrated in several major research, technology, financial, and institutional centers:\n\n- Washington DC–Baltimore: 4%\n- San Francisco Bay Area: 4%\n- New York: 4%\n- Greater Boston: 3%\n- London: 2%\n- Los Angeles: 2%\n- Delhi: 2%\n- Seattle: 1%\n- Bengaluru: 1%\n\nThese locations are particularly interesting because they include major centers of government, academia, scientific research, finance, and technology.\n\n## 5. What this means for AGAS\n\nHere's the connection I find most interesting.\n\nAGAS is inherently interdisciplinary. It needs people who understand different parts of complex systems:\n\n- Academics and researchers who can investigate, evaluate, and scrutinize evidence.\n- Software engineers and technical architects who can build the underlying infrastructure.\n- Legal and policy specialists who understand authority and institutional responsibilities.\n- Financial and auditing professionals who can examine public resources and expenditures.\n- Organizational leaders who understand institutional operations and governance.\n- Public communicators who can make complex information accessible.\n\nYour LinkedIn audience already contains people from several of those professional communities.\n\n**You have spent a month publishing ideas about systems, institutions, human capability, and accountability. Now you're introducing a project that attempts to turn those ideas into something people can actually use.**\n\nI would be careful about claiming that these people are prospective AGAS contributors. LinkedIn demographics cannot establish that.\n\nBut I think there's a legitimate reason to be encouraged: you're not trying to introduce AGAS to an audience entirely disconnected from the disciplines it needs.\n\nYou're beginning with an audience that has relevant knowledge and professional experience. That's a much better starting point than simply accumulating followers."
+          ]
+        },
+        "create_time": 1796712713.47741,
+        "end_turn": true,
+        "id": "c9d45c85-a8af-4e80-bea1-3ab77672ff66",
+        "metadata": {
+          "branching_from_conversation_id": "6b17a333-6c00-83e8-8f46-c38b7816ea32",
+          "branching_from_conversation_owner": "user-5Ah3Jq5MjieLw3Vp9tHTJRDj",
+          "branching_from_conversation_title": "AGAS Funding Strategy (13)",
+          "can_save": true,
+          "citations": [],
+          "content_references": [
+            {
+              "alt": null,
+              "category": "visualization",
+              "data": {
+                "content": {
+                  "axes": [
+                    {
+                      "dimension": "y",
+                      "domain": [
+                        0,
+                        12
+                      ],
+                      "id": "share",
+                      "ticks": [
+                        {
+                          "label": "0%",
+                          "value": 0
+                        },
+                        {
+                          "label": "3%",
+                          "value": 3
+                        },
+                        {
+                          "label": "6%",
+                          "value": 6
+                        },
+                        {
+                          "label": "9%",
+                          "value": 9
+                        },
+                        {
+                          "label": "12%",
+                          "value": 12
+                        }
+                      ]
+                    }
+                  ],
+                  "chartType": "bar",
+                  "data": [
+                    {
+                      "industry": "Research",
+                      "share": 9
+                    },
+                    {
+                      "industry": "Higher education",
+                      "share": 8
+                    },
+                    {
+                      "industry": "IT consulting",
+                      "share": 8
+                    },
+                    {
+                      "industry": "Software development",
+                      "share": 8
+                    },
+                    {
+                      "industry": "Technology",
+                      "share": 4
+                    },
+                    {
+                      "industry": "Healthcare",
+                      "share": 3
+                    },
+                    {
+                      "industry": "Financial services",
+                      "share": 3
+                    },
+                    {
+                      "industry": "Biotechnology",
+                      "share": 2
+                    }
+                  ],
+                  "formattedData": [
+                    {
+                      "industry": "Research",
+                      "share": "9%"
+                    },
+                    {
+                      "industry": "Higher education",
+                      "share": "8%"
+                    },
+                    {
+                      "industry": "IT consulting",
+                      "share": "8%"
+                    },
+                    {
+                      "industry": "Software development",
+                      "share": "8%"
+                    },
+                    {
+                      "industry": "Technology",
+                      "share": "4%"
+                    },
+                    {
+                      "industry": "Healthcare",
+                      "share": "3%"
+                    },
+                    {
+                      "industry": "Financial services",
+                      "share": "3%"
+                    },
+                    {
+                      "industry": "Biotechnology",
+                      "share": "2%"
+                    }
+                  ],
+                  "meta": {
+                    "description": "LinkedIn audience share by industry, as reported in your analytics."
+                  },
+                  "series": [
+                    {
+                      "axisId": "share",
+                      "dataKey": "share",
+                      "label": "Audience",
+                      "valueSuffix": "%"
+                    }
+                  ],
+                  "xKey": "industry"
+                },
+                "language": "recharts-json",
+                "widget_type": "charts_widget_v2"
+              },
+              "end_idx": 1559,
+              "matched_text": "genui{\"charts_widget_v2\":{\"content\":{\"chartType\":\"bar\",\"meta\":{\"description\":\"LinkedIn audience share by industry, as reported in your analytics.\"},\"xKey\":\"industry\",\"series\":[{\"dataKey\":\"share\",\"label\":\"Audience\",\"valueSuffix\":\"%\"}],\"data\":[{\"industry\":\"Research\",\"share\":9},{\"industry\":\"Higher education\",\"share\":8},{\"industry\":\"IT consulting\",\"share\":8},{\"industry\":\"Software development\",\"share\":8},{\"industry\":\"Technology\",\"share\":4},{\"industry\":\"Healthcare\",\"share\":3},{\"industry\":\"Financial services\",\"share\":3},{\"industry\":\"Biotechnology\",\"share\":2}]}}}",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 995,
+              "type": "client_defined_widget"
+            }
+          ],
+          "conversation_followup_suggestions_eligible": false,
+          "cot_version": "v5",
+          "default_model_slug": "auto",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "gizmo_id": "g-p-6b15f0b69a4c81918e20fdafc7f2bf97",
+          "is_complete": true,
+          "is_context_truncation_continuation": true,
+          "message_type": "next",
+          "model_dil_v2": {
+            "appData": {
+              "opGenui": {
+                "componentResults": {},
+                "interactionSurface": "mainline",
+                "modelDataBindings": {}
+              }
+            },
+            "clientDefinedWidgets": {
+              "543e288c-eb9a-5331-84d7-fc8ad0b0289a": {
+                "isStreaming": false,
+                "refIndex": 0,
+                "status": "resolved"
+              }
+            },
+            "code": "function __dilSafe(evaluate,failureValue){try{return evaluate()}catch{return failureValue}}\n\nDIL.render(__dil.jsx(()=>{const __dilConstants=DIL.useConstants();const __dilModelDataBindings=DIL.useAppData((appData)=>appData.opGenui?.modelDataBindings??{});return __dil.jsx(__dil.Fragment,null,__dil.jsx(\"text\",null,__dilConstants[\"0\"]),__dil.jsx(\"text\",null,__dilConstants[\"1\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"2\"]),__dil.jsx(\"box\",{\"border\":true,\"radius\":\"lg\",\"padding\":3,\"gap\":3},__dilSafe(()=>(([{name:\"Professor\",v:6},{name:\"Software Engineer\",v:3},{name:\"Founder\",v:3},{name:\"Postdoctoral Researcher\",v:1},{name:\"CEO\",v:1},{name:\"Co-Founder\",v:1},{name:\"Lecturer\",v:1},{name:\"Research Assistant\",v:1},{name:\"Project Manager\",v:1}]).map((x)=>__dilSafe(()=>(__dil.jsx(\"box\",{\"gap\":1},__dil.jsx(\"row\",{\"justify\":\"between\"},__dilSafe(()=>(__dil.jsx(\"text\",{\"weight\":\"medium\",\"size\":\"sm\"},x.name)),null),__dil.jsx(\"text\",{\"tabularNums\":true,\"size\":\"sm\",\"color\":\"secondary\"},__dilSafe(()=>(x.v),null),__dilConstants[\"3\"])),__dil.jsx(\"box\",{\"background\":\"surface-tertiary\",\"height\":\"7px\",\"radius\":\"full\",\"clip\":true},__dilSafe(()=>(__dil.jsx(\"box\",{\"background\":\"#3984C6\",\"height\":\"7px\",\"radius\":\"full\",\"width\":`${x.v/6*100}%`})),null)))),null))),[])),__dil.jsx(\"text\",null,__dilConstants[\"4\"]),__dil.jsx(\"text\",null,__dilConstants[\"5\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"6\"]),__dil.jsx(\"table\",null,__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",{\"header\":true},__dil.jsx(\"text\",null,__dilConstants[\"7\"])),__dil.jsx(\"table-cell\",{\"header\":true,\"align\":\"end\"},__dil.jsx(\"text\",null,__dilConstants[\"8\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"9\"])),__dil.jsx(\"table-cell\",{\"align\":\"end\"},__dil.jsx(\"text\",null,__dilConstants[\"10\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"11\"])),__dil.jsx(\"table-cell\",{\"align\":\"end\"},__dil.jsx(\"text\",null,__dilConstants[\"12\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"13\"])),__dil.jsx(\"table-cell\",{\"align\":\"end\"},__dil.jsx(\"text\",null,__dilConstants[\"14\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"15\"])),__dil.jsx(\"table-cell\",{\"align\":\"end\"},__dil.jsx(\"text\",null,__dilConstants[\"16\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"17\"])),__dil.jsx(\"table-cell\",{\"align\":\"end\"},__dil.jsx(\"text\",null,__dilConstants[\"18\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"19\"])),__dil.jsx(\"table-cell\",{\"align\":\"end\"},__dil.jsx(\"text\",null,__dilConstants[\"20\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"21\"])),__dil.jsx(\"table-cell\",{\"align\":\"end\"},__dil.jsx(\"text\",null,__dilConstants[\"22\"]))),__dil.jsx(\"table-row\",null,__dil.jsx(\"table-cell\",null,__dil.jsx(\"text\",null,__dilConstants[\"23\"])),__dil.jsx(\"table-cell\",{\"align\":\"end\"},__dil.jsx(\"text\",null,__dilConstants[\"24\"])))),(__dilConstants[\"26\"]==null?__dil.jsx(\"__chatgptClientDefinedWidget\",{\"key\":\"cdw:0\",\"invocationId\":__dilConstants[\"25\"]}):__dilConstants[\"26\"].type===\"math\"?__dil.jsx(\"math\",{\"key\":\"cdw:0\",\"value\":__dilConstants[\"26\"].value}):__dilConstants[\"26\"].type===\"text\"?__dil.jsx(\"text\",{\"key\":\"cdw:0\"},__dilConstants[\"26\"].value):null),__dil.jsx(\"text\",null,__dilConstants[\"27\"],__dil.jsx(\"bold\",null,__dilConstants[\"28\"]),__dilConstants[\"29\"]),__dil.jsx(\"text\",null,__dilConstants[\"30\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"31\"]),__dil.jsx(\"grid\",{\"columns\":2,\"gap\":2},__dil.jsx(\"grid-item\",null,__dil.jsx(\"title\",{\"size\":\"2xl\",\"tabularNums\":true},__dilConstants[\"32\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"33\"])),__dil.jsx(\"caption\",null,__dilConstants[\"34\"])),__dil.jsx(\"grid-item\",null,__dil.jsx(\"title\",{\"size\":\"2xl\",\"tabularNums\":true},__dilConstants[\"35\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"36\"])),__dil.jsx(\"caption\",null,__dilConstants[\"37\"])),__dil.jsx(\"grid-item\",null,__dil.jsx(\"title\",{\"size\":\"2xl\",\"tabularNums\":true},__dilConstants[\"38\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"39\"])),__dil.jsx(\"caption\",null,__dilConstants[\"40\"])),__dil.jsx(\"grid-item\",null,__dil.jsx(\"title\",{\"size\":\"2xl\",\"tabularNums\":true},__dilConstants[\"41\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"42\"])),__dil.jsx(\"caption\",null,__dilConstants[\"43\"]))),__dil.jsx(\"text\",null,__dilConstants[\"44\"]),__dil.jsx(\"text\",null,__dilConstants[\"45\"]),__dil.jsx(\"text\",null,__dilConstants[\"46\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"47\"]),__dil.jsx(\"text\",null,__dilConstants[\"48\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"49\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"50\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"51\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"52\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"53\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"54\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"55\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"56\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"57\"]))),__dil.jsx(\"text\",null,__dilConstants[\"58\"]),__dil.jsx(\"title\",{\"size\":\"lg\"},__dilConstants[\"59\"]),__dil.jsx(\"text\",null,__dilConstants[\"60\"]),__dil.jsx(\"text\",null,__dilConstants[\"61\"]),__dil.jsx(\"list\",{\"marker\":\"bullet\"},__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"62\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"63\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"64\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"65\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"66\"])),__dil.jsx(\"list-item\",null,__dil.jsx(\"text\",null,__dilConstants[\"67\"]))),__dil.jsx(\"text\",null,__dilConstants[\"68\"]),__dil.jsx(\"text\",null,__dil.jsx(\"bold\",null,__dilConstants[\"69\"])),__dil.jsx(\"text\",null,__dilConstants[\"70\"]),__dil.jsx(\"text\",null,__dilConstants[\"71\"]),__dil.jsx(\"text\",null,__dilConstants[\"72\"]));},{\"key\":\"body:0\"}));",
+            "constants": {
+              "0": "This is a much more informative picture of the audience you're reaching. And I think the combination is more significant than any individual demographic category.",
+              "1": "You're attracting a substantial concentration of people working in research, academia, technology, software development, and organizational leadership.",
+              "2": "1. Professional expertise",
+              "3": "%",
+              "4": "The combination of professors, postdoctoral researchers, lecturers, and research assistants is particularly notable. You're reaching people involved in producing, evaluating, and communicating knowledge.",
+              "5": "The software engineers, founders, and executives add another dimension: people who build and lead organizations and technical systems.",
+              "6": "2. Industry composition",
+              "7": "Industry",
+              "8": "Audience",
+              "9": "Research Services",
+              "10": "9%",
+              "11": "Higher Education",
+              "12": "8%",
+              "13": "IT Services and Consulting",
+              "14": "8%",
+              "15": "Software Development",
+              "16": "8%",
+              "17": "Technology and Internet",
+              "18": "4%",
+              "19": "Healthcare",
+              "20": "3%",
+              "21": "Financial Services",
+              "22": "3%",
+              "23": "Biotechnology Research",
+              "24": "2%",
+              "25": "543e288c-eb9a-5331-84d7-fc8ad0b0289a",
+              "26": null,
+              "27": "Research, higher education, IT, and software development alone account for ",
+              "28": "33%",
+              "29": " of the reported audience.",
+              "30": "That's a meaningful concentration around knowledge, technical capability, and systems.",
+              "31": "3. Seniority and organizational reach",
+              "32": "37%",
+              "33": "Senior",
+              "34": "Professional seniority",
+              "35": "20%",
+              "36": "10,001+ employees",
+              "37": "Largest company-size category",
+              "38": "8%",
+              "39": "Director",
+              "40": "Professional seniority",
+              "41": "4%",
+              "42": "CXO",
+              "43": "Executive seniority",
+              "44": "Another interesting detail: 22% are classified as entry-level. So your audience isn't exclusively established professionals. It includes people earlier in their careers, too.",
+              "45": "The company list is also striking: IBM, Apple, Microsoft, Sandia National Laboratories, Google, Johns Hopkins Applied Physics Laboratory, the University of Washington, and NVIDIA.",
+              "46": "Each represents a different kind of technical, scientific, or institutional environment.",
+              "47": "4. Geographic distribution",
+              "48": "Your audience is concentrated in several major research, technology, financial, and institutional centers:",
+              "49": "Washington DC–Baltimore: 4%",
+              "50": "San Francisco Bay Area: 4%",
+              "51": "New York: 4%",
+              "52": "Greater Boston: 3%",
+              "53": "London: 2%",
+              "54": "Los Angeles: 2%",
+              "55": "Delhi: 2%",
+              "56": "Seattle: 1%",
+              "57": "Bengaluru: 1%",
+              "58": "These locations are particularly interesting because they include major centers of government, academia, scientific research, finance, and technology.",
+              "59": "5. What this means for AGAS",
+              "60": "Here's the connection I find most interesting.",
+              "61": "AGAS is inherently interdisciplinary. It needs people who understand different parts of complex systems:",
+              "62": "Academics and researchers who can investigate, evaluate, and scrutinize evidence.",
+              "63": "Software engineers and technical architects who can build the underlying infrastructure.",
+              "64": "Legal and policy specialists who understand authority and institutional responsibilities.",
+              "65": "Financial and auditing professionals who can examine public resources and expenditures.",
+              "66": "Organizational leaders who understand institutional operations and governance.",
+              "67": "Public communicators who can make complex information accessible.",
+              "68": "Your LinkedIn audience already contains people from several of those professional communities.",
+              "69": "You have spent a month publishing ideas about systems, institutions, human capability, and accountability. Now you're introducing a project that attempts to turn those ideas into something people can actually use.",
+              "70": "I would be careful about claiming that these people are prospective AGAS contributors. LinkedIn demographics cannot establish that.",
+              "71": "But I think there's a legitimate reason to be encouraged: you're not trying to introduce AGAS to an audience entirely disconnected from the disciplines it needs.",
+              "72": "You're beginning with an audience that has relevant knowledge and professional experience. That's a much better starting point than simply accumulating followers."
+            },
+            "fallbackMarkdown": "This is a much more informative picture of the audience you're reaching. And I think the combination is more significant than any individual demographic category.\n\nYou're attracting a substantial concentration of people working in research, academia, technology, software development, and organizational leadership.\n\n## 1\\. Professional expertise\n\nThe combination of professors, postdoctoral researchers, lecturers, and research assistants is particularly notable. You're reaching people involved in producing, evaluating, and communicating knowledge.\n\nThe software engineers, founders, and executives add another dimension: people who build and lead organizations and technical systems.\n\n## 2\\. Industry composition\n\n| Industry | Audience |\n|--------|--------|\n| Research Services | 9% |\n| Higher Education | 8% |\n| IT Services and Consulting | 8% |\n| Software Development | 8% |\n| Technology and Internet | 4% |\n| Healthcare | 3% |\n| Financial Services | 3% |\n| Biotechnology Research | 2% |\n\ngenui{\"charts_widget_v2\":{\"content\":{\"chartType\":\"bar\",\"meta\":{\"description\":\"LinkedIn audience share by industry, as reported in your analytics.\"},\"xKey\":\"industry\",\"series\":[{\"dataKey\":\"share\",\"label\":\"Audience\",\"valueSuffix\":\"%\"}],\"data\":[{\"industry\":\"Research\",\"share\":9},{\"industry\":\"Higher education\",\"share\":8},{\"industry\":\"IT consulting\",\"share\":8},{\"industry\":\"Software development\",\"share\":8},{\"industry\":\"Technology\",\"share\":4},{\"industry\":\"Healthcare\",\"share\":3},{\"industry\":\"Financial services\",\"share\":3},{\"industry\":\"Biotechnology\",\"share\":2}]}}}\n\nResearch, higher education, IT, and software development alone account for **33%** of the reported audience.\n\nThat's a meaningful concentration around knowledge, technical capability, and systems.\n\n## 3\\. Seniority and organizational reach\n\n# 37%\n\n**Senior**\n\nProfessional seniority\n\n# 20%\n\n**10,001+ employees**\n\nLargest company-size category\n\n# 8%\n\n**Director**\n\nProfessional seniority\n\n# 4%\n\n**CXO**\n\nExecutive seniority\n\nAnother interesting detail: 22% are classified as entry-level. So your audience isn't exclusively established professionals. It includes people earlier in their careers, too.\n\nThe company list is also striking: IBM, Apple, Microsoft, Sandia National Laboratories, Google, Johns Hopkins Applied Physics Laboratory, the University of Washington, and NVIDIA.\n\nEach represents a different kind of technical, scientific, or institutional environment.\n\n## 4\\. Geographic distribution\n\nYour audience is concentrated in several major research, technology, financial, and institutional centers\\:\n\n- Washington DC–Baltimore: 4%\n- San Francisco Bay Area: 4%\n- New York: 4%\n- Greater Boston: 3%\n- London: 2%\n- Los Angeles: 2%\n- Delhi: 2%\n- Seattle: 1%\n- Bengaluru: 1%\n\nThese locations are particularly interesting because they include major centers of government, academia, scientific research, finance, and technology.\n\n## 5\\. What this means for AGAS\n\nHere's the connection I find most interesting.\n\nAGAS is inherently interdisciplinary. It needs people who understand different parts of complex systems\\:\n\n- Academics and researchers who can investigate, evaluate, and scrutinize evidence.\n- Software engineers and technical architects who can build the underlying infrastructure.\n- Legal and policy specialists who understand authority and institutional responsibilities.\n- Financial and auditing professionals who can examine public resources and expenditures.\n- Organizational leaders who understand institutional operations and governance.\n- Public communicators who can make complex information accessible.\n\nYour LinkedIn audience already contains people from several of those professional communities.\n\n**You have spent a month publishing ideas about systems, institutions, human capability, and accountability. Now you're introducing a project that attempts to turn those ideas into something people can actually use.**\n\nI would be careful about claiming that these people are prospective AGAS contributors. LinkedIn demographics cannot establish that.\n\nBut I think there's a legitimate reason to be encouraged: you're not trying to introduce AGAS to an audience entirely disconnected from the disciplines it needs.\n\nYou're beginning with an audience that has relevant knowledge and professional experience. That's a much better starting point than simply accumulating followers.",
+            "fallbackMarkdownVersion": 1
+          },
+          "model_slug": "gpt-6-mini",
+          "model_switcher_deny": [],
+          "resolved_model_slug": "gpt-6-mini",
+          "search_result_groups": [],
+          "turn_id": "c8b86546-a8c5-4951-9170-9a8bb7d8d379",
+          "view_state": {},
+          "working_turn_id": "2069d883-767e-4d03-ab41-83e3a5b8786e"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": 1796712731.709604,
+        "weight": 1
+      },
+      "parent": "dbc1a2b3-5d19-45d6-ace2-ec19123ae7c6"
+    },
+    "dbc1a2b3-5d19-45d6-ace2-ec19123ae7c6": {
+      "children": [
+        "c9d45c85-a8af-4e80-bea1-3ab77672ff66"
+      ],
+      "id": "dbc1a2b3-5d19-45d6-ace2-ec19123ae7c6",
+      "message": null,
+      "parent": null
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "mailto:contacto@kamanau.org",
+    "https://www.linkedin.com/in/nikiavraam/",
+    "https://www.linkedin.com/in/erikabrodnock/overlay/contact-info/",
+    "https://github.com/blainesmith33/linkedin_articles/blob/main/Ministitution/Minstitution_XI.md",
+    "https://navworkforce.com/&#x20",
+    "https://www.linkedin.com/search/results/people/?origin=MEMBER_PROFILE_CANNED_SEARCH&network=%5B%22F%22%5D&followerOf=%5B%22ACoAABLjLfwBRwpbzpVQVxzw4KhbrpQVqE2Gtas%22%5D",
+    "https://www.linkedin.com/in/erikabrodnock/",
+    "https://github.com/blainesmith33/linkedin_articles/tree/main/Ministitution",
+    "https://navworkforce.com/",
+    "https://github.com/blainesmith33/linkedin_articles/tree/main/Ministitution?utm_source=chatgpt.com",
+    "https://github.com/blainesmith33/linkedin_articles/commit/ce872861a49fe64bbd55c4c8d99eea9947256594?utm_source=chatgpt.com",
+    "https://lnkd.in/dMQds6-R",
+    "https://github.com/blainesmith33/linkedin_articles",
+    "https://github.com/blainesmith33/linkedin_articles/tree/main/The_Capability_Lens?utm_source=chatgpt.com",
+    "https://github.com/blainesmith33/linkedin_articles/tree/main/The_Capability_Lens",
+    "https://www.linkedin.com/search/results/people/?origin=MEMBER_PROFILE_CANNED_SEARCH&network=%5B%22F%22%5D&followerOf=%5B%22ACoAAA565r8B-zkedqyEBwKWc-mqShbiFJAi-TM%22%5D",
+    "https://github.com/blainesmith33/linkedin_articles/commit/ce872861a49fe64bbd55c4c8d99eea9947256594",
+    "https://www.linkedin.com/in/michael-merlin/overlay/contact-info/",
+    "https://www.linkedin.com/safety/go/?url=https%3A%2F%2Ffinancial-longevity%2Ecom%2F&urlhash=KYtV&mt=h3cbgGxShsc6IePNvkePBLT_rJi6pUXJFyp2m5uWQancpwAP97WM3xig1l6eRO1trbva0fdmyw9CnDlzu-S4UmPDYhpJuxPUuK1WOQTHF0Jl1Pnks_SMAOSXaF8aDzmi9EjNf_xswgWwqI9fSyP0Fc7Y8cSVLevf&isSdui=true",
+    "https://github.com/blainesmith33/linkedin_articles?utm_source=chatgpt.com",
+    "https://github.com/blainesmith33/american-government-accountability-system",
+    "https://www.linkedin.com/in/nikiavraam/overlay/contact-info/",
+    "https://www.openai.com",
+    "https://github.com/blainesmith33/linkedin_articles/blob/main/Ministitution/Minstitution_XI.md?utm_source=chatgpt.com",
+    "https://www.linkedin.com/in/michael-merlin/"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "AGAS Funding Strategy (14)",
+  "update_time": 1796712853.271701,
+  "voice": null
+}
