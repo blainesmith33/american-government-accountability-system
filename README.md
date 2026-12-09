@@ -2,8 +2,21 @@
 
 A public-facing civic information and accountability system designed to help people understand how the United States government works, monitor its activities, ask questions, inspect evidence, challenge discrepancies, and propose corrections. Its research and evidence infrastructure makes government authority, responsibilities, operations, resources, and oversight traceable and open to public examination.
 
-**Project status:** Foundational research and architecture  
-**Current phase:** Baseline documentation of the United States government as it legally and institutionally exists today
+**Project status:** Governed research and systems architecture; preliminary institutional research  
+**Current stage:** Stage 1 — Research and Evidence Methodology operationalization and validation  
+**Last assessed:** December 9, 2026
+
+## Current development status
+
+The Foundational Charter and Research and Evidence Methodology v1.0 were adopted on December 6, 2026. AGAS has documented institutional, financial, historical evidence, and structured knowledge/RAG architectures, a preliminary congressional register, and individual crosswalks for all 15 executive departments. Document coverage does not establish complete or independently validated research.
+
+AGAS remains pre-implementation: operational evidence and claim schemas, preservation controls, structured databases, retrieval services, public interfaces, and end-to-end validation are outstanding. The prospective independent nonprofit remains in pre-formation planning; incorporation, tax-exempt recognition, Board appointment, approved compensation, and secured funding are not established in the reviewed records.
+
+The recommended next milestone is to operationalize the adopted methodology and validate a bounded research exercise, including source preservation, temporal provenance, claim traceability, human review, and correction procedures. This is an assessment recommendation, not a newly adopted specification.
+
+The December 9 artifact reconciliation restored the public introduction and historical legal formation blueprint, synchronized the Project Instructions reference, and updated the documentation audit (commit `c7c574e`). All 25 archived Markdown conversations were screened; this was not an exhaustive review of every raw JSON branch. The original promotional image remains unrecovered, and the proposed Operational Research Framework v1.0 remains unfinished.
+
+See the [current status summary](PROJECT_STATUS.md) and [detailed project status](docs/PROJECT_STATUS.md).
 
 ---
 
@@ -242,11 +255,14 @@ Organizational planning and rights records:
 - [Staffing and Compensation Framework](docs/AGAS_STAFFING_AND_COMPENSATION_FRAMEWORK.md)
 - [Multi-Year Financial Plan](docs/AGAS_MULTI_YEAR_FINANCIAL_PLAN.md)
 - [Nonprofit Formation and Funding Readiness Plan](docs/AGAS_NONPROFIT_FORMATION_AND_FUNDING_READINESS_PLAN.md)
+- [Nonprofit Legal Formation and Governance Blueprint — historical working draft](docs/AGAS_NONPROFIT_LEGAL_FORMATION_AND_GOVERNANCE_BLUEPRINT.md)
 - [Founding Board and Governance Planning Package](docs/AGAS_FOUNDING_BOARD_AND_GOVERNANCE_PACKAGE.md)
 - [Organizational Decision-Rights Working Draft](docs/AGAS_ORGANIZATIONAL_DECISION_RIGHTS_WORKING_DRAFT.md)
 - [Project Continuity and Repository Protocol](docs/PROJECT_CONTINUITY_AND_REPOSITORY_PROTOCOL.md)
 - [ChatGPT Project Instructions Reference](docs/CHATGPT_PROJECT_INSTRUCTIONS_REFERENCE.md)
 - [Intellectual Property and Rights Inventory](docs/INTELLECTUAL_PROPERTY_AND_RIGHTS_INVENTORY.md)
+
+[Public introduction — December 7, 2026](docs/AGAS_PUBLIC_INTRODUCTION_2026-12-07.md) preserves the initial call for participation, not a donation solicitation.
 
 [Project Status](docs/PROJECT_STATUS.md) records current phase, limitations, and next actions. [Project Documentation Completeness Audit](docs/PROJECT_DOCUMENTATION_AUDIT.md) maps recent conversation work to standalone records.
 
